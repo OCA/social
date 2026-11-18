@@ -12,7 +12,8 @@ class MailChannel(models.Model):
     _inherit = "mail.channel"
 
     def _generate_avatar_gateway(self):
-        if self.gateway_id.gateway_type == "telegram":
+        # sudo: mail.gateway is readable only by administrators
+        if self.sudo().gateway_id.gateway_type == "telegram":
             path = get_resource_path(
                 "mail_gateway_telegram", "static/description", "icon.svg"
             )
