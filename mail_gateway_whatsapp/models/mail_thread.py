@@ -19,6 +19,7 @@ class MailThread(models.AbstractModel):
         return result
 
     def _whatsapp_get_channel(self, field_name, gateway):
+        gateway_sudo = gateway.sudo()
         sanitized_number = self._phone_format(number=self[field_name])
         if not sanitized_number:
             raise UserError(_("Phone cannot be sanitized"))
@@ -28,20 +29,21 @@ class MailThread(models.AbstractModel):
         if not self.env["res.partner.gateway.channel"].search(
             [
                 ("partner_id", "=", partner.id),
-                ("gateway_id", "=", gateway.id),
+                ("gateway_id", "=", gateway_sudo.id),
                 ("gateway_token", "=", sanitized_number),
             ]
         ):
             self.env["res.partner.gateway.channel"].create(
                 {
-                    "name": gateway.name,
+                    "name": gateway_sudo.name,
                     "partner_id": partner.id,
-                    "gateway_id": gateway.id,
+                    "gateway_id": gateway_sudo.id,
                     "gateway_token": sanitized_number,
                 }
             )
-        return self.env["mail.gateway.whatsapp"]._get_channel(
-            gateway,
+        # sudo: mail.gateway is readable only by administrators
+        channel = self.env["mail.gateway.whatsapp"]._get_channel(
+            gateway_sudo,
             sanitized_number,
             {
                 "contacts": [
@@ -54,6 +56,7 @@ class MailThread(models.AbstractModel):
             },
             force_create=True,
         )
+        return channel.with_env(self.env)
 
     def _whatsapp_get_partner(self):
         if "partner_id" in self._fields:
