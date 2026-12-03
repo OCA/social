@@ -59,11 +59,13 @@ class MailChannel(models.Model):
 
     @api.returns("mail.message", lambda value: value.id)
     def message_post(self, *args, gateway_type=False, **kwargs):
+        # sudo: mail.gateway is readable only by administrators
+        gateway = self.sudo().gateway_id
         message = super().message_post(
-            *args, gateway_type=gateway_type or self.gateway_id.gateway_type, **kwargs
+            *args, gateway_type=gateway_type or gateway.gateway_type, **kwargs
         )
         if (
-            self.gateway_id
+            gateway
             and not self.env.context.get("no_gateway_notification", False)
             and message.message_type != "notification"
         ):
@@ -72,7 +74,7 @@ class MailChannel(models.Model):
                     "mail_message_id": message.id,
                     "gateway_channel_id": self.id,
                     "notification_type": "gateway",
-                    "gateway_type": self.gateway_id.gateway_type,
+                    "gateway_type": gateway.gateway_type,
                 }
             ).send_gateway()
         return message
@@ -96,6 +98,6 @@ class MailChannel(models.Model):
         )
         if self.channel_type == "gateway" and message.gateway_notification_ids:
             self.env[
-                f"mail.gateway.{self.gateway_id.gateway_type}"
+                f"mail.gateway.{self.sudo().gateway_id.gateway_type}"
             ]._update_content_after_hook(self, message)
         return res

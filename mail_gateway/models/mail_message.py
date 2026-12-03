@@ -94,7 +94,9 @@ class MailMessage(models.Model):
         ) as capt:
             channel.message_post(**self._get_gateway_thread_message_vals())
         if not self.gateway_type:
-            self.gateway_type = gateway_channel_id.gateway_id.gateway_type
+            # sudo: mail.message - the user may not be the author of the message
+            # sent through the gateway
+            self.sudo().gateway_type = gateway_channel_id.gateway_id.gateway_type
         notification_vals = {
             "notification_status": "sent",
             "mail_message_id": self.id,
