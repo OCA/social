@@ -7,7 +7,7 @@ from odoo import api, models
 class MailActivitySchedule(models.TransientModel):
     _inherit = "mail.activity.schedule"
 
-    @api.depends("activity_type_id", "res_ids")
+    @api.depends("activity_type_id", "res_model", "res_ids")
     def _compute_activity_user_id(self):
         res = super()._compute_activity_user_id()
         for scheduler in self.filtered(
