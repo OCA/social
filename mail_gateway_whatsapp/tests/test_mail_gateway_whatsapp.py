@@ -576,6 +576,82 @@ class TestMailGatewayWhatsApp(MailGatewayTestCase):
         channel.invalidate_recordset()
         self.assertTrue(channel.message_ids)
 
+    def _create_template(self, **kwargs):
+        vals = {
+            "name": "Template",
+            "category": "utility",
+            "language": "es",
+            "body": "Body",
+            "gateway_id": self.gateway.id,
+            "state": "approved",
+            "is_supported": True,
+        }
+        vals.update(kwargs)
+        return self.env["mail.whatsapp.template"].create(vals)
+
+    def test_server_action_run_whatsapp_as_gateway_user(self):
+        # mail.gateway is only readable by administrators
+        gateway_user = new_test_user(
+            self.env,
+            login="wa_server_action_user",
+            groups="base.group_user,base.group_partner_manager,"
+            "mail_gateway.gateway_user",
+        )
+        tmpl = self._create_template(
+            model_id=self.env["ir.model"]._get_id("res.partner"),
+        )
+        action = self.env["ir.actions.server"].create(
+            {
+                "name": "WA action",
+                "model_id": self.env["ir.model"]._get_id("res.partner"),
+                "state": "whatsapp",
+                "whatsapp_gateway_id": self.gateway.id,
+                "whatsapp_partner": "{{ object.id }}",
+                "whatsapp_template_id": tmpl.id,
+            }
+        )
+        service_cls = type(self.env["mail.gateway.whatsapp"])
+        with patch.object(service_cls, "_send", return_value=None):
+            action.with_user(gateway_user).with_context(
+                active_model="res.partner",
+                active_ids=self.partner.ids,
+                active_id=self.partner.id,
+            ).run()
+        channel = self.env["discuss.channel"].search(
+            [("gateway_id", "=", self.gateway.id)]
+        )
+        self.assertTrue(channel.message_ids)
+
+    def test_compose_as_gateway_user(self):
+        # mail.gateway is only readable by administrators
+        self.gateway.webhook_key = self.webhook
+        self.gateway.set_webhook()
+        self.integrate_webhook()
+        composer = (
+            self.env["whatsapp.composer"]
+            .with_user(self.user)
+            .with_context(
+                default_res_model=self.partner._name,
+                default_res_id=self.partner.id,
+                default_number_field_name="phone",
+            )
+            .create({"body": "DEMO"})
+        )
+        self.assertEqual(composer.gateway_id, self.gateway)
+        self.assertTrue(composer.is_required_template)
+        composer.action_view_whatsapp()
+        channel = self.env["discuss.channel"].search(
+            [("gateway_id", "=", self.gateway.id)]
+        )
+        self.assertTrue(channel)
+        self.assertTrue(channel.with_user(self.user)._generate_avatar_gateway())
+        composer.is_required_template = False
+        with patch("requests.post") as post_mock:
+            post_mock.return_value = MagicMock()
+            composer.action_send_whatsapp()
+            post_mock.assert_called()
+        self.assertEqual(channel.message_ids.author_id, self.user.partner_id)
+
     def test_send_message_with_variable(self):
         ctx = {
             "default_res_model": self.partner._name,

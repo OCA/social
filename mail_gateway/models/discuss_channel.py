@@ -52,7 +52,7 @@ class MailChannel(models.Model):
         return False
 
     def _generate_avatar(self):
-        if self.channel_type not in ("gateway"):
+        if self.channel_type != "gateway":
             return super()._generate_avatar()
         avatar = self._generate_avatar_gateway()
         if not avatar:
@@ -102,6 +102,6 @@ class MailChannel(models.Model):
         )
         if self.channel_type == "gateway" and message.gateway_notification_ids:
             self.env[
-                f"mail.gateway.{self.gateway_id.gateway_type}"
+                f"mail.gateway.{self.sudo().gateway_id.gateway_type}"
             ]._update_content_after_hook(self, message)
         return res
