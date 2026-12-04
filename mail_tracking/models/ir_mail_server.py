@@ -159,6 +159,15 @@ class IrMailServer(models.Model):
         except Exception as e:
             if tracking_email:
                 tracking_email.smtp_error(self, smtp_server_used, e)
+            # Always re-raise: `MailMail._send()` tells a successful delivery
+            # from a failed one by the exception, not by the return value.
+            # Swallowing it makes core append the recipient to `success_pids`
+            # and mark its notification as `sent` for a mail that never left,
+            # never classify a NO_VALID_RECIPIENT as `mail_email_invalid`, and
+            # leave `res` False so a failure on the *last* recipient marks the
+            # whole mail as an exception. The error is already stored on the
+            # tracking record just above, so re-raising loses nothing.
+            raise
         if message_id and tracking_email:
             vals = tracking_email._tracking_sent_prepare(
                 self, smtp_server_used, message, message_id
