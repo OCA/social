@@ -12,7 +12,8 @@ class MailChannel(models.Model):
     _inherit = "mail.channel"
 
     def _generate_avatar_gateway(self):
-        if self.gateway_id.gateway_type == "whatsapp":
+        # sudo: mail.gateway is readable only by administrators
+        if self.sudo().gateway_id.gateway_type == "whatsapp":
             path = get_resource_path(
                 "mail_gateway_whatsapp", "static/description", "icon.svg"
             )

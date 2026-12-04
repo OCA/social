@@ -12,5 +12,6 @@ class ResUsers(models.Model):
 
     def _init_messaging(self):
         result = super()._init_messaging()
-        result["gateways"] = self.gateway_ids.gateway_info()
+        # sudo: mail.gateway is readable only by administrators
+        result["gateways"] = self.gateway_ids.sudo().gateway_info()
         return result
