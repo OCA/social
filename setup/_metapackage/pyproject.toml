@@ -1,7 +1,8 @@
 [project]
 name = "odoo-addons-oca-social"
-version = "19.0.20261125.0"
+version = "19.0.20261205.0"
 dependencies = [
+    "odoo-addon-fetchmail_thread_default==19.0.*",
     "odoo-addon-mute_notification_user_autosubscribe==19.0.*",
     "odoo-addon-social_media_base==19.0.*",
 ]
