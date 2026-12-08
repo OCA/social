@@ -25,6 +25,7 @@ addon | version | maintainers | summary
 [mail_activity_cancel_tracking](mail_activity_cancel_tracking/) | 18.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Mail Activity Cancel Tracking
 [mail_activity_unlink_log](mail_activity_unlink_log/) | 18.0.1.0.0 |  | Leave a message when an activity is unlinked
 [mail_composer_template_search](mail_composer_template_search/) | 18.0.1.0.0 | <a href='https://github.com/BhaveshHeliconia'><img src='https://github.com/BhaveshHeliconia.png' width='32' height='32' style='border-radius:50%;' alt='BhaveshHeliconia'/></a> | Adds an inline search bar to the mail composer template selector dropdown
+[mail_filter_addressee_by_contact](mail_filter_addressee_by_contact/) | 18.0.1.0.0 | <a href='https://github.com/Kev-Roche'><img src='https://github.com/Kev-Roche.png' width='32' height='32' style='border-radius:50%;' alt='Kev-Roche'/></a> | Adresses filter by partner contacts and users
 [mail_gateway](mail_gateway/) | 18.0.1.2.2 |  | Base module for gateway communications
 [mail_gateway_instagram](mail_gateway_instagram/) | 18.0.1.1.0 |  | Set a gateway for Instagram Direct Messages
 [mail_gateway_telegram](mail_gateway_telegram/) | 18.0.1.1.1 |  | Set a gateway for telegram
