@@ -21,7 +21,7 @@ class MailFilterAddresseeMixin(models.AbstractModel):
             ("users", "Users"),
             ("all", "All"),
         ],
-        string="Filtering relevant adressees",
+        string="Filtering relevant addressees",
         default="contacts",
         required=True,
     )

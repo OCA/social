@@ -6,7 +6,7 @@
 from odoo.tests.common import TransactionCase
 
 
-class TestMailFilterAdresseeByContact(TransactionCase):
+class TestMailFilterAddresseeByContact(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
