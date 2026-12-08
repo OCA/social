@@ -17,32 +17,26 @@ msgstr ""
 "X-Generator: Weblate 4.3.2\n"
 
 #. module: mail_filter_addressee_by_contact
-#: model:ir.model,name:mail_filter_addressee_by_contact.model_account_invoice_send
-msgid "Account Invoice Send"
+#: model:ir.model,name:mail_filter_addressee_by_contact.model_account_move_send_wizard
+#, fuzzy
+msgid "Account Move Send Wizard"
 msgstr "Facture envoyée"
 
 #. module: mail_filter_addressee_by_contact
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_invoice_send__partner_ids
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_tour_upload_bill__partner_ids
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message__partner_ids
-msgid "Additional Contacts"
-msgstr "Contacts supplémentaires"
-
-#. module: mail_filter_addressee_by_contact
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__account_move_send_wizard__apply_filter__all
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_gateway_message__apply_filter__all
 #: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_message__apply_filter__all
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_filter_addressee_mixin__apply_filter__all
 msgid "All"
 msgstr "Tous"
 
 #. module: mail_filter_addressee_by_contact
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__account_move_send_wizard__apply_filter__contacts
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_gateway_message__apply_filter__contacts
 #: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_message__apply_filter__contacts
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_filter_addressee_mixin__apply_filter__contacts
 msgid "Contacts"
 msgstr "Contacts"
-
-#. module: mail_filter_addressee_by_contact
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_invoice_send__display_name
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message__display_name
-msgid "Display Name"
-msgstr "Nom affiché"
 
 #. module: mail_filter_addressee_by_contact
 #: model:ir.model,name:mail_filter_addressee_by_contact.model_mail_compose_message
@@ -50,25 +44,36 @@ msgid "Email composition wizard"
 msgstr "Assistant de composition de courriel"
 
 #. module: mail_filter_addressee_by_contact
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_invoice_send__apply_filter
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_tour_upload_bill__apply_filter
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_move_send_wizard__apply_filter
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_gateway_message__apply_filter
 #: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message__apply_filter
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_filter_addressee_mixin__apply_filter
 msgid "Filtering relevant addressees"
 msgstr "Filtrage des destinataires"
 
 #. module: mail_filter_addressee_by_contact
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_invoice_send__id
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message__id
-msgid "ID"
+#: model:ir.model,name:mail_filter_addressee_by_contact.model_mail_filter_addressee_mixin
+msgid "Mixin to filter mail addressees by contact type"
 msgstr ""
 
 #. module: mail_filter_addressee_by_contact
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_invoice_send____last_update
-#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message____last_update
-msgid "Last Modified on"
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_account_move_send_wizard__partner_ids_domain
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_gateway_message__partner_ids_domain
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_compose_message__partner_ids_domain
+#: model:ir.model.fields,field_description:mail_filter_addressee_by_contact.field_mail_filter_addressee_mixin__partner_ids_domain
+msgid "Partner Ids Domain"
 msgstr ""
 
 #. module: mail_filter_addressee_by_contact
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__account_move_send_wizard__apply_filter__users
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_gateway_message__apply_filter__users
 #: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_compose_message__apply_filter__users
+#: model:ir.model.fields.selection,name:mail_filter_addressee_by_contact.selection__mail_filter_addressee_mixin__apply_filter__users
 msgid "Users"
 msgstr "Utilisateurs"
+
+#~ msgid "Additional Contacts"
+#~ msgstr "Contacts supplémentaires"
+
+#~ msgid "Display Name"
+#~ msgstr "Nom affiché"
