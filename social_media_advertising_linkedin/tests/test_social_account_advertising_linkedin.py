@@ -3,6 +3,8 @@
 
 from unittest.mock import MagicMock, patch
 
+from freezegun import freeze_time
+
 from odoo import fields
 from odoo.exceptions import UserError
 from odoo.fields import Command
@@ -1092,6 +1094,7 @@ class TestSocialAccountAdvertisingLinkedin(TestSocialCommonAdvertisingLinkedin):
                 [],
             )
 
+    @freeze_time("2026-01-15 10:00:00")
     def test_fetch_ads_keeps_the_hook_signature(self):
         """The framework calls the hook without arguments, as the base does."""
         with (
