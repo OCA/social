@@ -6,115 +6,138 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mail_layout_force
 #: model:ir.model,name:mail_layout_force.model_email_layout_mapping
+#, fuzzy
 msgid "Email Layout Mapping"
-msgstr ""
+msgstr "Asignación de deseño de correo"
 
 #. module: mail_layout_force
 #: model:ir.model,name:mail_layout_force.model_mail_template
+#, fuzzy
 msgid "Email Templates"
-msgstr ""
+msgstr "Modelos de correo electrónico"
 
 #. module: mail_layout_force
 #: model:ir.model,name:mail_layout_force.model_mail_thread
+#, fuzzy
 msgid "Email Thread"
-msgstr ""
+msgstr "Fío de correo electrónico"
 
 #. module: mail_layout_force
 #: model:ir.model,name:mail_layout_force.model_mail_compose_message
+#, fuzzy
 msgid "Email composition wizard"
-msgstr ""
+msgstr "Asistente de redacción de correo electrónico"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_mail_template__force_email_layout_id
+#, fuzzy
 msgid "Force Layout"
-msgstr ""
+msgstr "Forzar deseño"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,help:mail_layout_force.field_mail_template__force_email_layout_id
+#, fuzzy
 msgid "Force a mail layout for this template."
-msgstr ""
+msgstr "Forzar un deseño de correo para este modelo."
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__layout_id
+#, fuzzy
 msgid "Layout"
-msgstr ""
+msgstr "Deseño"
 
 #. module: mail_layout_force
 #: model_terms:ir.ui.view,arch_db:mail_layout_force.view_ir_ui_view_form_inherit
+#, fuzzy
 msgid "Layout Mapping"
-msgstr ""
+msgstr "Asignación de deseños"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_ir_ui_view__layout_mapping_line_ids
+#, fuzzy
 msgid "Layout Mapping Line"
-msgstr ""
+msgstr "Liña de asignación de deseños"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__model_ids
+#, fuzzy
 msgid "Models"
-msgstr ""
+msgstr "Modelos"
 
 #. module: mail_layout_force
 #: model:ir.model.fields,help:mail_layout_force.field_email_layout_mapping__substitute_layout_id
+#, fuzzy
 msgid "Select a target layout."
-msgstr ""
+msgstr "Seleccione un deseño de destino."
 
 #. module: mail_layout_force
 #: model:ir.model.fields,help:mail_layout_force.field_email_layout_mapping__model_ids
+#, fuzzy
 msgid "Select models that the swapping applies to."
-msgstr ""
+msgstr "Seleccione os modelos aos que se aplica o cambio."
 
 #. module: mail_layout_force
 #: model:ir.model.fields,field_description:mail_layout_force.field_email_layout_mapping__substitute_layout_id
+#, fuzzy
 msgid "Substitute Layout"
-msgstr ""
+msgstr "Deseño substituto"
 
 #. module: mail_layout_force
 #: model:ir.model,name:mail_layout_force.model_ir_ui_view
+#, fuzzy
 msgid "View"
-msgstr ""
+msgstr "Vista"
