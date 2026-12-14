@@ -6,117 +6,141 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_gateway_telegram_standalone
 #. odoo-python
 #: code:addons/mail_gateway_telegram_standalone/models/mail_gateway.py:0
+#, fuzzy
 msgid "<b>Success!</b> Connection from Odoo to <i>%s</i> is working."
-msgstr ""
+msgstr "<b>Éxito!</b> A conexión de Odoo a <i>%s</i> funciona correctamente."
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_mail_gateway__telegram_chat_ids
+#, fuzzy
 msgid "Authorized Chats"
-msgstr ""
+msgstr "Conversas autorizadas"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__chat_id
+#, fuzzy
 msgid "Chat"
-msgstr ""
+msgstr "Chat"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mail_gateway_telegram_standalone
 #: model_terms:ir.ui.view,arch_db:mail_gateway_telegram_standalone.mail_gateway_view_form_inherit_mail_gateway_telegram_standalone
+#, fuzzy
 msgid "Fetch Chats"
-msgstr ""
+msgstr "Obter conversas"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,help:mail_gateway_telegram_standalone.field_telegram_chat__name
+#, fuzzy
 msgid "Friendly name for the chat (e.g. Admin Group)"
-msgstr ""
+msgstr "Nome descritivo da conversa (por exemplo, Grupo de administración)"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model,name:mail_gateway_telegram_standalone.model_mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__gateway_id
+#, fuzzy
 msgid "Mail Gateway"
-msgstr ""
+msgstr "Pasarela de correo"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,field_description:mail_gateway_telegram_standalone.field_telegram_chat__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model.fields,help:mail_gateway_telegram_standalone.field_telegram_chat__chat_id
+#, fuzzy
 msgid "Numeric ID from Telegram"
-msgstr ""
+msgstr "ID numérico de Telegram"
 
 #. module: mail_gateway_telegram_standalone
 #. odoo-python
 #: code:addons/mail_gateway_telegram_standalone/models/mail_gateway.py:0
+#, fuzzy
 msgid "Please add or fetch at least one Chat ID first."
-msgstr ""
+msgstr "Engada ou obteña primeiro polo menos un ID de conversa."
 
 #. module: mail_gateway_telegram_standalone
 #: model:ir.model,name:mail_gateway_telegram_standalone.model_telegram_chat
+#, fuzzy
 msgid "Telegram Chat"
-msgstr ""
+msgstr "Conversa de Telegram"
 
 #. module: mail_gateway_telegram_standalone
 #: model_terms:ir.ui.view,arch_db:mail_gateway_telegram_standalone.mail_gateway_view_form_inherit_mail_gateway_telegram_standalone
+#, fuzzy
 msgid "Telegram Chats"
-msgstr ""
+msgstr "Conversas de Telegram"
 
 #. module: mail_gateway_telegram_standalone
 #. odoo-python
 #: code:addons/mail_gateway_telegram_standalone/models/mail_gateway.py:0
+#, fuzzy
 msgid ""
 "Telegram does not allow fetching updates manually while a Webhook is active."
 " Please disable the Webhook before using 'Fetch Chats'."
 msgstr ""
+"Telegram non permite obter actualizacións manualmente mentres un webhook "
+"está activo. Desactive o webhook antes de usar «Obter conversas»."
 
 #. module: mail_gateway_telegram_standalone
 #: model_terms:ir.ui.view,arch_db:mail_gateway_telegram_standalone.mail_gateway_view_form_inherit_mail_gateway_telegram_standalone
+#, fuzzy
 msgid "Test Connection"
-msgstr ""
+msgstr "Probar conexión"
 
 #. module: mail_gateway_telegram_standalone
 #. odoo-python
 #: code:addons/mail_gateway_telegram_standalone/models/mail_gateway.py:0
+#, fuzzy
 msgid "Test messages sent!"
-msgstr ""
+msgstr "Mensaxes de proba enviadas!"
