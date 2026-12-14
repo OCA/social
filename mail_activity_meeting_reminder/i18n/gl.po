@@ -6,25 +6,30 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_activity_meeting_reminder
 #: model:ir.model,name:mail_activity_meeting_reminder.model_mail_activity
+#, fuzzy
 msgid "Activity"
-msgstr ""
+msgstr "Actividade"
 
 #. module: mail_activity_meeting_reminder
 #: model:ir.model,name:mail_activity_meeting_reminder.model_mail_activity_type
+#, fuzzy
 msgid "Activity Type"
-msgstr ""
+msgstr "Tipo de actividade"
 
 #. module: mail_activity_meeting_reminder
 #: model:ir.model.fields,field_description:mail_activity_meeting_reminder.field_mail_activity_type__default_alarm_ids
+#, fuzzy
 msgid "Default Alarm"
-msgstr ""
+msgstr "Alarma predeterminada"
