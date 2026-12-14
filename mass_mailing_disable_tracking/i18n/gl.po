@@ -6,48 +6,61 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mass_mailing_disable_tracking
 #: model_terms:ir.ui.view,arch_db:mass_mailing_disable_tracking.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Add an invisible tracking image to mass mailing messages to track their "
 "opening by the recipient"
 msgstr ""
+"Engadir unha imaxe de seguimento invisible ás mensaxes de envío masivo para "
+"rastrexar a súa apertura polo destinatario"
 
 #. module: mass_mailing_disable_tracking
 #: model:ir.model,name:mass_mailing_disable_tracking.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: mass_mailing_disable_tracking
 #: model_terms:ir.ui.view,arch_db:mass_mailing_disable_tracking.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Convert links in mass mailing messages to track link clicks by the recipient"
 msgstr ""
+"Converter as ligazóns das mensaxes de envío masivo para rastrexar os clics "
+"nas ligazóns polo destinatario"
 
 #. module: mass_mailing_disable_tracking
 #: model:ir.model,name:mass_mailing_disable_tracking.model_mail_render_mixin
+#, fuzzy
 msgid "Mail Render Mixin"
-msgstr ""
+msgstr "Mixin de renderización de correo"
 
 #. module: mass_mailing_disable_tracking
 #: model:ir.model,name:mass_mailing_disable_tracking.model_mail_mail
+#, fuzzy
 msgid "Outgoing Mails"
-msgstr ""
+msgstr "Correos saíntes"
 
 #. module: mass_mailing_disable_tracking
 #: model:ir.model.fields,field_description:mass_mailing_disable_tracking.field_res_config_settings__mailing_track_links
+#, fuzzy
 msgid "Track Link Clicks"
-msgstr ""
+msgstr "Rastrexar os clics nas ligazóns"
 
 #. module: mass_mailing_disable_tracking
 #: model:ir.model.fields,field_description:mass_mailing_disable_tracking.field_res_config_settings__mailing_track_open
+#, fuzzy
 msgid "Track Open"
-msgstr ""
+msgstr "Rastrexar aperturas"
