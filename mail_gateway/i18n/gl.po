@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:47+0000\n"
+"PO-Revision-Date: 2026-12-14 14:29+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,12 +14,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__active_domain
+#, fuzzy
 msgid "Active domain"
-msgstr ""
+msgstr "Dominio activo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__partner_ids
@@ -33,40 +34,49 @@ msgstr "Nome anónimo"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_guest_manage
+#, fuzzy
 msgid "Assign gateway guest to a partner"
-msgstr ""
+msgstr "Asignar o convidado da pasarela a un contacto"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__attachment_ids
+#, fuzzy
 msgid "Attachments"
-msgstr ""
+msgstr "Anexos"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__author_id
+#, fuzzy
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__author_id
+#, fuzzy
 msgid ""
 "Author of the message. If not set, email_from may hold an email address that"
 " did not match any partner."
 msgstr ""
+"Autor da mensaxe. Se non se establece, email_from pode conter un enderezo de "
+"correo que non coincida co de ningunha empresa."
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__partner_bcc_ids
+#, fuzzy
 msgid "Bcc"
-msgstr ""
+msgstr "CCO"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__can_attach_attachment
+#, fuzzy
 msgid "Can Attach Attachment"
-msgstr ""
+msgstr "Pode anexar anexos"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__can_edit_body
+#, fuzzy
 msgid "Can Edit Body"
-msgstr ""
+msgstr "Pode editar o corpo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__can_set_webhook
@@ -82,8 +92,9 @@ msgstr "Cancelar"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__partner_cc_ids
+#, fuzzy
 msgid "Cc"
-msgstr ""
+msgstr "Cc"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_channel__channel_type
@@ -103,8 +114,9 @@ msgstr ""
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_message_ids
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_message_ids
+#, fuzzy
 msgid "Child gateway messages"
-msgstr ""
+msgstr "Mensaxes fillas da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_channel__company_id
@@ -115,13 +127,15 @@ msgstr "Compañía"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__composition_mode
+#, fuzzy
 msgid "Composition mode"
-msgstr ""
+msgstr "Modo de redacción"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__reply_to_force_new
+#, fuzzy
 msgid "Considers answers as new thread"
-msgstr ""
+msgstr "Considere as respostas como un novo fío"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_res_partner
@@ -130,8 +144,9 @@ msgstr "Contacto"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__body
+#, fuzzy
 msgid "Contents"
-msgstr ""
+msgstr "Contidos"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_guest_manage_form_view
@@ -160,13 +175,15 @@ msgstr "Creado o"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__auto_delete
+#, fuzzy
 msgid "Delete Emails"
-msgstr ""
+msgstr "Eliminar correos electrónicos"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__auto_delete_message
+#, fuzzy
 msgid "Delete Message Copy"
-msgstr ""
+msgstr "Borrar copia da mensaxe"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_channel
@@ -185,20 +202,25 @@ msgstr "Mostrar Nome"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__auto_delete_message
+#, fuzzy
 msgid ""
 "Do not keep a copy of the email in the document communication history (mass "
 "mailing only)"
 msgstr ""
+"Non gardar unha copia do correo electrónico no historial de comunicación do "
+"documento (só correo masivo)"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__email_add_signature
+#, fuzzy
 msgid "Email Add Signature"
-msgstr ""
+msgstr "Engadir firma de correo electrónico"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__email_layout_xmlid
+#, fuzzy
 msgid "Email Notification Layout"
-msgstr ""
+msgstr "Deseño da notificación de correo electrónico"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_thread
@@ -207,10 +229,13 @@ msgstr "Fío de mensaxes"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__email_from
+#, fuzzy
 msgid ""
 "Email address of the sender. This field is set when no matching partner is "
 "found and replaces the author_id field in the chatter."
 msgstr ""
+"Enderezo de correo do remitente. Este campo establécese cando non se atopa "
+"ningún contacto que coincida e substitúe o campo author_id no chatter."
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_notification__gateway_failure_reason
@@ -224,14 +249,15 @@ msgstr ""
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/models/discuss_sidebar_category.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Find a gateway channel..."
-msgstr ""
+msgstr "Atope unha canle de pasarela..."
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__email_from
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Desde"
 
 #. module: mail_gateway
 #: model:ir.actions.act_window,name:mail_gateway.mail_gateway_act_window
@@ -243,8 +269,9 @@ msgstr ""
 #: model:ir.model.fields.selection,name:mail_gateway.selection__mail_notification__notification_type__gateway
 #: model:ir.module.category,name:mail_gateway.module_category_gateway
 #: model:ir.ui.menu,name:mail_gateway.mail_gateway_menu
+#, fuzzy
 msgid "Gateway"
-msgstr ""
+msgstr "Pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_channel_ids
@@ -253,96 +280,111 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_notification__gateway_channel_id
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner__gateway_channel_ids
 #: model:ir.model.fields,field_description:mail_gateway.field_res_users__gateway_channel_ids
+#, fuzzy
 msgid "Gateway Channel"
-msgstr ""
+msgstr "Canle de pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_channel_data
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_channel_data
+#, fuzzy
 msgid "Gateway Channel Data"
-msgstr ""
+msgstr "Datos da canle de pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_channel__gateway_channel_token
+#, fuzzy
 msgid "Gateway Channel Token"
-msgstr ""
+msgstr "Token da canle de pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_notification__gateway_failure_reason
+#, fuzzy
 msgid "Gateway Failure Reason"
-msgstr ""
+msgstr "Motivo do fallo da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_channel__gateway_message_ids
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_notification__gateway_message_id
+#, fuzzy
 msgid "Gateway Message"
-msgstr ""
+msgstr "Mensaxe da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_notification_ids
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_notification_ids
+#, fuzzy
 msgid "Gateway Notification"
-msgstr ""
+msgstr "Notificación da pasarela"
 
 #. module: mail_gateway
 #: model:ir.actions.act_window,name:mail_gateway.res_partner_gateway_channel_act_window
 #: model:ir.ui.menu,name:mail_gateway.res_partner_gateway_channel_menu
+#, fuzzy
 msgid "Gateway Partner Channels"
-msgstr ""
+msgstr "Canles de contacto da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_thread_data
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_thread_data
+#, fuzzy
 msgid "Gateway Thread Data"
-msgstr ""
+msgstr "Datos do fío da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_guest__gateway_token
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__gateway_token
+#, fuzzy
 msgid "Gateway Token"
-msgstr ""
+msgstr "Token da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__gateway_type
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_type
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_type
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_notification__gateway_type
+#, fuzzy
 msgid "Gateway Type"
-msgstr ""
+msgstr "Tipo de pasarela"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_gateway_abstract
+#, fuzzy
 msgid "Gateway abstract for functions"
-msgstr ""
+msgstr "Pasarela abstracta para funcións"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/chatter/chatter.xml:0
 #: code:addons/mail_gateway/static/src/models/composer_view.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Gateway message"
-msgstr ""
+msgstr "Mensaxe da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_channel__gateway_token
+#, fuzzy
 msgid "Gateway related Token"
-msgstr ""
+msgstr "Token relacionado da pasarela"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_compose_gateway_message_form_view
+#, fuzzy
 msgid "Gateways"
-msgstr ""
+msgstr "Pasarelas"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_guest
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_guest_manage__guest_id
+#, fuzzy
 msgid "Guest"
-msgstr ""
+msgstr "Convidado"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__has_new_channel_security
+#, fuzzy
 msgid "Has New Channel Security"
-msgstr ""
+msgstr "Ten seguridade de canle nova"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__id
@@ -351,58 +393,72 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link__id
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send__id
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__mass_mailing_name
+#, fuzzy
 msgid ""
 "If set, a mass mailing will be created so that you can track its results in "
 "the Email Marketing app."
 msgstr ""
+"Se está configurado, crearase un envío masivo para que poida rastrexar os "
+"resultados na aplicación de márketing por correo electrónico."
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_gateway_form_view
+#, fuzzy
 msgid "Integrate Webhook"
-msgstr ""
+msgstr "Integrar webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields.selection,name:mail_gateway.selection__mail_gateway__integrated_webhook_state__integrated
+#, fuzzy
 msgid "Integrated"
-msgstr ""
+msgstr "Integrada"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__integrated_webhook_state
+#, fuzzy
 msgid "Integrated Webhook State"
-msgstr ""
+msgstr "Estado de integración do webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__is_mail_template_editor
+#, fuzzy
 msgid "Is Editor"
-msgstr ""
+msgstr "É un editor"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_channel__gateway_token
 #: model:ir.model.fields,help:mail_gateway.field_mail_gateway__token
+#, fuzzy
 msgid "Key used for integration purposes"
-msgstr ""
+msgstr "Clave usada para fins de integración"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_gateway__webhook_key
+#, fuzzy
 msgid "Key used on the connection URL"
-msgstr ""
+msgstr "Clave usada na URL de conexión"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_gateway__webhook_secret
+#, fuzzy
 msgid ""
 "Key used to ensure that the connection is secure and\n"
 "        comes from the desired source"
 msgstr ""
+"Clave usada para asegurar que a conexión é segura e\n"
+"        procede dunha fonte desexada"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__lang
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message____last_update
@@ -411,8 +467,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link____last_update
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send____last_update
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__write_uid
@@ -421,8 +478,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link__write_uid
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send__write_uid
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__write_date
@@ -431,413 +489,499 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link__write_date
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send__write_date
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_message_gateway_link_form_view
+#, fuzzy
 msgid "Link"
-msgstr ""
+msgstr "Ligazón"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/models/message_action_view.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Link Message to thread"
-msgstr ""
+msgstr "Ligar a mensaxe ao fío"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_message_gateway_link
+#, fuzzy
 msgid "Link message from gateway"
-msgstr ""
+msgstr "Ligar mensaxe desde a pasarela"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/models/message_action_view.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Link to thread"
-msgstr ""
+msgstr "Ligar ao fío"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__is_log
+#, fuzzy
 msgid "Log as Internal Note"
-msgstr ""
+msgstr "Rexistrar unha nota interna"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__mail_activity_type_id
+#, fuzzy
 msgid "Mail Activity Type"
-msgstr ""
+msgstr "Tipo de actividade do correo electrónico"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_compose_gateway_message
+#, fuzzy
 msgid "Mail Compose Gateway Message"
-msgstr ""
+msgstr "Mensaxe da pasarela de redacción de correo"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_gateway
+#, fuzzy
 msgid "Mail Gateway"
-msgstr ""
+msgstr "Pasarela de correo"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_message_gateway_link_form_view
+#, fuzzy
 msgid "Mail Message Gateway Link"
-msgstr ""
+msgstr "Ligazón de mensaxe da pasarela"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_message_gateway_send_form_view
+#, fuzzy
 msgid "Mail Message Gateway Send"
-msgstr ""
+msgstr "Envío de mensaxe da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__mailing_list_ids
+#, fuzzy
 msgid "Mailing List"
-msgstr ""
+msgstr "Lista de correo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__reply_to_force_new
+#, fuzzy
 msgid ""
 "Manage answers as new incoming emails instead of replies going to the same "
 "thread."
 msgstr ""
+"Xestione as respostas como correos electrónicos entrantes novos en lugar de "
+"respostas ao mesmo fío."
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/models/channel_member_view.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Manage guest"
-msgstr ""
+msgstr "Xestionar convidado"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__mass_mailing_id
+#, fuzzy
 msgid "Mass Mailing"
-msgstr ""
+msgstr "Correo masivo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__campaign_id
+#, fuzzy
 msgid "Mass Mailing Campaign"
-msgstr ""
+msgstr "Campaña de correo masivo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__mass_mailing_name
+#, fuzzy
 msgid "Mass Mailing Name"
-msgstr ""
+msgstr "Nome do correo masivo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__member_ids
+#, fuzzy
 msgid "Member"
-msgstr ""
+msgstr "Membro"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_gateway_form_view
+#, fuzzy
 msgid "Members"
-msgstr ""
+msgstr "Membros"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_guest_manage_form_view
+#, fuzzy
 msgid "Merge"
-msgstr ""
+msgstr "Fusionar"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_message
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link__message_id
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send__message_id
+#, fuzzy
 msgid "Message"
-msgstr ""
+msgstr "Mensaxe"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_notification
+#, fuzzy
 msgid "Message Notifications"
-msgstr ""
+msgstr "Notificacións de mensaxes"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__record_name
+#, fuzzy
 msgid "Message Record Name"
-msgstr ""
+msgstr "Nome de rexistro da mensaxe"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__message_type
+#, fuzzy
 msgid ""
 "Message type: email for email message, notification for system message, "
 "comment for other messages such as user replies"
 msgstr ""
+"Tipo de mensaxe: email para mensaxes de correo, notification para mensaxes "
+"do sistema, comment para outros tipos de mensaxe como respostas de usuarios."
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__name
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/gateway_follower/gateway_follower.xml:0
-#, python-format
+#, fuzzy, python-format
 msgid "Not selected"
-msgstr ""
+msgstr "Non seleccionado"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_notification__notification_type
+#, fuzzy
 msgid "Notification Type"
-msgstr ""
+msgstr "Tipo de notificación"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__notify
+#, fuzzy
 msgid "Notify followers"
-msgstr ""
+msgstr "Notificar aos seguidores"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__notify
+#, fuzzy
 msgid "Notify followers of the document (mass post only)"
-msgstr ""
+msgstr "Notificar aos seguidores do documento (só para envíos masivos)"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__object_attachment_ids
+#, fuzzy
 msgid "Object Attachments"
-msgstr ""
+msgstr "Anexos do obxecto"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__lang
+#, fuzzy
 msgid ""
 "Optional translation language (ISO code) to select when sending out an "
 "email. If not set, the english version will be used. This should usually be "
 "a placeholder expression that provides the appropriate language, e.g. {{ "
 "object.partner_id.lang }}."
 msgstr ""
+"Idioma de tradución opcional (código ISO) a seleccionar para o envío de "
+"correos electrónicos. Se non se selecciona esta opción, utilizarase a "
+"versión en inglés. Polo xeral, úsase unha expresión de marcador de posición "
+"para indicar o idioma adecuado, por exemplo, {{ object.partner_id.lang }}."
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__reply_to_mode
+#, fuzzy
 msgid ""
 "Original Discussion: Answers go in the original document discussion thread. \n"
 " Another Email Address: Answers go to the email address mentioned in the tracking message-id instead of original document discussion thread. \n"
 " This has an impact on the generated message-id."
 msgstr ""
+"Conversación orixinal: as respostas diríxense ao fío de conversación do "
+"documento orixinal.\n"
+"Outro enderezo de correo electrónico: as respostas diríxense ao enderezo de "
+"correo electrónico mencionado no message-id de seguimento en lugar de ao fío "
+"de discusión do documento orixinal.\n"
+"Isto ten un impacto no message-id xerado."
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_mail__gateway_message_id
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message__gateway_message_id
+#, fuzzy
 msgid "Original gateway message"
-msgstr ""
+msgstr "Mensaxe de pasarela orixinal"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__mail_server_id
+#, fuzzy
 msgid "Outgoing mail server"
-msgstr ""
+msgstr "Servidor de correo saínte"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__parent_id
+#, fuzzy
 msgid "Parent Message"
-msgstr ""
+msgstr "Mensaxe pai"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_guest_manage__partner_id
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_send__partner_id
 #: model:ir.model.fields,field_description:mail_gateway.field_res_partner_gateway_channel__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: mail_gateway
 #: model:ir.model.constraint,message:mail_gateway.constraint_res_partner_gateway_channel_unique_partner_gateway
+#, fuzzy
 msgid "Partner can only have one configuration for each gateway."
-msgstr ""
+msgstr "O contacto só pode ter unha configuración por cada pasarela."
 
 #. module: mail_gateway
 #: model:ir.model.fields.selection,name:mail_gateway.selection__mail_gateway__integrated_webhook_state__pending
+#, fuzzy
 msgid "Pending"
-msgstr ""
+msgstr "Pendente"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_message_gateway_link__resource_ref
+#, fuzzy
 msgid "Record reference"
-msgstr ""
+msgstr "Referencia do rexistro"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__res_id
+#, fuzzy
 msgid "Related Document ID"
-msgstr ""
+msgstr "ID do documento relacionado"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__model
+#, fuzzy
 msgid "Related Document Model"
-msgstr ""
+msgstr "Modelo de documento relacionado"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_gateway_form_view
+#, fuzzy
 msgid "Remove Webhook"
-msgstr ""
+msgstr "Eliminar webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__render_model
+#, fuzzy
 msgid "Rendering Model"
-msgstr ""
+msgstr "Modelo de visualización"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__reply_to_mode
+#, fuzzy
 msgid "Replies"
-msgstr ""
+msgstr "Respostas"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__reply_to
+#, fuzzy
 msgid "Reply To"
-msgstr ""
+msgstr "Responder a"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__reply_to
+#, fuzzy
 msgid ""
 "Reply email address. Setting the reply_to bypasses the automatic thread "
 "creation."
 msgstr ""
+"Enderezo de correo electrónico de resposta. Ao establecer o reply_to omítese "
+"a creación automática de fíos."
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_message_gateway_send_form_view
+#, fuzzy
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_mail_message_gateway_send
+#, fuzzy
 msgid "Send Message through gateway"
-msgstr ""
+msgstr "Enviar mensaxe a través da pasarela"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/models/message_action_view.esm.js:0
 #: code:addons/mail_gateway/static/src/models/message_action_view.esm.js:0
-#, python-format
+#, fuzzy, python-format
 msgid "Send with gateway"
-msgstr ""
+msgstr "Enviar coa pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__subject
+#, fuzzy
 msgid "Subject"
-msgstr ""
+msgstr "Asunto"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__subtype_id
+#, fuzzy
 msgid "Subtype"
-msgstr ""
+msgstr "Subtipo"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_res_partner_gateway_channel
+#, fuzzy
 msgid "Technical data used to get the gateway author"
-msgstr ""
+msgstr "Datos técnicos usados para obter o autor da pasarela"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_compose_gateway_message__auto_delete
+#, fuzzy
 msgid ""
 "This option permanently removes any track of email after it's been sent, "
 "including from the Technical menu in the Settings, in order to preserve "
 "storage space of your Odoo database."
 msgstr ""
+"Esta opción elimina calquera rastro do envío do correo, incluído o menú "
+"Técnico nos Axustes, para preservar o espazo de almacenamento da súa base de "
+"datos Odoo."
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/composer/composer.xml:0
-#, python-format
+#, fuzzy, python-format
 msgid "To:"
-msgstr ""
+msgstr "A:"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__token
+#, fuzzy
 msgid "Token"
-msgstr ""
+msgstr "Token"
 
 #. module: mail_gateway
 #: model:ir.model.constraint,message:mail_gateway.constraint_mail_gateway_mail_gateway_token
+#, fuzzy
 msgid "Token must be unique"
-msgstr ""
+msgstr "O token debe ser único"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__message_type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: mail_gateway
 #: model_terms:ir.ui.view,arch_db:mail_gateway.mail_gateway_form_view
+#, fuzzy
 msgid "Update Webhook"
-msgstr ""
+msgstr "Actualizar webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__use_active_domain
+#, fuzzy
 msgid "Use active domain"
-msgstr ""
+msgstr "Usar o dominio activo"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__template_id
+#, fuzzy
 msgid "Use template"
-msgstr ""
+msgstr "Usar modelo"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_res_users
 #: model:res.groups,name:mail_gateway.gateway_user
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_gateway__webhook_user_id
+#, fuzzy
 msgid "User that will create the messages"
-msgstr ""
+msgstr "Usuario que creará as mensaxes"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__webhook_key
+#, fuzzy
 msgid "Webhook Key"
-msgstr ""
+msgstr "Clave do webhook"
 
 #. module: mail_gateway
 #: model:ir.model.constraint,message:mail_gateway.constraint_mail_gateway_mail_gateway_webhook_key
+#, fuzzy
 msgid "Webhook Key must be unique"
-msgstr ""
+msgstr "A clave do webhook debe ser única"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__webhook_secret
+#, fuzzy
 msgid "Webhook Secret"
-msgstr ""
+msgstr "Segredo de webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__webhook_url
+#, fuzzy
 msgid "Webhook Url"
-msgstr ""
+msgstr "URL do webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_gateway__webhook_user_id
+#, fuzzy
 msgid "Webhook User"
-msgstr ""
+msgstr "Usuario de webhook"
 
 #. module: mail_gateway
 #: model:ir.model.fields,help:mail_gateway.field_mail_gateway__has_new_channel_security
+#, fuzzy
 msgid ""
 "When checked, channels are not created automatically. Usable on Telegram"
 msgstr ""
+"Cando está marcado, as canles non se crean automaticamente. Utilizable en "
+"Telegram"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__wizard_channel_ids
+#, fuzzy
 msgid "Wizard Channel"
-msgstr ""
+msgstr "Asistente de canle"
 
 #. module: mail_gateway
 #: model:ir.model.fields,field_description:mail_gateway.field_mail_compose_gateway_message__wizard_partner_ids
+#, fuzzy
 msgid "Wizard Partner"
-msgstr ""
+msgstr "Asistente de contacto"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/message/message.xml:0
-#, python-format
+#, fuzzy, python-format
 msgid "document"
-msgstr ""
+msgstr "documento"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/chatter/chatter.xml:0
-#, python-format
+#, fuzzy, python-format
 msgid "gateway"
-msgstr ""
+msgstr "pasarela"
 
 #. module: mail_gateway
 #. odoo-javascript
 #: code:addons/mail_gateway/static/src/components/message/message.xml:0
-#, python-format
+#, fuzzy, python-format
 msgid "on"
-msgstr ""
+msgstr "o"
 
 #. module: mail_gateway
 #: model:ir.model,name:mail_gateway.model_ir_websocket
+#, fuzzy
 msgid "websocket message handling"
-msgstr ""
+msgstr "xestión de mensaxes de WebSocket"
