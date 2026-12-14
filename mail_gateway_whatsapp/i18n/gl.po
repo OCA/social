@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:47+0000\n"
+"PO-Revision-Date: 2026-12-14 14:29+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -70,33 +70,39 @@ msgstr "Anada un número novo."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__af
+#, fuzzy
 msgid "Afrikaans"
-msgstr ""
+msgstr "Afrikaans"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sq
+#, fuzzy
 msgid "Albanian"
-msgstr ""
+msgstr "Albanés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__approved
+#, fuzzy
 msgid "Approved"
-msgstr ""
+msgstr "Aprobado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ar
+#, fuzzy
 msgid "Arabic"
-msgstr ""
+msgstr "Árabe"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__archived
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_guest_manage
+#, fuzzy
 msgid "Assign gateway guest to a partner"
-msgstr ""
+msgstr "Asignar o convidado da pasarela a un contacto"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_attachment_count
@@ -105,23 +111,27 @@ msgstr "Reconto de arquivos adxuntos"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__category__authentication
+#, fuzzy
 msgid "Authentication"
-msgstr ""
+msgstr "Autenticación"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__az
+#, fuzzy
 msgid "Azerbaijani"
-msgstr ""
+msgstr "Azerí"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid "Back to draft"
-msgstr ""
+msgstr "Volver a borrador"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__bn
+#, fuzzy
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalí"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__mobile_blacklisted
@@ -136,8 +146,9 @@ msgstr "O teléfono da lista negra nun teléfono"
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__body
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid "Body"
-msgstr ""
+msgstr "Contido"
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
@@ -148,8 +159,9 @@ msgstr "O corpo é requirido"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__bg
+#, fuzzy
 msgid "Bulgarian"
-msgstr ""
+msgstr "Búlgaro"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.whatsapp_composer_form_view
@@ -158,28 +170,33 @@ msgstr "Cancelar"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ca
+#, fuzzy
 msgid "Catalan"
-msgstr ""
+msgstr "Catalán"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__category
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__zh_cn
+#, fuzzy
 msgid "Chinese (CHN)"
-msgstr ""
+msgstr "Chinés (CHN)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__zh_hk
+#, fuzzy
 msgid "Chinese (HKG)"
-msgstr ""
+msgstr "Chinés (HKG)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__zh_tw
+#, fuzzy
 msgid "Chinese (TAI)"
-msgstr ""
+msgstr "Chinés (TAI)"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -188,8 +205,9 @@ msgstr "Pulsa en <b>Editar</b>  na área do webhook."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_whatsapp_composer
@@ -249,28 +267,33 @@ msgstr "Creando a aplicación desde o desarrollador de meta"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__hr
+#, fuzzy
 msgid "Croatian"
-msgstr ""
+msgstr "Croata"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__cs
+#, fuzzy
 msgid "Czech"
-msgstr ""
+msgstr "Checo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__da
+#, fuzzy
 msgid "Danish"
-msgstr ""
+msgstr "Danés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__deleted
+#, fuzzy
 msgid "Deleted"
-msgstr ""
+msgstr "Eliminado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__disabled
+#, fuzzy
 msgid "Disabled"
-msgstr ""
+msgstr "Desactivado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_channel
@@ -295,23 +318,27 @@ msgstr "Nome do Documento do Modelo"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid "Download Templates"
-msgstr ""
+msgstr "Descargar modelos"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.constraint,message:mail_gateway_whatsapp.constraint_mail_whatsapp_template_unique_name_gateway_id
+#, fuzzy
 msgid "Duplicate name is not allowed for Gateway."
-msgstr ""
+msgstr "Non se permite o nome duplicado para Gateway."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__nl
+#, fuzzy
 msgid "Dutch"
-msgstr ""
+msgstr "Neerlandés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_thread
@@ -320,28 +347,33 @@ msgstr "Correo electrónico"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__en
+#, fuzzy
 msgid "English"
-msgstr ""
+msgstr "Inglés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__en_gb
+#, fuzzy
 msgid "English (UK)"
-msgstr ""
+msgstr "Inglés (Reino Unido)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__en_us
+#, fuzzy
 msgid "English (US)"
-msgstr ""
+msgstr "Inglés (EE. UU.)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__et
+#, fuzzy
 msgid "Estonian"
-msgstr ""
+msgstr "Estonio"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid "Export Template"
-msgstr ""
+msgstr "Exportar modelo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__failed_message_ids
@@ -359,8 +391,9 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__fil
+#, fuzzy
 msgid "Filipino"
-msgstr ""
+msgstr "Filipino"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_whatsapp_composer__find_gateway
@@ -369,8 +402,9 @@ msgstr "Buscar Gateway"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__fi
+#, fuzzy
 msgid "Finnish"
-msgstr ""
+msgstr "Finés"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -389,13 +423,15 @@ msgstr "Seguidores (Partners)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__footer
+#, fuzzy
 msgid "Footer"
-msgstr ""
+msgstr "Pé de páxina"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__fr
+#, fuzzy
 msgid "French"
-msgstr ""
+msgstr "Francés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__gateway_id
@@ -410,13 +446,15 @@ msgstr "Tipo de Gateway"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ka
+#, fuzzy
 msgid "Georgian"
-msgstr ""
+msgstr "Xeorxiano"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__de
+#, fuzzy
 msgid "German"
-msgstr ""
+msgstr "Alemán"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -433,13 +471,15 @@ msgstr "Vaia a <b>Whatsapp / Configuración API</b>."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__el
+#, fuzzy
 msgid "Greek"
-msgstr ""
+msgstr "Grego"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__gu
+#, fuzzy
 msgid "Gujarati"
-msgstr ""
+msgstr "Gujarati"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__has_message
@@ -448,28 +488,33 @@ msgstr "Ten mensaxes"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ha
+#, fuzzy
 msgid "Hausa"
-msgstr ""
+msgstr "Hausa"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__header
+#, fuzzy
 msgid "Header"
-msgstr ""
+msgstr "Cabeceira"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__he
+#, fuzzy
 msgid "Hebrew"
-msgstr ""
+msgstr "Hebreo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__hi
+#, fuzzy
 msgid "Hindi"
-msgstr ""
+msgstr "Hindi"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__hu
+#, fuzzy
 msgid "Hungarian"
-msgstr ""
+msgstr "Húngaro"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__id
@@ -515,8 +560,9 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__in_appeal
+#, fuzzy
 msgid "In Appeal"
-msgstr ""
+msgstr "En Apelación"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__mobile_blacklisted
@@ -542,13 +588,15 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__id
+#, fuzzy
 msgid "Indonesian"
-msgstr ""
+msgstr "Indonesio"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ga
+#, fuzzy
 msgid "Irish"
-msgstr ""
+msgstr "Irlandés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_is_follower
@@ -557,58 +605,69 @@ msgstr "É seguidor"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_whatsapp_composer__is_required_template
+#, fuzzy
 msgid "Is Required Template"
-msgstr ""
+msgstr "É modelo requirido"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__is_supported
+#, fuzzy
 msgid "Is Supported"
-msgstr ""
+msgstr "É compatible"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__it
+#, fuzzy
 msgid "Italian"
-msgstr ""
+msgstr "Italiano"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ja
+#, fuzzy
 msgid "Japanese"
-msgstr ""
+msgstr "Xaponés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__kn
+#, fuzzy
 msgid "Kannada"
-msgstr ""
+msgstr "Kannada"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__kk
+#, fuzzy
 msgid "Kazakh"
-msgstr ""
+msgstr "Kazako"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__rw_rw
+#, fuzzy
 msgid "Kinyarwanda"
-msgstr ""
+msgstr "Kinyarwanda"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ko
+#, fuzzy
 msgid "Korean"
-msgstr ""
+msgstr "Coreano"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ky_kg
+#, fuzzy
 msgid "Kyrgyz (Kyrgyzstan)"
-msgstr ""
+msgstr "Kirguiz (Kirguistán)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__language
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__lo
+#, fuzzy
 msgid "Lao"
-msgstr ""
+msgstr "Laosiano"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template____last_update
@@ -630,28 +689,33 @@ msgstr "Última modificación o"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__lv
+#, fuzzy
 msgid "Latvian"
-msgstr ""
+msgstr "Letón"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__limit_exceeded
+#, fuzzy
 msgid "Limit Exceeded"
-msgstr ""
+msgstr "Límite excedido"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__lt
+#, fuzzy
 msgid "Lithuanian"
-msgstr ""
+msgstr "Lituano"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__mk
+#, fuzzy
 msgid "Macedonian"
-msgstr ""
+msgstr "Macedonio"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_compose_gateway_message
+#, fuzzy
 msgid "Mail Compose Gateway Message"
-msgstr ""
+msgstr "Mensaxe da pasarela de redacción de correo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_gateway
@@ -660,8 +724,9 @@ msgstr "Gateway de correo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_whatsapp_template
+#, fuzzy
 msgid "Mail WhatsApp template"
-msgstr ""
+msgstr "Modelo de WhatsApp de correo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_main_attachment_id
@@ -670,23 +735,27 @@ msgstr "Adxunto principal"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ms
+#, fuzzy
 msgid "Malay"
-msgstr ""
+msgstr "Malaio"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ml
+#, fuzzy
 msgid "Malayalam"
-msgstr ""
+msgstr "Malayalam"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__mr
+#, fuzzy
 msgid "Marathi"
-msgstr ""
+msgstr "Marathi"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__category__marketing
+#, fuzzy
 msgid "Marketing"
-msgstr ""
+msgstr "Márketing"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_whatsapp_composer__body
@@ -705,8 +774,9 @@ msgstr "Erro na entrega da mensaxe"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_search
+#, fuzzy
 msgid "Message Search"
-msgstr ""
+msgstr "Busca de mensaxes"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__message_content
@@ -715,8 +785,9 @@ msgstr "Contido da mensaxe, que só se utilizará nas procuras"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__message_search
+#, fuzzy
 msgid "Message search, to be used only in searches"
-msgstr ""
+msgstr "Busca de mensaxes, que se utilizará só nas buscas"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_ids
@@ -738,13 +809,15 @@ msgstr "Mimetype non é válido"
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__name
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__nb
+#, fuzzy
 msgid "Norwegian"
-msgstr ""
+msgstr "Noruegués"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_whatsapp_composer__number_field_name
@@ -802,23 +875,27 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__paused
+#, fuzzy
 msgid "Paused"
-msgstr ""
+msgstr "Pausado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__pending
+#, fuzzy
 msgid "Pending"
-msgstr ""
+msgstr "Pendente"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__pending_deletion
+#, fuzzy
 msgid "Pending Deletion"
-msgstr ""
+msgstr "Pendente de eliminación"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__fa
+#, fuzzy
 msgid "Persian"
-msgstr ""
+msgstr "Persa"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__phone_sanitized_blacklisted
@@ -839,18 +916,21 @@ msgstr "Teléfono/Móbil"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__pl
+#, fuzzy
 msgid "Polish"
-msgstr ""
+msgstr "Polaco"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__pt_br
+#, fuzzy
 msgid "Portuguese (BR)"
-msgstr ""
+msgstr "Portugués (Brasil)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__pt_pt
+#, fuzzy
 msgid "Portuguese (POR)"
-msgstr ""
+msgstr "Portugués (Portugal)"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -859,23 +939,27 @@ msgstr "Pulse o botón de integrar webhook."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__pa
+#, fuzzy
 msgid "Punjabi"
-msgstr ""
+msgstr "Panyabí"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__rejected
+#, fuzzy
 msgid "Rejected"
-msgstr ""
+msgstr "Rexeitado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ro
+#, fuzzy
 msgid "Romanian"
-msgstr ""
+msgstr "Romanés"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ru
+#, fuzzy
 msgid "Russian"
-msgstr ""
+msgstr "Ruso"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__phone_sanitized
@@ -927,8 +1011,9 @@ msgstr "Envíe unha mensaxe de Whatsapp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sr
+#, fuzzy
 msgid "Serbian"
-msgstr ""
+msgstr "Serbio"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -950,113 +1035,135 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sk
+#, fuzzy
 msgid "Slovak"
-msgstr ""
+msgstr "Eslovaco"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sl
+#, fuzzy
 msgid "Slovenian"
-msgstr ""
+msgstr "Esloveno"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__es
+#, fuzzy
 msgid "Spanish"
-msgstr ""
+msgstr "Español"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__es_ar
+#, fuzzy
 msgid "Spanish (ARG)"
-msgstr ""
+msgstr "Español (Arxentina)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__es_mx
+#, fuzzy
 msgid "Spanish (MEX)"
-msgstr ""
+msgstr "Español (México)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__es_es
+#, fuzzy
 msgid "Spanish (SPA)"
-msgstr ""
+msgstr "Español (España)"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__state
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_search
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sw
+#, fuzzy
 msgid "Swahili"
-msgstr ""
+msgstr "Suahili"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sv
+#, fuzzy
 msgid "Swedish"
-msgstr ""
+msgstr "Sueco"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid "Sync Template"
-msgstr ""
+msgstr "Sincronizar modelo"
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_gateway.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Synchronization successfully."
-msgstr ""
+msgstr "Sincronización realizada correctamente."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ta
+#, fuzzy
 msgid "Tamil"
-msgstr ""
+msgstr "Támil"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__te
+#, fuzzy
 msgid "Telugu"
-msgstr ""
+msgstr "Telugu"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_whatsapp_composer__template_id
+#, fuzzy
 msgid "Template"
-msgstr ""
+msgstr "Modelo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__template_name
+#, fuzzy
 msgid "Template Name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template__template_uid
+#, fuzzy
 msgid "Template Uid"
-msgstr ""
+msgstr "UID do modelo"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid "Templates"
-msgstr ""
+msgstr "Modelos"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__th
+#, fuzzy
 msgid "Thai"
-msgstr ""
+msgstr "Tailandés"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid ""
 "This template is not supported because has <strong>variables</strong> or "
 "<strong>buttons</strong>."
 msgstr ""
+"Este modelo non é compatible porque ten <strong>variables</strong> ou "
+"<strong>botóns</strong>."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__tr
+#, fuzzy
 msgid "Turkish"
-msgstr ""
+msgstr "Turco"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__uk
+#, fuzzy
 msgid "Ukrainian"
-msgstr ""
+msgstr "Ucraíno"
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
@@ -1067,18 +1174,21 @@ msgstr "Non é posible enviar esta mensaxe de Whatsapp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__ur
+#, fuzzy
 msgid "Urdu"
-msgstr ""
+msgstr "Urdu"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__category__utility
+#, fuzzy
 msgid "Utility"
-msgstr ""
+msgstr "Utilidade"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__uz
+#, fuzzy
 msgid "Uzbek"
-msgstr ""
+msgstr "Uzbeko"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -1087,15 +1197,16 @@ msgstr "Verifique e garde este wizard."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__vi
+#, fuzzy
 msgid "Vietnamese"
-msgstr ""
+msgstr "Vietnamita"
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_gateway.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "WathsApp Templates"
-msgstr ""
+msgstr "Modelos de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__website_message_ids
@@ -1115,14 +1226,15 @@ msgstr "WhatsApp"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_gateway.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "WhatsApp Account is required to import templates."
-msgstr ""
+msgstr "Requírese unha conta de WhatsApp para importar modelos."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.actions.act_window,name:mail_gateway_whatsapp.action_mail_whatsapp_template_gateway
+#, fuzzy
 msgid "WhatsApp Templates"
-msgstr ""
+msgstr "Modelos de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #. odoo-javascript
@@ -1133,13 +1245,15 @@ msgstr "WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_account_id
+#, fuzzy
 msgid "Whatsapp Account"
-msgstr ""
+msgstr "Conta de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.whatsapp_composer_form_view
+#, fuzzy
 msgid "Whatsapp Composer"
-msgstr ""
+msgstr "Compositor de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_from_phone
@@ -1159,13 +1273,15 @@ msgstr "Clave de seguridade de Whatsapp"
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_compose_gateway_message__whatsapp_template_id
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_template_ids
+#, fuzzy
 msgid "Whatsapp Template"
-msgstr ""
+msgstr "Modelo de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_template_count
+#, fuzzy
 msgid "Whatsapp Template Count"
-msgstr ""
+msgstr "Reconto de modelos de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_version
