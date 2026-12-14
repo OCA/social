@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-29 23:46+0000\n"
-"Last-Translator: Marcos Chavarría Teijeiro <chavarria1991@gmail.com>\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -124,8 +124,9 @@ msgstr "Arquivado"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_guest_manage
+#, fuzzy
 msgid "Assign gateway guest to a partner"
-msgstr ""
+msgstr "Asignar o convidado da pasarela a un contacto"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__message_attachment_count
@@ -433,15 +434,21 @@ msgstr "Campo"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid "Field template variables %(variables)s must be associated with a field."
 msgstr ""
+"As variables de modelo de campo %(variables)s deben estar asociadas a un "
+"campo."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__phone_sanitized
+#, fuzzy
 msgid ""
 "Field used to store sanitized phone number. Helps speeding up searches and "
 "comparisons."
 msgstr ""
+"Campo utilizado para almacenar o número de teléfono depurado. Axuda a "
+"acelerar as procuras e as comparacións."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__fil
@@ -507,9 +514,12 @@ msgstr "Alemán"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Go to <b>Users / System Users</b> and create a new one with administrator"
 msgstr ""
+"Vaia a <b> Usuarios / Usuarios do sistema</b> e cree un novo como "
+"administrador"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -577,6 +587,7 @@ msgstr "Se está marcado, algúns mensaxes tiveron erros ao entregarse."
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "If no error is raised, refresh this gateway data, and you should see that it "
 "is integrated.\n"
@@ -585,34 +596,52 @@ msgid ""
 "                                If an error is raised, check that the fields "
 "are filled properly and that facebook server is able to access your server."
 msgstr ""
+"Se non se produce ningún erro, actualice os datos do Gateway e verá que está "
+"integrada. \n"
+"                            Debería poder enviar e recibir mensaxes\n"
+"                             Se se produce un erro, comprobe que os campos "
+"se encheron correctamente e que o servidor de facebook pode acceder ao seu "
+"servidor."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__phone_sanitized_blacklisted
+#, fuzzy
 msgid ""
 "If the sanitized phone number is on the blacklist, the contact won't receive "
 "mass mailing sms anymore, from any list"
 msgstr ""
+"Se o teléfono depurado está na lista negra, o contacto xa non recibirá "
+"envíos masivos de sms desde ningunha lista."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__state__in_appeal
+#, fuzzy
 msgid "In Appeal"
-msgstr ""
+msgstr "En Apelación"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__mobile_blacklisted
+#, fuzzy
 msgid ""
 "Indicates if a blacklisted sanitized phone number is a mobile number. Helps "
 "distinguish which number is blacklisted             when there is both a "
 "mobile and phone field in a model."
 msgstr ""
+"Indica se o número de teléfono na lista negra é un número móbil. Serve para "
+"distinguir que número está na lista negra cando hai un campo de móbil e "
+"outro de teléfono fixo nun modelo."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__phone_blacklisted
+#, fuzzy
 msgid ""
 "Indicates if a blacklisted sanitized phone number is a phone number. Helps "
 "distinguish which number is blacklisted             when there is both a "
 "mobile and phone field in a model."
 msgstr ""
+"Indica se o número de teléfono na lista negra é un teléfono fixo. Serve para "
+"distinguir que número está na lista negra cando hai un campo de móbil e "
+"outro de teléfono fixo nun modelo."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__id
@@ -732,8 +761,9 @@ msgstr "Macedonio"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_compose_gateway_message
+#, fuzzy
 msgid "Mail Compose Gateway Message"
-msgstr ""
+msgstr "Mensaxe da pasarela de redacción de correo"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model,name:mail_gateway_whatsapp.model_mail_gateway
@@ -843,18 +873,25 @@ msgstr ""
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "On the wizard, fill the URL field with <b>Webhook URL</b> field of the "
 "gateway. For the verification identifier, use the <b>Whatsapp Security Key</"
 "b> field."
 msgstr ""
+"No asistente, encha o campo URL co campo <b>Webhook URL</b> do Gateway. Para "
+"a verificación de identidade, use <b>o campo clave de seguridade de "
+"Whatsapp</b>."
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Once it is created, Generate a new token related to the created app with no "
 "expiry and give access to all whatsapp permissions."
 msgstr ""
+"Unha vez estea creado, xere un novo token relacionado coa aplicación creada "
+"de forma permanente para dar acceso a todos os permisos de Whatsapp."
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
@@ -987,15 +1024,19 @@ msgstr "Seleccione un nome e creao"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Select the <b>Other</b> option, then <b>Business</b> in order to create "
 "Whatsapp manager"
 msgstr ""
+"Seleccione a <b>outra</b>opción, despois <b>Negocio</b>para crear un xestor "
+"de Whatsapp"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid "Select the Whatsapp API on the products of the application"
-msgstr ""
+msgstr "Seleccione os produtos da aplicación en Whatsapp > Configuración da API"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -1017,10 +1058,13 @@ msgstr "Enviar Mensaxe de Whatsapp"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/ir_actions_server.py:0
+#, fuzzy
 msgid ""
 "Sending WhatsApp message can only be done on a non transient mail.thread "
 "model"
 msgstr ""
+"O envío de mensaxes de WhatsApp só se pode realizar nun modelo mail.thread "
+"non transitorio"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template_button__sequence
@@ -1039,8 +1083,9 @@ msgstr "Acción de Servidor"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid "Setting webhook and version"
-msgstr ""
+msgstr "Configuración de webhook e versión"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.whatsapp_composer_form_view
@@ -1049,10 +1094,12 @@ msgstr "Amosar Chat"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Show the secret key of the application and copy it to the <b>Webhook secret</"
 "b> field."
 msgstr ""
+"Prema na clave secreta da aplicación e cópiea no campo<b>Webhook secret</b>."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__sk
@@ -1146,10 +1193,13 @@ msgstr "UID do modelo"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid ""
 "Template variable should be in format {{number}}. Cannot parse '%"
 "(placeholder)s'"
 msgstr ""
+"A variable do modelo debe ter o formato {{number}}. Non se pode analizar '%"
+"(placeholder)s'"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -1164,8 +1214,9 @@ msgstr "Tailandés"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid "The placeholder for a button can only be {{1}}."
-msgstr ""
+msgstr "O marcador de posición para un botón só pode ser {{1}}."
 
 #. module: mail_gateway_whatsapp
 #. odoo-python
@@ -1175,10 +1226,13 @@ msgstr "Debería haber exactamente 1 variable no cabeceiro."
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.view_mail_whatsapp_template_form
+#, fuzzy
 msgid ""
 "This template is not supported because has <strong>variables</strong> or "
 "<strong>buttons</strong>."
 msgstr ""
+"Este modelo non é compatible porque ten <strong>variables</strong> ou "
+"<strong>botóns</strong>."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__tr
@@ -1195,6 +1249,7 @@ msgstr "Tipo"
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_ir_actions_server__state
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_ir_cron__state
+#, fuzzy
 msgid ""
 "Type of server action. The following values are available:\n"
 "- 'Update a Record': update the values of a record\n"
@@ -1209,6 +1264,19 @@ msgid ""
 "- 'Execute Existing Actions': define an action that triggers several other "
 "server actions\n"
 msgstr ""
+"Tipo de acción de servidor. Os seguintes valores están dispoñibles:\n"
+"- 'Actualizar un rexistro': actualizar os valores dun rexistro\n"
+"- 'Crear actividade': crear unha actividade (Conversas)\n"
+"- 'Enviar correo electrónico': publicar unha mensaxe, unha nota ou enviar un "
+"correo electrónico (Conversas)\n"
+"- 'Enviar SMS': enviar SMS e rexistralos nos documentos (SMS)- 'Engadir ou "
+"retirar seguidores': engadir ou retirar seguidores dun rexistro (Conversas)\n"
+"- 'Crear rexistro': crear un novo rexistro con novos valores\n"
+"- 'Executar código': un bloque de código Python que se executará\n"
+"- 'Enviar notificación webhook': enviar unha solicitude POST a un sistema "
+"externo, tamén coñecido como Webhook\n"
+"- 'Executar accións existentes': definir unha acción que activa outras "
+"accións de servidor\n"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__uk
@@ -1249,8 +1317,9 @@ msgstr "Variábel"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid "Variable in the header should be used as {{1}}"
-msgstr ""
+msgstr "A variable na cabeceira debe utilizarse como {{1}}"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.constraint,message:mail_gateway_whatsapp.constraint_mail_whatsapp_template_variable_name_type_template_unique
@@ -1266,10 +1335,13 @@ msgstr "Variables"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid ""
 "Variables %(field_names)s do not seem to be valid field path for model %"
 "(model_name)s."
 msgstr ""
+"As variables %(field_names)s non parecen ser unha ruta de campo válida para "
+"o modelo %(model_name)s."
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
@@ -1295,13 +1367,15 @@ msgstr "Modelos de Whatsapp"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid "We were not able to fetch value of field: %(field)s"
-msgstr ""
+msgstr "Non puidemos obter o valor do campo: %(field)s"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_res_partner__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_whatsapp_template_button__website_url
@@ -1310,8 +1384,9 @@ msgstr "URL do sitio web"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,help:mail_gateway_whatsapp.field_res_partner__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_gateway__gateway_type__whatsapp
@@ -1362,8 +1437,9 @@ msgstr "Conta de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.whatsapp_composer_form_view
+#, fuzzy
 msgid "Whatsapp Composer"
-msgstr ""
+msgstr "Compositor de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_from_phone
@@ -1384,8 +1460,9 @@ msgstr "Servizos de Pasarela de WhatsApp"
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_ir_actions_server__whatsapp_partner
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_ir_cron__whatsapp_partner
+#, fuzzy
 msgid "Whatsapp Partner"
-msgstr ""
+msgstr "Empresa de WhatsApp"
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields,field_description:mail_gateway_whatsapp.field_mail_gateway__whatsapp_security_key
@@ -1418,8 +1495,9 @@ msgstr "Información da configuración de WhatsApp"
 #. module: mail_gateway_whatsapp
 #. odoo-python
 #: code:addons/mail_gateway_whatsapp/models/mail_whatsapp_template.py:0
+#, fuzzy
 msgid "You can not select field of %(model)s."
-msgstr ""
+msgstr "Non pode seleccionar o campo de %(model)s."
 
 #. module: mail_gateway_whatsapp
 #: model:ir.model.fields.selection,name:mail_gateway_whatsapp.selection__mail_whatsapp_template__language__zu
@@ -1433,5 +1511,6 @@ msgstr "p. ex. https://www.exemplo.gal"
 
 #. module: mail_gateway_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_gateway_whatsapp.mail_gateway_form_view
+#, fuzzy
 msgid "meta business site."
-msgstr ""
+msgstr "sitio de negocio de meta."
