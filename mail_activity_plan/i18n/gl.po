@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:47+0000\n"
+"PO-Revision-Date: 2026-12-14 14:29+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_activity_plan
 #: model:ir.model.fields,field_description:mail_activity_plan.field_mail_activity_plan__active
@@ -179,8 +179,9 @@ msgstr "Modelo"
 
 #. module: mail_activity_plan
 #: model:ir.model.fields,field_description:mail_activity_plan.field_mail_activity_plan__model
+#, fuzzy
 msgid "Model name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: mail_activity_plan
 #: model:ir.model.fields,field_description:mail_activity_plan.field_mail_activity_plan__name
@@ -211,13 +212,15 @@ msgstr "Rexistro"
 
 #. module: mail_activity_plan
 #: model:ir.model.fields,field_description:mail_activity_plan.field_wizard_mail_activity_plan__res_model
+#, fuzzy
 msgid "Res Model"
-msgstr ""
+msgstr "Modelo do recurso"
 
 #. module: mail_activity_plan
 #: model:ir.actions.act_window,name:mail_activity_plan.action_wizard_mail_activity_plan
+#, fuzzy
 msgid "Schedule Activity Plan"
-msgstr ""
+msgstr "Planificar o plan de actividades"
 
 #. module: mail_activity_plan
 #: model:ir.model.fields,field_description:mail_activity_plan.field_mail_activity_plan__sequence
@@ -232,10 +235,12 @@ msgstr "Resumo"
 
 #. module: mail_activity_plan
 #: model:ir.model,name:mail_activity_plan.model_wizard_mail_activity_plan
+#, fuzzy
 msgid "Wizard Mail Activity Plan"
-msgstr ""
+msgstr "Asistente do plan de actividades"
 
 #. module: mail_activity_plan
 #: model:ir.model,name:mail_activity_plan.model_wizard_mail_activity_plan_detail
+#, fuzzy
 msgid "Wizard Mail Activity Plan Detail"
-msgstr ""
+msgstr "Detalle do asistente do plan de actividades"
