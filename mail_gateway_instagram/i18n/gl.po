@@ -6,80 +6,102 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_gateway_instagram
 #: model_terms:ir.ui.view,arch_db:mail_gateway_instagram.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Copy the access token into <b>Token</b>, the Meta\n"
 "                                app secret into <b>Webhook Secret</b>, a verify\n"
 "                                token of your choice into <b>Instagram Security Key</b>,\n"
 "                                and the professional account IGID into <b>Instagram Account</b>."
 msgstr ""
+"Copie o token de acceso en <b>Token</b>, o segredo da aplicación\n"
+"                                de Meta en <b>Webhook Secret</b>, un token "
+"de verificación\n"
+"                                da súa elección en <b>Clave de seguridade de "
+"Instagram</b>\n"
+"                                e o IGID da conta profesional en <b>"
+"Instagram Account</b>."
 
 #. module: mail_gateway_instagram
 #: model:ir.model,name:mail_gateway_instagram.model_discuss_channel
+#, fuzzy
 msgid "Discussion Channel"
-msgstr ""
+msgstr "Canle de conversacións"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,field_description:mail_gateway_instagram.field_mail_gateway__gateway_type
+#, fuzzy
 msgid "Gateway Type"
-msgstr ""
+msgstr "Tipo de pasarela"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,help:mail_gateway_instagram.field_mail_gateway__instagram_version
+#, fuzzy
 msgid "Graph API version without the v prefix, for example 26.0."
-msgstr ""
+msgstr "Versión da Graph API sen o prefixo v, por exemplo 26.0."
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields.selection,name:mail_gateway_instagram.selection__mail_gateway__gateway_type__instagram
+#, fuzzy
 msgid "Instagram"
-msgstr ""
+msgstr "Instagram"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,field_description:mail_gateway_instagram.field_mail_gateway__instagram_account_id
+#, fuzzy
 msgid "Instagram Account"
-msgstr ""
+msgstr "Conta de Instagram"
 
 #. module: mail_gateway_instagram
 #: model:ir.model,name:mail_gateway_instagram.model_mail_gateway_instagram
+#, fuzzy
 msgid "Instagram Gateway services"
-msgstr ""
+msgstr "Servizos da pasarela de Instagram"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,field_description:mail_gateway_instagram.field_mail_gateway__instagram_security_key
+#, fuzzy
 msgid "Instagram Security Key"
-msgstr ""
+msgstr "Clave de seguridade de Instagram"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,field_description:mail_gateway_instagram.field_mail_gateway__instagram_version
+#, fuzzy
 msgid "Instagram Version"
-msgstr ""
+msgstr "Versión de Instagram"
 
 #. module: mail_gateway_instagram
 #: model_terms:ir.ui.view,arch_db:mail_gateway_instagram.mail_gateway_form_view
+#, fuzzy
 msgid "Instagram configuration"
-msgstr ""
+msgstr "Configuración de Instagram"
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,help:mail_gateway_instagram.field_mail_gateway__instagram_account_id
+#, fuzzy
 msgid "Instagram professional account ID (IGID) used in the send URL."
-msgstr ""
+msgstr "ID da conta profesional de Instagram (IGID) utilizada no URL de envío."
 
 #. module: mail_gateway_instagram
 #: model:ir.model,name:mail_gateway_instagram.model_mail_gateway
+#, fuzzy
 msgid "Mail Gateway"
-msgstr ""
+msgstr "Pasarela de correo"
 
 #. module: mail_gateway_instagram
 #: model_terms:ir.ui.view,arch_db:mail_gateway_instagram.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Open this tab, copy <b>Webhook URL</b> into the\n"
 "                                Meta app callback URL. Use <b>Instagram Security\n"
@@ -87,28 +109,48 @@ msgid ""
 "                                <b>messages</b> field only. Meta calls GET\n"
 "                                verification and the state becomes Integrated."
 msgstr ""
+"Abra esta lapela e copie <b>Webhook URL</b> no\n"
+"                                URL de retorno da aplicación de Meta. Use <b>"
+"Clave de seguridade\n"
+"                                de Instagram</b> como token de verificación. "
+"Subscriba só o\n"
+"                                campo <b>messages</b>. Meta chama á "
+"verificación\n"
+"                                GET e o estado pasa a Integrado."
 
 #. module: mail_gateway_instagram
 #: model_terms:ir.ui.view,arch_db:mail_gateway_instagram.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Set <b>Webhook Key</b> and <b>Webhook User</b>,\n"
 "                                save, then press <b>Integrate Webhook</b>."
 msgstr ""
+"Defina <b>Webhook Key</b> e <b>Webhook User</b>,\n"
+"                                garde e despois prema en <b>Integrar "
+"webhook</b>."
 
 #. module: mail_gateway_instagram
 #. odoo-python
 #: code:addons/mail_gateway_instagram/models/mail_gateway_instagram.py:0
+#, fuzzy
 msgid "Unable to send the Instagram message"
-msgstr ""
+msgstr "Non se puido enviar a mensaxe de Instagram"
 
 #. module: mail_gateway_instagram
 #: model_terms:ir.ui.view,arch_db:mail_gateway_instagram.mail_gateway_form_view
+#, fuzzy
 msgid ""
 "Use an Instagram professional (Business or Creator)\n"
 "                                account and a Meta app with Instagram Login."
 msgstr ""
+"Use unha conta profesional de Instagram (Business ou Creator)\n"
+"                                e unha aplicación de Meta con Instagram "
+"Login."
 
 #. module: mail_gateway_instagram
 #: model:ir.model.fields,help:mail_gateway_instagram.field_mail_gateway__instagram_security_key
+#, fuzzy
 msgid "Verify token Meta sends as hub.verify_token during webhook setup."
 msgstr ""
+"Token de verificación que Meta envía como hub.verify_token durante a "
+"configuración do webhook."
