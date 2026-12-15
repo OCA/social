@@ -6,451 +6,565 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "%(name)s (%(mimetype)s) is not a video and cannot be added to the videos of "
 "the post."
 msgstr ""
+"%(name)s (%(mimetype)s) non é un vídeo e non se pode engadir aos vídeos da "
+"publicación."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "%(name)s (%(mimetype)s) is not an image and cannot be added to the images of"
 " the post."
 msgstr ""
+"%(name)s (%(mimetype)s) non é unha imaxe e non se pode engadir ás imaxes da "
+"publicación."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "%(post)s has no active account: restore the account before publishing it."
 msgstr ""
+"%(post)s non ten ningunha conta activa: restaure a conta antes de publicala."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "%(post)s: cannot be cancelled because it is published or in the process of "
 "being published."
 msgstr ""
+"%(post)s: non se pode cancelar porque está publicada ou en proceso de "
+"publicación."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "%(posts)s cannot be modified because it is already published on "
 "%(accounts)s. Create a new post instead."
 msgstr ""
+"%(posts)s non se pode modificar porque xa está publicada en %(accounts)s. "
+"Cree unha publicación nova no seu lugar."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid "%(publication)s has the same media stored twice."
-msgstr ""
+msgstr "%(publication)s ten o mesmo ficheiro multimedia almacenado dúas veces."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid "%(publication)s references medias it does not have: %(medias)s."
 msgstr ""
+"%(publication)s fai referencia a ficheiros multimedia que non ten: %(medias)"
+"s."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__state
+#, fuzzy
 msgid ""
 "'Deleted' means the publication no longer exists on the social media "
 "although it is kept in Odoo for history."
 msgstr ""
+"«Eliminada» significa que a publicación xa non existe na rede social, aínda "
+"que se conserva en Odoo como histórico."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "<i class=\"fa fa-calendar me-1\" title=\"Date\" role=\"img\"/>"
-msgstr ""
+msgstr "<i class=\"fa fa-calendar me-1\" title=\"Data\" role=\"img\"/>"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid ""
 "<i class=\"fa fa-trash-o\" aria-hidden=\"true\"/>\n"
 "                                Deleted on"
 msgstr ""
+"<i class=\"fa fa-trash-o\" aria-hidden=\"true\"/>\n"
+"                                Eliminada o"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid ""
 "<i class=\"fa fa-video-camera me-1\" aria-hidden=\"true\"/>\n"
 "                            <span>This publication has a video on the social\n"
 "                                media. It was not downloaded, so it can only be\n"
 "                                watched there.</span>"
 msgstr ""
+"<i class=\"fa fa-video-camera me-1\" aria-hidden=\"true\"/>\n"
+"                            <span>Esta publicación ten un vídeo na rede\n"
+"                                social. Non se descargou, así que só se\n"
+"                                pode ver alí.</span>"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_media_post_preview
+#, fuzzy
 msgid "<span class=\"cursor-pointer show-more-message d-none\">see more</span>"
-msgstr ""
+msgstr "<span class=\"cursor-pointer show-more-message d-none\">ver máis</span>"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__access_token
+#, fuzzy
 msgid "Access Token"
-msgstr ""
+msgstr "Token de acceso"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__account_id
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__account_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__account_id
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__account_id
+#, fuzzy
 msgid "Account"
-msgstr ""
+msgstr "Conta"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_account
+#, fuzzy
 msgid "Account Linked to a Social Media"
-msgstr ""
+msgstr "Conta vinculada a unha rede social"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__account_remote_ref
+#, fuzzy
 msgid "Account Remote Reference"
-msgstr ""
+msgstr "Referencia remota da conta"
 
 #. module: social_media_base
 #: model:ir.actions.act_window,name:social_media_base.social_account_action
 #: model:ir.ui.menu,name:social_media_base.social_account_menu
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
+#, fuzzy
 msgid "Accounts"
-msgstr ""
+msgstr "Contas"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Accounts:"
-msgstr ""
+msgstr "Contas:"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_needaction
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_needaction
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__active
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__active
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_exception_decoration
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_state
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_type_icon
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
+#, fuzzy
 msgid "Add Post"
-msgstr ""
+msgstr "Engadir publicación"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
+#, fuzzy
 msgid "Add account"
-msgstr ""
+msgstr "Engadir conta"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__web_url
 #: model:ir.model.fields,help:social_media_base.field_social_web_url_mixin__web_url
+#, fuzzy
 msgid "Address of this record on the social media."
-msgstr ""
+msgstr "Enderezo deste rexistro na rede social."
 
 #. module: social_media_base
 #: model:res.groups,name:social_media_base.group_social_media_manager
+#, fuzzy
 msgid "Administrator"
-msgstr ""
+msgstr "Administrador"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/app/social_post_account_mixin.esm.js:0
+#, fuzzy
 msgid "All Images"
-msgstr ""
+msgstr "Todas as imaxes"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_wizard_social_account__csrf_state_token
+#, fuzzy
 msgid "Anti-CSRF state token used during the OAuth flow."
-msgstr ""
+msgstr "Token de estado anti-CSRF utilizado durante o fluxo de OAuth."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__any_failed_post
+#, fuzzy
 msgid "Any Failed Post"
-msgstr ""
+msgstr "Algunha publicación fallida"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Seguro que desexa eliminar esta publicación?"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid ""
 "Ask the social media again for the figures of the last days, instead of "
 "waiting for the next automatic pass. It imports no publication."
 msgstr ""
+"Volve pedir á rede social as cifras dos últimos días, en lugar de agardar "
+"pola seguinte pasada automática. Non se importa ningunha publicación."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
+#, fuzzy
 msgid ""
 "Ask the social media again for the publications and the figures of these "
 "accounts, instead of waiting for the next automatic pass."
 msgstr ""
+"Volve pedir á rede social as publicacións e as cifras destas contas, en "
+"lugar de agardar pola seguinte pasada automática."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.wizard_social_account_view_form
+#, fuzzy
 msgid "Associate"
-msgstr ""
+msgstr "Asociar"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_wizard_social_account
+#, fuzzy
 msgid "Associate Social Media Account"
-msgstr ""
+msgstr "Asociar conta de rede social"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_media_view_kanban
+#, fuzzy
 msgid "Associate account"
-msgstr ""
+msgstr "Asociar conta"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_attachment_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_attachment_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
+#, fuzzy
 msgid "Authorize Odoo on a social media and link one of its accounts."
-msgstr ""
+msgstr "Autoriza Odoo nunha rede social e vincula unha das súas contas."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_media_view_kanban
+#, fuzzy
 msgid ""
 "Authorize Odoo on this social media and link one of its accounts. It opens "
 "the association wizard of the social media."
 msgstr ""
+"Autoriza Odoo nesta rede social e vincula unha das súas contas. Abre o "
+"asistente de asociación da rede social."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid ""
 "Authorize this account again and refresh the keys and the token it publishes"
 " with."
 msgstr ""
+"Volve autorizar esta conta e actualiza as claves e o token cos que publica."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.wizard_social_account_view_form
+#, fuzzy
 msgid ""
 "Authorize this account again and refresh the keys and the token it publishes"
 " with. The account and its history are kept."
 msgstr ""
+"Volve autorizar esta conta e renova as claves e o token cos que publica. A "
+"conta e o seu historial consérvanse."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__avatar_1920
+#, fuzzy
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__avatar_1024
+#, fuzzy
 msgid "Avatar 1024"
-msgstr ""
+msgstr "Avatar 1024"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__avatar_128
+#, fuzzy
 msgid "Avatar 128"
-msgstr ""
+msgstr "Avatar 128"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__avatar_256
+#, fuzzy
 msgid "Avatar 256"
-msgstr ""
+msgstr "Avatar 256"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__avatar_512
+#, fuzzy
 msgid "Avatar 512"
-msgstr ""
+msgstr "Avatar 512"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid ""
 "Bring the post back to the lists it was taken out of. It publishes nothing "
 "by itself."
 msgstr ""
+"Devolve a publicación ás listas das que se sacou. Por si só non publica nada."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__campaign_id
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__campaign_id
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Campaign"
-msgstr ""
+msgstr "Campaña"
 
 #. module: social_media_base
 #: model:ir.ui.menu,name:social_media_base.utm_campaign_menu
+#, fuzzy
 msgid "Campaigns"
-msgstr ""
+msgstr "Campañas"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__can_manage_account
+#, fuzzy
 msgid "Can Manage Account"
-msgstr ""
+msgstr "Pode xestionar a conta"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.wizard_social_account_view_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__cancelled
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__click_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__click_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__click_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__click_count
+#, fuzzy
 msgid "Click Count"
-msgstr ""
+msgstr "Número de clics"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_clicks
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Clicks"
-msgstr ""
+msgstr "Clics"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__link_click_count
+#, fuzzy
 msgid ""
 "Clicks Odoo registered on the tracked links of the publications of this "
 "post. Different from 'Clicks', which is the figure the social media report."
 msgstr ""
+"Clics que Odoo rexistrou nas ligazóns rastrexadas das publicacións desta "
+"publicación. Distinto de «Clics», que é a cifra que reportan as redes "
+"sociais."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_utm_campaign__social_link_click_count
+#, fuzzy
 msgid ""
 "Clicks Odoo registered on the tracked links of the social media publications"
 " of this campaign. Part of the clicks of the campaign, not something to add "
 "to them."
 msgstr ""
+"Clics que Odoo rexistrou nas ligazóns rastrexadas das publicacións en redes "
+"sociais desta campaña. Forman parte dos clics da campaña, non son algo que "
+"haxa que lles sumar."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__link_click_count
+#, fuzzy
 msgid ""
 "Clicks Odoo registered on the tracked links of this publication. Different "
 "from 'Clicks', which is the figure the social media reports for the "
 "publication itself."
 msgstr ""
+"Clics que Odoo rexistrou nas ligazóns rastrexadas desta publicación. "
+"Distinto de «Clics», que é a cifra que a rede social reporta para a "
+"publicación en si."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Clicks:"
-msgstr ""
+msgstr "Clics:"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__comment_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__comment_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__comment_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__comment_count
+#, fuzzy
 msgid "Comment Count"
-msgstr ""
+msgstr "Número de comentarios"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_comments
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Comments"
-msgstr ""
+msgstr "Comentarios"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__company_id
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: social_media_base
 #: model:ir.ui.menu,name:social_media_base.social_configuration_menu
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_post_account_action
+#, fuzzy
 msgid ""
 "Connect a social account and publish your first post. Published\n"
 "                posts and their statistics will show up here."
 msgstr ""
+"Conecte unha conta social e publique a súa primeira publicación. Aquí\n"
+"                aparecerán as publicacións e as súas estatísticas."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__content_locked
+#, fuzzy
 msgid "Content Locked"
-msgstr ""
+msgstr "Contido bloqueado"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_post
+#, fuzzy
 msgid "Content to Publish on Social Media"
-msgstr ""
+msgstr "Contido para publicar en redes sociais"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid ""
 "Create a post already linked to this marketing campaign, so what it "
 "publishes reports its clicks under it."
 msgstr ""
+"Crea unha publicación xa vinculada a esta campaña de márketing, de xeito que "
+"o que publique rexistre os seus clics baixo ela."
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_post_action
+#, fuzzy
 msgid "Create your first post"
-msgstr ""
+msgstr "Cree a súa primeira publicación"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__create_uid
@@ -459,8 +573,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__create_uid
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__create_uid
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__create_date
@@ -469,90 +584,117 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__create_date
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__create_date
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__source_id
+#, fuzzy
 msgid ""
 "Created when the publication is sent, so that every publication of the same "
 "post owns its own tracked links."
 msgstr ""
+"Créase ao enviar a publicación, para que cada publicación da mesma entrada "
+"teña as súas propias ligazóns rastrexadas."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__csrf_state_token
+#, fuzzy
 msgid "Csrf State Token"
-msgstr ""
+msgstr "Token de estado CSRF"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_account_statistics
+#, fuzzy
 msgid "Daily Figures a Social Media Reports for an Account"
-msgstr ""
+msgstr "Cifras diarias que unha rede social informa dunha conta"
 
 #. module: social_media_base
 #: model:ir.actions.act_window,name:social_media_base.social_post_account_action
 #: model:ir.ui.menu,name:social_media_base.social_dashboard_menu
+#, fuzzy
 msgid "Dashboard"
-msgstr ""
+msgstr "Taboleiro"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__date
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__effective_date
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_tree
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__send_post_date
+#, fuzzy
 msgid ""
 "Date the post is sent to the social media. Switching to 'Schedule' proposes "
 "one hour from now, and it can be changed."
 msgstr ""
+"Data na que a publicación se envía á rede social. Ao cambiar a «Programar» "
+"proponse unha hora a partir de agora, e pódese modificar."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Delete permanently"
-msgstr ""
+msgstr "Eliminar definitivamente"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid "Delete post"
-msgstr ""
+msgstr "Eliminar publicación"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid ""
 "Delete the account and its publication history from Odoo: posts, metrics and"
 " comments. Nothing is deleted from the social media, and it cannot be "
 "undone."
 msgstr ""
+"Elimina de Odoo a conta e o seu historial de publicacións: entradas, "
+"métricas e comentarios. Non se elimina nada da rede social e non se pode "
+"desfacer."
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post_account__state__deleted
+#, fuzzy
 msgid "Deleted"
-msgstr ""
+msgstr "Eliminado"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__medium_id
+#, fuzzy
 msgid ""
 "Delivery method reported to the marketing campaign. It lives on the "
 "publication and not on the post because a post is spread over several social"
 " media."
 msgstr ""
+"Método de entrega que se comunica á campaña de marketing. Reside na "
+"publicación e non na entrada porque unha entrada se reparte entre varias "
+"redes sociais."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_media__utm_medium_id
+#, fuzzy
 msgid ""
 "Delivery method reported to the marketing campaigns for the links published "
 "on this social media. The connector module of each social media provides a "
 "default one."
 msgstr ""
+"Método de entrega que se reporta ás campañas de marketing para as ligazóns "
+"publicadas nesta rede social. O módulo conector de cada rede social fornece "
+"un predeterminado."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_media__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__display_name
@@ -561,15 +703,17 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__display_name
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__display_name
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__draft
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__engagement
@@ -578,113 +722,138 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__engagement
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Engagement"
-msgstr ""
+msgstr "Interacción"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account_statistics__engagement
+#, fuzzy
 msgid ""
 "Engagement rate as the social media reports it. It is a ratio, so periods "
 "are averaged instead of added up."
 msgstr ""
+"Taxa de interacción tal como a indica a rede social. É unha ratio, así que "
+"os períodos se promedian en lugar de sumarse."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Engagement:"
-msgstr ""
+msgstr "Interacción:"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid "Error posting on [%(media)s]: %(error)s"
-msgstr ""
+msgstr "Erro ao publicar en [%(media)s]: %(error)s"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__expire_access_token_date
+#, fuzzy
 msgid "Expire Access Token"
-msgstr ""
+msgstr "Caducidade do token de acceso"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post_account__state__failed
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
+#, fuzzy
 msgid "Failed"
-msgstr ""
+msgstr "Fallido"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__failed_description
+#, fuzzy
 msgid "Failed Description"
-msgstr ""
+msgstr "Descrición do fallo"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_follower_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_follower_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_partner_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_partner_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__activity_type_icon
 #: model:ir.model.fields,help:social_media_base.field_social_post__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid ""
 "Give up on sending this post. It can only be cancelled while nothing has "
 "left for the social media, and it can be taken back to draft afterwards."
 msgstr ""
+"Renuncia a enviar esta publicación. Só se pode cancelar mentres non saíse "
+"nada cara á rede social, e despois pódese devolver a borrador."
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_account_action
+#, fuzzy
 msgid ""
 "Go to Configuration &gt; Social Media and use\n"
 "                <b>Associate account</b> to link an account of one of the\n"
 "                installed social media."
 msgstr ""
+"Vai a Configuración &gt; Redes sociais e use\n"
+"                <b>Asociar conta</b> para vincular unha conta dunha das\n"
+"                redes sociais instaladas."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "Go to account"
-msgstr ""
+msgstr "Ir á conta"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_ir_http
+#, fuzzy
 msgid "HTTP Routing"
-msgstr ""
+msgstr "Enrutamento HTTP"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__has_message
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__has_message
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__has_video
+#, fuzzy
 msgid "Has Video"
-msgstr ""
+msgstr "Ten vídeo"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__hide_post
+#, fuzzy
 msgid "Hide Post"
-msgstr ""
+msgstr "Ocultar publicación"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__id
@@ -693,49 +862,60 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__id
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__id
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_exception_icon
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__activity_exception_icon
 #: model:ir.model.fields,help:social_media_base.field_social_post__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__remote_ref
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__account_remote_ref
+#, fuzzy
 msgid ""
 "Identifier of this account on the social media. It is set by the connector "
 "module of each social media."
 msgstr ""
+"Identificador desta conta na rede social. Establéceo o módulo conector de "
+"cada rede social."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__remote_ref
+#, fuzzy
 msgid ""
 "Identifier of this publication on the social media. It is set by the "
 "connector module of each social media."
 msgstr ""
+"Identificador desta publicación na rede social. Establéceo o módulo conector "
+"de cada rede social."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__message_needaction
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_needaction
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__message_has_error
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_has_error
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__image_1920
@@ -744,100 +924,118 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__image_ids
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__image
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_kanban
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "Imaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__image_1024
+#, fuzzy
 msgid "Image 1024"
-msgstr ""
+msgstr "Imaxe 1024"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__image_128
+#, fuzzy
 msgid "Image 128"
-msgstr ""
+msgstr "Imaxe 128"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__image_256
+#, fuzzy
 msgid "Image 256"
-msgstr ""
+msgstr "Imaxe 256"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__image_512
+#, fuzzy
 msgid "Image 512"
-msgstr ""
+msgstr "Imaxe 512"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__image_urls
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__image_urls
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_mixin__image_urls
+#, fuzzy
 msgid "Image Urls"
-msgstr ""
+msgstr "URL das imaxes"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Images"
-msgstr ""
+msgstr "Imaxes"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_impression
+#, fuzzy
 msgid "Impression"
-msgstr ""
+msgstr "Impresión"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__impression_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__impression_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__impression_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__impression_count
+#, fuzzy
 msgid "Impression Count"
-msgstr ""
+msgstr "Número de impresións"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Impressions"
-msgstr ""
+msgstr "Impresións"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__has_video
+#, fuzzy
 msgid "Indicates that the published post has at least one video attached."
-msgstr ""
+msgstr "Indica que a publicación ten polo menos un vídeo adxunto."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_interactions
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Interactions"
-msgstr ""
+msgstr "Interaccións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__interactions_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__interactions_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__interactions_count
+#, fuzzy
 msgid "Interactions Count"
-msgstr ""
+msgstr "Número de interaccións"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__engagement
+#, fuzzy
 msgid "Interactions of the account over its impressions, as a ratio."
-msgstr ""
+msgstr "Interaccións da conta sobre as súas impresións, como ratio."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__interactions_count
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__interactions_count
 #: model:ir.model.fields,help:social_media_base.field_social_statistics_mixin__interactions_count
+#, fuzzy
 msgid "Interactions with the publication: clicks, likes, comments and shares."
 msgstr ""
+"Interaccións coa publicación: clics, gústame, comentarios e comparticións."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_is_follower
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_is_follower
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__last_update_account
+#, fuzzy
 msgid "Last Update Account"
-msgstr ""
+msgstr "Última actualización da conta"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__write_uid
@@ -846,8 +1044,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__write_uid
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__write_uid
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__write_date
@@ -856,76 +1055,93 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__write_date
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__write_date
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__like_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__like_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__like_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__like_count
+#, fuzzy
 msgid "Like Count"
-msgstr ""
+msgstr "Número de gústame"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_likes
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Likes"
-msgstr ""
+msgstr "Gústame"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/fields/social_message_field.esm.js:0
+#, fuzzy
 msgid "Lines"
-msgstr ""
+msgstr "Liñas"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_link_tracker
+#, fuzzy
 msgid "Link Tracker"
-msgstr ""
+msgstr "Rastrexador de ligazóns"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_link_tracker_click
+#, fuzzy
 msgid "Link Tracker Click"
-msgstr ""
+msgstr "Clic no rastrexador de ligazóns"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.wizard_social_account_view_form
+#, fuzzy
 msgid ""
 "Link the selected account with Odoo. From then on it can be published on, "
 "and its figures are brought in."
 msgstr ""
+"Vincula con Odoo a conta seleccionada. A partir dese momento pódese publicar "
+"nela e tráense as súas cifras."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "LinkedIn refused the post"
-msgstr ""
+msgstr "LinkedIn rexeitou a publicación"
 
 #. module: social_media_base
 #: model:ir.module.category,description:social_media_base.module_category_social_media
+#, fuzzy
 msgid "Manage social media accounts and posts."
-msgstr ""
+msgstr "Xestione as contas e as publicacións de redes sociais."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Marketing Campaigns"
-msgstr ""
+msgstr "Campañas de marketing"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__campaign_id
+#, fuzzy
 msgid ""
 "Marketing campaign of the parent post. A publication imported from the "
 "social media has no parent post, so its campaign is written on the imported "
 "publication itself."
 msgstr ""
+"Campaña de marketing da entrada pai. Unha publicación importada da rede "
+"social non ten entrada pai, así que a súa campaña escríbese na propia "
+"publicación importada."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Marketing campaigns the publications of this account report to."
-msgstr ""
+msgstr "Campañas de marketing ás que reportan as publicacións desta conta."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__media_id
@@ -933,18 +1149,21 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__media_id
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__media_id
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_search
+#, fuzzy
 msgid "Media"
-msgstr ""
+msgstr "Medios"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_post_mixin
+#, fuzzy
 msgid "Media Attached to Posts and Publications"
-msgstr ""
+msgstr "Ficheiros multimedia adxuntos a entradas e publicacións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__media_refs
+#, fuzzy
 msgid "Media Refs"
-msgstr ""
+msgstr "Referencias multimedia"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__media_type
@@ -952,265 +1171,312 @@ msgstr ""
 #: model:ir.model.fields,field_description:social_media_base.field_social_media__media_type
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__media_type
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__media_type
+#, fuzzy
 msgid "Media Type"
-msgstr ""
+msgstr "Tipo de rede social"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__medium_id
+#, fuzzy
 msgid "Medium"
-msgstr ""
+msgstr "Medio"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Message"
-msgstr ""
+msgstr "Mensaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_has_error
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_has_error
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_error
+#, fuzzy
 msgid "Message Error"
-msgstr ""
+msgstr "Erro da mensaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_info
+#, fuzzy
 msgid "Message Info"
-msgstr ""
+msgstr "Información da mensaxe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_search
+#, fuzzy
 msgid "My Accounts"
-msgstr ""
+msgstr "As miñas contas"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__my_activity_date_deadline
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "My Posts"
-msgstr ""
+msgstr "As miñas publicacións"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
+#, fuzzy
 msgid "My Publications"
-msgstr ""
+msgstr "As miñas publicacións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__name
 #: model:ir.model.fields,field_description:social_media_base.field_social_media__name
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__author
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__need_update
+#, fuzzy
 msgid "Need Update"
-msgstr ""
+msgstr "Necesita actualización"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/social_kanban_controller.esm.js:0
 #: model:ir.actions.act_window,name:social_media_base.social_post_action_from_campaign
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "New Post"
-msgstr ""
+msgstr "Nova publicación"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_image_dialog/social_image_dialog.xml:0
+#, fuzzy
 msgid "Next"
-msgstr ""
+msgstr "Seguinte"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_date_deadline
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_summary
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_type_id
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_account_action
+#, fuzzy
 msgid "No account connected yet"
-msgstr ""
+msgstr "Aínda non hai ningunha conta conectada"
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_post_account_action
+#, fuzzy
 msgid "No posts published yet"
-msgstr ""
+msgstr "Aínda non hai ningunha publicación publicada"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid "No preview available"
-msgstr ""
+msgstr "Non hai vista previa dispoñible"
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_account_statistics_action
+#, fuzzy
 msgid "No statistics yet"
-msgstr ""
+msgstr "Aínda non hai estatísticas"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__send_post__now
+#, fuzzy
 msgid "Now"
-msgstr ""
+msgstr "Agora"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_needaction_counter
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_needaction_counter
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__message_has_error_counter
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__message_has_error_counter
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/fields/social_message_field.esm.js:0
+#, fuzzy
 msgid "Number of lines shown before the message is cut."
-msgstr ""
+msgstr "Número de liñas que se mostran antes de cortar a mensaxe."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__message_needaction_counter
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_needaction_counter
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__message_has_error_counter
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_has_error_counter
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid "Only a social media administrator can delete an account."
-msgstr ""
+msgstr "Só un administrador de redes sociais pode eliminar unha conta."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_wizard_social_account__update_token
+#, fuzzy
 msgid ""
 "Only enable this field if the access token has expired and has to be "
 "requested again"
 msgstr ""
+"Active este campo só se o token de acceso caducou e hai que solicitalo de "
+"novo"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_wizard_social_account__update_keys
+#, fuzzy
 msgid "Only enable this field if your credentials have changed"
-msgstr ""
+msgstr "Active este campo só se as súas credenciais cambiaron"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Open account"
-msgstr ""
+msgstr "Abrir conta"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Open publication"
-msgstr ""
+msgstr "Abrir publicación"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Open this account on the social media, in a new tab."
-msgstr ""
+msgstr "Abre esta conta na rede social, nunha pestana nova."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Open this publication on the social media, in a new tab."
-msgstr ""
+msgstr "Abre esta publicación na rede social, nunha pestana nova."
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__partially_published
+#, fuzzy
 msgid "Partially Published"
-msgstr ""
+msgstr "Publicada parcialmente"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__planned
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Planned"
-msgstr ""
+msgstr "Planificado"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__post_id
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid "Post"
-msgstr ""
+msgstr "Publicar"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__post_account_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__post_account_ids
+#, fuzzy
 msgid "Post Account"
-msgstr ""
+msgstr "Publicación por conta"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__post_account_url
+#, fuzzy
 msgid "Post Account Url"
-msgstr ""
+msgstr "URL da publicación na conta"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__post_count
+#, fuzzy
 msgid "Post Count"
-msgstr ""
+msgstr "Número de publicacións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__post_preview
+#, fuzzy
 msgid "Post Preview"
-msgstr ""
+msgstr "Vista previa da publicación"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid "Post deleted [%(account)s]"
-msgstr ""
+msgstr "Publicación eliminada [%(account)s]"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid "Post on %(posts)s"
-msgstr ""
+msgstr "Publicar en %(posts)s"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post_account__state__posted
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
+#, fuzzy
 msgid "Posted"
-msgstr ""
+msgstr "Publicado"
 
 #. module: social_media_base
 #. odoo-python
@@ -1222,114 +1488,144 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_kanban
+#, fuzzy
 msgid "Posts"
-msgstr ""
+msgstr "Publicacións"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Posts published under this marketing campaign."
-msgstr ""
+msgstr "Publicacións publicadas baixo esta campaña de márketing."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__post_ids
+#, fuzzy
 msgid ""
 "Posts that target this account. Inverse of the accounts of a post, it is "
 "what keeps the counter up to date."
 msgstr ""
+"Publicacións dirixidas a esta conta. É o inverso das contas dunha "
+"publicación e o que mantén o contador actualizado."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Posts this account is one of the targets of."
-msgstr ""
+msgstr "Publicacións que teñen esta conta entre os seus destinos."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid "Press the publish button to retry sending failed posts."
 msgstr ""
+"Prema o botón de publicar para reintentar o envío das publicacións fallidas."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_image_dialog/social_image_dialog.xml:0
+#, fuzzy
 msgid "Prev"
-msgstr ""
+msgstr "Anterior"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__effective_date
+#, fuzzy
 msgid ""
 "Publication date, or the date the post is scheduled for while it is not "
 "published yet."
 msgstr ""
+"Data de publicación ou, mentres non estea publicada, a data para a que está "
+"programada."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Publication image"
-msgstr ""
+msgstr "Imaxe da publicación"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_post_account
+#, fuzzy
 msgid "Publication of a Post on a Social Account"
-msgstr ""
+msgstr "Publicación dunha entrada nunha conta social"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_link_tracker_click__social_post_account_id
+#, fuzzy
 msgid "Publication the clicked link was published in."
-msgstr ""
+msgstr "Publicación na que se publicou a ligazón na que se fixo clic."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_link_tracker__social_post_account_id
+#, fuzzy
 msgid "Publication the tracked link was published in."
-msgstr ""
+msgstr "Publicación na que se publicou a ligazón rastrexada."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid ""
 "Publish the post right away on the selected accounts, without waiting for "
 "the planned date. Only the publications still pending are sent: what already"
 " reached the social media is not sent twice."
 msgstr ""
+"Publica xa a publicación nas contas seleccionadas, sen agardar pola data "
+"planificada. Só se envían as publicacións pendentes: o que xa chegou á rede "
+"social non se envía dúas veces."
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__published
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Published"
-msgstr ""
+msgstr "Publicado"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__published_date
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__published_date
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Published Date"
-msgstr ""
+msgstr "Data publicada"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__state__publishing
+#, fuzzy
 msgid "Publishing"
-msgstr ""
+msgstr "Edición"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post_account__state__ready
+#, fuzzy
 msgid "Ready"
-msgstr ""
+msgstr "Listo"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__media_refs
+#, fuzzy
 msgid ""
 "Reference each media of this publication has on the social media, keyed by "
 "the identifier of its attachment. A media without an entry here is one the "
 "social media does not know about."
 msgstr ""
+"Referencia que cada ficheiro multimedia desta publicación ten na rede "
+"social, indexada polo identificador do seu anexo. Os ficheiros multimedia "
+"sen entrada aquí son os que a rede social non coñece."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__refresh_access_token
+#, fuzzy
 msgid "Refresh Access Token"
-msgstr ""
+msgstr "Token de actualización do acceso"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__remote_ref
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__remote_ref
+#, fuzzy
 msgid "Remote Reference"
-msgstr ""
+msgstr "Referencia remota"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__user_id
@@ -1340,54 +1636,63 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Responsible"
-msgstr ""
+msgstr "Responsable"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__activity_user_id
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: social_media_base
 #: model:ir.model.fields.selection,name:social_media_base.selection__social_post__send_post__schedule
+#, fuzzy
 msgid "Schedule"
-msgstr ""
+msgstr "Programar"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Schedule Date"
-msgstr ""
+msgstr "Data planificada"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__send_post_date
+#, fuzzy
 msgid "Schedule date"
-msgstr ""
+msgstr "Data programada"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__is_scheduled
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
+#, fuzzy
 msgid "Scheduled"
-msgstr ""
+msgstr "Planificado"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__send_post
+#, fuzzy
 msgid "Send Post"
-msgstr ""
+msgstr "Enviar publicación"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__share_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_account_statistics__share_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__share_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_statistics_mixin__share_count
+#, fuzzy
 msgid "Share Count"
-msgstr ""
+msgstr "Número de comparticións"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__count_post_shares
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Shares"
-msgstr ""
+msgstr "Recursos compartidos"
 
 #. module: social_media_base
 #. odoo-javascript
@@ -1398,139 +1703,165 @@ msgstr ""
 #: model:ir.ui.menu,name:social_media_base.social_root_menu
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.utm_campaign_view_form
+#, fuzzy
 msgid "Social Media"
-msgstr ""
+msgstr "Redes sociais"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_media_base_mixin.py:0
+#, fuzzy
 msgid ""
 "Social Media %(social_media)s <b> [%(account)s] </b> <br><br> %(message)s"
 msgstr ""
+"Rede social %(social_media)s <b> [%(account)s] </b> <br><br> %(message)s"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_click_count
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
+#, fuzzy
 msgid "Social Media Clicks"
-msgstr ""
+msgstr "Clics en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_comment_count
+#, fuzzy
 msgid "Social Media Comments"
-msgstr ""
+msgstr "Comentarios en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_engagement
+#, fuzzy
 msgid "Social Media Engagement"
-msgstr ""
+msgstr "Interacción en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_impression_count
+#, fuzzy
 msgid "Social Media Impressions"
-msgstr ""
+msgstr "Impresións en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_statistics_mixin
+#, fuzzy
 msgid "Social Media Interaction Counters"
-msgstr ""
+msgstr "Contadores de interacción en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_interactions_count
+#, fuzzy
 msgid "Social Media Interactions"
-msgstr ""
+msgstr "Interaccións en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_like_count
+#, fuzzy
 msgid "Social Media Likes"
-msgstr ""
+msgstr "Gústame en redes sociais"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/utm_campaign.py:0
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_post_ids
+#, fuzzy
 msgid "Social Media Posts"
-msgstr ""
+msgstr "Publicacións de redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_post_count
+#, fuzzy
 msgid "Social Media Posts Count"
-msgstr ""
+msgstr "Número de publicacións de redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_link_tracker__social_post_account_id
 #: model:ir.model.fields,field_description:social_media_base.field_link_tracker_click__social_post_account_id
+#, fuzzy
 msgid "Social Media Publication"
-msgstr ""
+msgstr "Publicación en rede social"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_post_account_ids
+#, fuzzy
 msgid "Social Media Publications"
-msgstr ""
+msgstr "Publicacións en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_share_count
+#, fuzzy
 msgid "Social Media Shares"
-msgstr ""
+msgstr "Comparticións en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_media
+#, fuzzy
 msgid "Social Media Supported by the System"
-msgstr ""
+msgstr "Rede social admitida polo sistema"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_utm_campaign__social_link_click_count
+#, fuzzy
 msgid "Social Media Tracked Clicks"
-msgstr ""
+msgstr "Clics rastrexados en redes sociais"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_web_url_mixin
+#, fuzzy
 msgid "Social Media Web Address"
-msgstr ""
+msgstr "Enderezo web nunha rede social"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/fields/social_message_field.esm.js:0
+#, fuzzy
 msgid "Social Message"
-msgstr ""
+msgstr "Mensaxe social"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/fields/social_post_preview_field.esm.js:0
+#, fuzzy
 msgid "Social Post Preview"
-msgstr ""
+msgstr "Previsualización da publicación"
 
 #. module: social_media_base
 #: model:ir.actions.server,name:social_media_base.send_post_schedule_job_ir_actions_server
+#, fuzzy
 msgid "Social Post: Send post schedule"
-msgstr ""
+msgstr "Publicación social: enviar as publicacións programadas"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Social media"
-msgstr ""
+msgstr "Rede social"
 
 #. module: social_media_base
 #: model:ir.actions.server,name:social_media_base.webhook_schedule_job_ir_actions_server
+#, fuzzy
 msgid "Social: Checking social media updates"
-msgstr ""
+msgstr "Social: comprobación de novidades nas redes sociais"
 
 #. module: social_media_base
 #: model:ir.actions.server,name:social_media_base.refresh_post_statistics_job_ir_actions_server
+#, fuzzy
 msgid "Social: Refresh the statistics of the recent publications"
-msgstr ""
+msgstr "Social: Actualizar as estatísticas das publicacións recentes"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__source_id
+#, fuzzy
 msgid "Source"
-msgstr ""
+msgstr "Orixe"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__state
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__state
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: social_media_base
 #. odoo-python
@@ -1539,33 +1870,44 @@ msgstr ""
 #: model:ir.ui.menu,name:social_media_base.social_statistics_menu
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid "Statistics"
-msgstr ""
+msgstr "Estatísticas"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__statistics_date
+#, fuzzy
 msgid "Statistics Read On"
-msgstr ""
+msgstr "Estatísticas lidas o"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__activity_state
 #: model:ir.model.fields,help:social_media_base.field_social_post__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid ""
 "Take the post back to draft to work on it again. Nothing is sent to the "
 "social media, and nothing already published is withdrawn."
 msgstr ""
+"Devolva a publicación a borrador para volver traballar nela. Non se envía "
+"nada á rede social nin se retira nada do xa publicado."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__message
+#, fuzzy
 msgid ""
 "Text this publication sends to the social media, which is not the text of "
 "its post: every publication carries its own UTM source, so each link is "
@@ -1573,490 +1915,632 @@ msgid ""
 "every account. Publications imported from the social media have no post to "
 "read a message from either."
 msgstr ""
+"Texto que esta publicación envía á rede social, que non é o texto do seu "
+"post: cada publicación leva a súa propia fonte UTM, así que cada ligazón "
+"reescríbese nun rastrexador propio e o mesmo post lese de forma distinta en "
+"cada conta. As publicacións importadas da rede social tampouco teñen un post "
+"do que ler unha mensaxe."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/utm_medium.py:0
+#, fuzzy
 msgid ""
 "The UTM medium '%s' cannot be deleted as it is the one reported for the "
 "publications of a social media that declares no medium of its own."
 msgstr ""
+"Non se pode eliminar o medio UTM «%s» porque é o que se reporta para as "
+"publicacións dunha rede social que non declara un medio propio."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The access token expired"
-msgstr ""
+msgstr "O token de acceso caducou"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The access token was revoked"
-msgstr ""
+msgstr "O token de acceso foi revogado"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid "The account %(account)s belongs to another company."
-msgstr ""
+msgstr "A conta %(account)s pertence a outra empresa."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/wizards/wizard_social_account.py:0
+#, fuzzy
 msgid "The account %(account)s could not be updated: %(error)s"
-msgstr ""
+msgstr "Non se puido actualizar a conta %(account)s: %(error)s"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The account %(account)s is already associated with another user. Ask its "
 "responsible user or a social media administrator to relink it."
 msgstr ""
+"A conta %(account)s xa está asociada a outro usuario. Pida ao seu usuario "
+"responsable ou a un administrador de redes sociais que a volva vincular."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_media_base_mixin.py:0
+#, fuzzy
 msgid "The account could not be associated. Check the server log for details."
 msgstr ""
+"Non se puido asociar a conta. Consulte o rexistro do servidor para ver os "
+"detalles."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid ""
 "The campaign of a publication is the one of its post. Change the campaign on"
 " %(post)s instead."
 msgstr ""
+"A campaña dunha publicación é a do seu post. Cambie a campaña en %(post)s no "
+"seu lugar."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "The credentials of"
-msgstr ""
+msgstr "As credenciais de"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The credentials of the account are no longer valid and could not be renewed:"
 " %(error)s. Update the account to authorize it again."
 msgstr ""
+"As credenciais da conta xa non son válidas e non se puideron renovar: %"
+"(error)s. Actualice a conta para autorizala de novo."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__need_update
+#, fuzzy
 msgid ""
 "The credentials of the account expired and it has to be authorized again. It"
 " means that and nothing else; an account with publications left to import is"
 " marked with posts_need_import, in the synchronization module."
 msgstr ""
+"As credenciais da conta caducaron e hai que autorizala outra vez. Significa "
+"iso e nada máis; unha conta con publicacións pendentes de importar márcase "
+"con posts_need_import, no módulo de sincronización."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/social_kanban_controller.esm.js:0
+#, fuzzy
 msgid "The data was updated successfully."
-msgstr ""
+msgstr "Os datos actualizáronse correctamente."
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_account_statistics_action
+#, fuzzy
 msgid ""
 "The figures are written by the automatic checks and by the\n"
 "                <b>Update statistics</b> button of an account. Only the social\n"
 "                media reporting figures by day have a history to draw."
 msgstr ""
+"As cifras escríbenas as comprobacións automáticas e o botón\n"
+"                <b>Actualizar estatísticas</b> dunha conta. Só as redes\n"
+"                sociais que dan as cifras por día teñen un histórico que "
+"debuxar."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The message is too long"
-msgstr ""
+msgstr "A mensaxe é demasiado longa"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The post %(posts)s cannot be deleted because it is still published on "
 "%(accounts)s. Delete the publication from the dashboard, which removes it "
 "from the social media as well, or archive the post to keep its history."
 msgstr ""
+"A publicación %(posts)s non se pode eliminar porque segue publicada en %"
+"(accounts)s. Elimine a publicación desde o taboleiro, o que tamén a retira "
+"da rede social, ou arquívea para conservar o seu histórico."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The post could not be sent"
-msgstr ""
+msgstr "Non se puido enviar a publicación"
 
 #. module: social_media_base
 #. odoo-javascript
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
 #: code:addons/social_media_base/static/src/js/views/kanban/social_kanban_record.esm.js:0
+#, fuzzy
 msgid "The post does not exist or has been deleted."
-msgstr ""
+msgstr "A publicación non existe ou foi eliminada."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The post is locked"
-msgstr ""
+msgstr "A publicación está bloqueada"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__is_scheduled
+#, fuzzy
 msgid "The post of this publication is scheduled and not published yet."
-msgstr ""
+msgstr "A publicación da que procede está programada e aínda non se publicou."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__content_locked
+#, fuzzy
 msgid ""
 "The post reached at least one social media, so what it says can no longer be"
 " changed."
 msgstr ""
+"A publicación chegou polo menos a unha rede social, así que o que di xa non "
+"se pode cambiar."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid ""
 "The post was deleted on the social media, but its Odoo record could not be "
 "removed: %(error)s"
 msgstr ""
+"A publicación eliminouse na rede social, pero non se puido eliminar o seu "
+"rexistro en Odoo: %(error)s"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The post was published on %(published)s but failed on %(failed)s. It is not "
 "sent again automatically: solve the problem and press Post to retry the "
 "accounts that failed."
 msgstr ""
+"A publicación publicouse en %(published)s pero fallou en %(failed)s. Non se "
+"volve enviar automaticamente: resolva o problema e prema Publicar para "
+"reintentar as contas que fallaron."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The post was set back to draft: its scheduled date (%(date)s) had already "
 "passed when it was unarchived. Reschedule it to publish it."
 msgstr ""
+"A publicación volveu a borrador: a súa data programada (%(date)s) xa pasara "
+"cando se desarquivou. Vólvaa programar para publicala."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post_account.py:0
+#, fuzzy
 msgid "The post was successfully deleted."
-msgstr ""
+msgstr "A publicación eliminouse correctamente."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/social_kanban_controller.esm.js:0
+#, fuzzy
 msgid "The posts of the account were updated."
-msgstr ""
+msgstr "Actualizáronse as publicacións da conta."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The schedule date of %(post)s (%(date)s) is already past. Choose a date in "
 "the future to plan the post."
 msgstr ""
+"A data programada de %(post)s (%(date)s) xa pasou. Escolla unha data futura "
+"para planificar a publicación."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The scheduled publication failed and the post was set back to draft: "
 "%(error)s"
-msgstr ""
+msgstr "A publicación programada fallou e volveu a borrador: %(error)s"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_post.py:0
+#, fuzzy
 msgid ""
 "The scheduled publication failed, the post stays planned and will be "
 "retried: %(error)s"
 msgstr ""
+"A publicación programada fallou; segue planificada e volverase tentar: %"
+"(error)s"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid "The statistics of the account were updated."
-msgstr ""
+msgstr "Actualizáronse as estatísticas da conta."
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_post_base.py:0
+#, fuzzy
 msgid "The token could not be renewed"
-msgstr ""
+msgstr "Non se puido renovar o token"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/tests/test_social_account_base.py:0
+#, fuzzy
 msgid "The token was revoked"
-msgstr ""
+msgstr "O token foi revogado"
 
 #. module: social_media_base
 #: model:res.groups,comment:social_media_base.group_social_media_manager
+#, fuzzy
 msgid ""
 "The user is able to see every social media account and post of the companies"
 " he has access to, and to configure the available social medias."
 msgstr ""
+"O usuario pode ver todas as contas e publicacións de redes sociais das "
+"empresas ás que ten acceso, e configurar as redes sociais dispoñibles."
 
 #. module: social_media_base
 #: model:res.groups,comment:social_media_base.group_social_media_user
+#, fuzzy
 msgid ""
 "The user is only able to see the social media accounts and posts he is "
 "responsible for."
 msgstr ""
+"O usuario só pode ver as contas e publicacións de redes sociais das que é "
+"responsable."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/social_kanban_controller.esm.js:0
+#, fuzzy
 msgid "There are no statistics to bring in for these accounts."
-msgstr ""
+msgstr "Non hai estatísticas que traer para estas contas."
 
 #. module: social_media_base
 #: model:ir.model.constraint,message:social_media_base.constraint_social_account_statistics_unique_account_date
+#, fuzzy
 msgid "There can only be one statistics row per account and day."
-msgstr ""
+msgstr "Só pode haber unha fila de estatísticas por conta e día."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid ""
 "This permanently deletes the account and its publication history in Odoo: "
 "posts, metrics and comments. Nothing is deleted from the social media. This "
 "cannot be undone."
 msgstr ""
+"Isto elimina definitivamente a conta e o seu historial de publicacións en "
+"Odoo: publicacións, métricas e comentarios. Non se elimina nada da rede "
+"social. Esta acción non se pode desfacer."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid ""
 "This post is already published on at least one social\n"
 "                    media, so its content can no longer be changed. Create a\n"
 "                    new post to publish something different."
 msgstr ""
+"Esta publicación xa se publicou polo menos nunha rede\n"
+"                    social, polo que o seu contido xa non se pode cambiar. "
+"Cree\n"
+"                    unha publicación nova para publicar algo diferente."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid "This publication no longer exists on the social media"
-msgstr ""
+msgstr "Esta publicación xa non existe na rede social"
 
 #. module: social_media_base
 #. odoo-python
 #: code:addons/social_media_base/models/social_account.py:0
+#, fuzzy
 msgid ""
 "This social media does not report statistics by day, so there is no history "
 "to update."
 msgstr ""
+"Esta rede social non dá estatísticas por día, así que non hai historial que "
+"actualizar."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__impression_count
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__impression_count
 #: model:ir.model.fields,help:social_media_base.field_social_statistics_mixin__impression_count
+#, fuzzy
 msgid ""
 "Total number of views, which may include multiple views by the same user."
 msgstr ""
+"Número total de visualizacións, que pode incluír varias visualizacións do "
+"mesmo usuario."
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__link_click_count
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__link_click_count
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form_statistics
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_tree
+#, fuzzy
 msgid "Tracked Clicks"
-msgstr ""
+msgstr "Clics rastrexados"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__activity_exception_decoration
 #: model:ir.model.fields,help:social_media_base.field_social_post__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__video_urls
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__video_urls
 #: model:ir.model.fields,help:social_media_base.field_social_post_mixin__video_urls
+#, fuzzy
 msgid "URL of each video of this record, in the order they were added."
-msgstr ""
+msgstr "URL de cada vídeo deste rexistro, na orde na que se engadiron."
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_utm_campaign
+#, fuzzy
 msgid "UTM Campaign"
-msgstr ""
+msgstr "Campaña UTM"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_utm_medium
 #: model:ir.model.fields,field_description:social_media_base.field_social_media__utm_medium_id
+#, fuzzy
 msgid "UTM Medium"
-msgstr ""
+msgstr "Medio UTM"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
+#, fuzzy
 msgid "Unarchive"
-msgstr ""
+msgstr "Desarquivar"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
 #: model_terms:ir.ui.view,arch_db:social_media_base.wizard_social_account_view_form
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__update_keys
+#, fuzzy
 msgid "Update Keys"
-msgstr ""
+msgstr "Actualizar claves"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_wizard_social_account__update_token
+#, fuzzy
 msgid "Update Token"
-msgstr ""
+msgstr "Actualizar o token"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Update account"
-msgstr ""
+msgstr "Actualizar conta"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_view_form
+#, fuzzy
 msgid "Update statistics"
-msgstr ""
+msgstr "Actualizar estatísticas"
 
 #. module: social_media_base
 #: model:ir.model,name:social_media_base.model_social_media_base_mixin
+#, fuzzy
 msgid "User Notifications About Social Media"
-msgstr ""
+msgstr "Notificacións ao usuario sobre redes sociais"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__user_id
 #: model:ir.model.fields,help:social_media_base.field_social_account_statistics__user_id
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__user_id
+#, fuzzy
 msgid ""
 "User this account belongs to. Only the responsible user and the social media"
 " administrators can see it."
 msgstr ""
+"Usuario ao que pertence esta conta. Só o usuario responsable e os "
+"administradores de redes sociais poden vela."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__user_id
+#, fuzzy
 msgid ""
 "User this post belongs to. Only the responsible user and the social media "
 "administrators can see it."
 msgstr ""
+"Usuario ao que pertence esta publicación. Só o usuario responsable e os "
+"administradores de redes sociais poden vela."
 
 #. module: social_media_base
 #: model:res.groups,name:social_media_base.group_social_media_user
+#, fuzzy
 msgid "User: Own Accounts"
-msgstr ""
+msgstr "Usuario: contas propias"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__username
+#, fuzzy
 msgid "Username"
-msgstr ""
+msgstr "Nome de usuario"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__utm_campaign_count
+#, fuzzy
 msgid "Utm Campaign Count"
-msgstr ""
+msgstr "Número de campañas UTM"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__video_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__video_ids
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
+#, fuzzy
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_kanban
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_form
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_kanban
+#, fuzzy
 msgid "Video ("
-msgstr ""
+msgstr "Vídeo ("
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__video_urls
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__video_urls
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_mixin__video_urls
+#, fuzzy
 msgid "Video Urls"
-msgstr ""
+msgstr "URL dos vídeos"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_form
+#, fuzzy
 msgid "Videos"
-msgstr ""
+msgstr "Vídeos"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__web_url
 #: model:ir.model.fields,field_description:social_media_base.field_social_web_url_mixin__web_url
+#, fuzzy
 msgid "Web URL"
-msgstr ""
+msgstr "URL web"
 
 #. module: social_media_base
 #: model:ir.model.fields,field_description:social_media_base.field_social_account__website_message_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post__website_message_ids
 #: model:ir.model.fields,field_description:social_media_base.field_social_post_account__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__website_message_ids
 #: model:ir.model.fields,help:social_media_base.field_social_post__website_message_ids
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_info
+#, fuzzy
 msgid ""
 "What a social media of the post is going to publish differently from what is"
 " written here. It does not stop anything: the post is published, changed by "
 "the social media."
 msgstr ""
+"O que algunha rede social da entrada vai publicar de forma distinta ao que "
+"está escrito aquí. Non impide nada: a entrada publícase, modificada pola "
+"rede social."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post__message_error
+#, fuzzy
 msgid ""
 "What no social media of the post will be able to publish as the post stands."
 " It does not block saving, so the post can be finished later, but the "
 "publication is refused until it is fixed."
 msgstr ""
+"O que ningunha rede social da entrada poderá publicar tal como está. Non "
+"impide gardala, así que a entrada se pode rematar máis tarde, pero a súa "
+"publicación rexéitase ata que se corrixa."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_post_account__statistics_date
+#, fuzzy
 msgid ""
 "When the figures of this publication were last read back from the social "
 "media. Empty means they were never read."
 msgstr ""
+"Cando se leron por última vez as cifras desta publicación na rede social. "
+"Baleiro significa que nunca se leron."
 
 #. module: social_media_base
 #: model:ir.model.fields,help:social_media_base.field_social_account__can_manage_account
+#, fuzzy
 msgid ""
 "Whether the current user may update or archive this account: its responsible"
 " user and the social media administrators."
 msgstr ""
+"Indica se o usuario actual pode actualizar ou arquivar esta conta: o seu "
+"usuario responsable e os administradores de redes sociais."
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "With Campaign"
-msgstr ""
+msgstr "Con campaña"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_account_statistics_view_search
+#, fuzzy
 msgid "With Impressions"
-msgstr ""
+msgstr "Con impresións"
 
 #. module: social_media_base
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_account_view_search
 #: model_terms:ir.ui.view,arch_db:social_media_base.social_post_view_search
+#, fuzzy
 msgid "Without Campaign"
-msgstr ""
+msgstr "Sen campaña"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/js/views/kanban/kanban_buttons.xml:0
+#, fuzzy
 msgid "Write a new post and choose the accounts it goes to."
-msgstr ""
+msgstr "Escriba unha publicación nova e escolla as contas ás que vai."
 
 #. module: social_media_base
 #: model_terms:ir.actions.act_window,help:social_media_base.social_post_action
+#, fuzzy
 msgid ""
 "Write once and publish it to every connected social account.\n"
 "                You can schedule it for later or send it right away."
 msgstr ""
+"Escriba unha vez e publique en todas as contas sociais conectadas.\n"
+"                Pode programalo para máis tarde ou envialo agora mesmo."
 
 #. module: social_media_base
 #. odoo-python
@@ -2073,27 +2557,35 @@ msgstr ""
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid ""
 "are no longer valid. Update each account to authorize\n"
 "                    it again."
 msgstr ""
+"xa non son válidas. Actualice cada conta para autorizala\n"
+"                    de novo."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid ""
 "are no longer valid. Update the account to authorize\n"
 "                    it again."
 msgstr ""
+"xa non son válidas. Actualice a conta para autorizala\n"
+"                    de novo."
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_message/social_message.esm.js:0
+#, fuzzy
 msgid "see less"
-msgstr ""
+msgstr "ver menos"
 
 #. module: social_media_base
 #. odoo-javascript
 #: code:addons/social_media_base/static/src/components/social_message/social_message.esm.js:0
+#, fuzzy
 msgid "see more"
-msgstr ""
+msgstr "ver máis"
