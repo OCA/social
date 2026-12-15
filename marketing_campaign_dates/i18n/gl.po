@@ -6,94 +6,114 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Campaigns that have already ended"
-msgstr ""
+msgstr "Campañas que xa remataron"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Campaigns that will start in the future"
-msgstr ""
+msgstr "Campañas que comezarán no futuro"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid ""
 "Campaigns with no start date, or a start date on or before today, that are "
 "not yet finished"
 msgstr ""
+"Campañas sen data de inicio, ou cunha data de inicio igual ou anterior a "
+"hoxe, que aínda non remataron"
 
 #. module: marketing_campaign_dates
 #: model:ir.model.fields,help:marketing_campaign_dates.field_utm_campaign__end_date
+#, fuzzy
 msgid "Date when the campaign ends."
-msgstr ""
+msgstr "Data na que remata a campaña."
 
 #. module: marketing_campaign_dates
 #: model:ir.model.fields,help:marketing_campaign_dates.field_utm_campaign__start_date
+#, fuzzy
 msgid "Date when the campaign starts."
-msgstr ""
+msgstr "Data na que comeza a campaña."
 
 #. module: marketing_campaign_dates
 #: model:ir.model.fields,field_description:marketing_campaign_dates.field_utm_campaign__end_date
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Finished"
-msgstr ""
+msgstr "Terminado"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Running"
-msgstr ""
+msgstr "En curso"
 
 #. module: marketing_campaign_dates
 #: model:utm.campaign,title:marketing_campaign_dates.demo_campaign_running
+#, fuzzy
 msgid "Spring Promotion (Running)"
-msgstr ""
+msgstr "Promoción de primavera (en curso)"
 
 #. module: marketing_campaign_dates
 #: model:ir.model.fields,field_description:marketing_campaign_dates.field_utm_campaign__start_date
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: marketing_campaign_dates
 #: model:utm.campaign,title:marketing_campaign_dates.demo_campaign_upcoming
+#, fuzzy
 msgid "Summer Launch (Upcoming)"
-msgstr ""
+msgstr "Lanzamento de verán (próximo)"
 
 #. module: marketing_campaign_dates
 #: model:ir.model.constraint,message:marketing_campaign_dates.constraint_utm_campaign_end_date_after_start_date
+#, fuzzy
 msgid "The end date cannot be earlier than the start date."
-msgstr ""
+msgstr "A data de fin non pode ser anterior á data de inicio."
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_form_inherit
+#, fuzzy
 msgid "Time Management"
-msgstr ""
+msgstr "Xestión do tempo"
 
 #. module: marketing_campaign_dates
 #: model:ir.model,name:marketing_campaign_dates.model_utm_campaign
+#, fuzzy
 msgid "UTM Campaign"
-msgstr ""
+msgstr "Campaña UTM"
 
 #. module: marketing_campaign_dates
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_dates.utm_campaign_view_search_inherit
+#, fuzzy
 msgid "Upcoming"
-msgstr ""
+msgstr "Próximo"
 
 #. module: marketing_campaign_dates
 #: model:utm.campaign,title:marketing_campaign_dates.demo_campaign_finished
+#, fuzzy
 msgid "Winter Sale (Finished)"
-msgstr ""
+msgstr "Rebaixas de inverno (rematada)"
