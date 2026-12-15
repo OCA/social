@@ -6,13 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: social_media_linkedin
 #. odoo-python
@@ -29,254 +31,326 @@ msgstr ""
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/tests/test_account_linkedin.py:0
+#, fuzzy
 msgid "403 forbidden"
-msgstr ""
+msgstr "403 prohibido"
 
 #. module: social_media_linkedin
 #: model:ir.model,name:social_media_linkedin.model_social_account
+#, fuzzy
 msgid "Account Linked to a Social Media"
-msgstr ""
+msgstr "Conta vinculada a unha rede social"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "An account with this information already exists; please also check archived "
 "accounts."
 msgstr ""
+"Xa existe unha conta con esta información; revise tamén as contas arquivadas."
 
 #. module: social_media_linkedin
 #: model_terms:ir.ui.view,arch_db:social_media_linkedin.social_account_view_form_inherit
+#, fuzzy
 msgid ""
 "Ask LinkedIn whether the token still works. The automatic check answers from"
 " the stored dates, this one calls LinkedIn, so it also notices a token "
 "revoked there and renews it when it can."
 msgstr ""
+"Pregúntelle a LinkedIn se o token segue funcionando. A comprobación "
+"automática responde coas datas almacenadas; esta chama a LinkedIn, polo que "
+"tamén detecta un token revogado alí e renévao cando pode."
 
 #. module: social_media_linkedin
 #: model_terms:ir.ui.view,arch_db:social_media_linkedin.social_account_view_form_inherit
+#, fuzzy
 msgid ""
 "Ask the social media again for the daily figures of the page, as far back as"
 " it reports them, and rewrite the time series with them. It imports no "
 "publication: what it rebuilds is the graph of the account."
 msgstr ""
+"Vólvelle pedir á rede social as cifras diarias da páxina, tan atrás como as "
+"forneza, e reescribe con elas a serie temporal. Non se importa ningunha "
+"publicación: o que reconstrúe é o gráfico da conta."
 
 #. module: social_media_linkedin
 #: model:ir.model,name:social_media_linkedin.model_wizard_social_account
+#, fuzzy
 msgid "Associate Social Media Account"
-msgstr ""
+msgstr "Asociar conta de rede social"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_account__linkedin_client_id
 #: model:ir.model.fields,field_description:social_media_linkedin.field_wizard_social_account__linkedin_client
+#, fuzzy
 msgid "Client ID"
-msgstr ""
+msgstr "ID de cliente"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_account__linkedin_secret
 #: model:ir.model.fields,field_description:social_media_linkedin.field_wizard_social_account__linkedin_secret
+#, fuzzy
 msgid "Client Secret"
-msgstr ""
+msgstr "Segredo de cliente"
 
 #. module: social_media_linkedin
 #: model:ir.model,name:social_media_linkedin.model_social_post
+#, fuzzy
 msgid "Content to Publish on Social Media"
-msgstr ""
+msgstr "Contido para publicar en redes sociais"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "Creating account: %(error)s"
-msgstr ""
+msgstr "Creando a conta: %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "Creating account: LinkedIn answered without an access token. %(error)s"
-msgstr ""
+msgstr "Creando a conta: LinkedIn respondeu sen un token de acceso. %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "Error connecting to LinkedIn: %(error)s"
-msgstr ""
+msgstr "Erro ao conectar con LinkedIn: %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post_account.py:0
+#, fuzzy
 msgid "Error deleting LinkedIn post: %(error)s"
-msgstr ""
+msgstr "Erro ao eliminar a publicación de LinkedIn: %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "Error obtaining information from the organization"
-msgstr ""
+msgstr "Erro ao obter a información da organización"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "Error reading the statistics of the LinkedIn account: %(error)s"
-msgstr ""
+msgstr "Erro ao ler as estatísticas da conta de LinkedIn: %(error)s"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_account__refresh_token_expires_in
+#, fuzzy
 msgid "Expire Refresh Token"
-msgstr ""
+msgstr "Caducidade do token de actualización"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_account__linkedin_granted_scopes
+#, fuzzy
 msgid "Granted Scopes"
-msgstr ""
+msgstr "Permisos concedidos"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/tests/test_account_statistics_linkedin.py:0
+#, fuzzy
 msgid "Internal error"
-msgstr ""
+msgstr "Erro interno"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "Invalid OAuth state token. Please restart the account association process."
 msgstr ""
+"O token de estado de OAuth non é válido. Reinicie o proceso de asociación da "
+"conta."
 
 #. module: social_media_linkedin
 #: model:ir.model.fields.selection,name:social_media_linkedin.selection__social_media__media_type__linkedin
+#, fuzzy
 msgid "LinkedIn"
-msgstr ""
+msgstr "LinkedIn"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "LinkedIn could not process the video: %(reason)s"
-msgstr ""
+msgstr "LinkedIn non puido procesar o vídeo: %(reason)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "LinkedIn did not return the identifier of the part %(part)s of %(total)s, so"
 " the upload of the video cannot be finalized."
 msgstr ""
+"LinkedIn non devolveu o identificador da parte %(part)s de %(total)s, polo "
+"que non se pode finalizar a subida do vídeo."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "LinkedIn did not return the reference of the uploaded image."
-msgstr ""
+msgstr "LinkedIn non devolveu a referencia da imaxe subida."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn does not combine images and a video in the same post, so only the "
 "video will be published. Remove the video to publish the images, or create a"
 " separate post for them."
 msgstr ""
+"LinkedIn non combina imaxes e un vídeo na mesma publicación, polo que só se "
+"publicará o vídeo. Elimine o vídeo para publicar as imaxes ou cree unha "
+"publicación aparte para elas."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "LinkedIn is still processing the video after %(seconds)s seconds. Please try"
 " to publish the post again later."
 msgstr ""
+"LinkedIn aínda está procesando o vídeo despois de %(seconds)s segundos. "
+"Tente publicar a publicación de novo máis tarde."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn only publishes JPG, PNG and GIF images, so %(names)s cannot be "
 "published. Convert them or remove them from the post."
 msgstr ""
+"LinkedIn só publica imaxes JPG, PNG e GIF, polo que non se poden publicar %"
+"(names)s. Cámbieas de formato ou elimínaas da publicación."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn only publishes MP4 videos, so %(names)s cannot be published. "
 "Convert them to MP4 or remove them from the post."
 msgstr ""
+"LinkedIn só publica vídeos MP4, polo que non se poden publicar %(names)s. "
+"Cámbieos a MP4 ou elimínelos da publicación."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn publishes a single video per post, so this post carrying %(videos)s"
 " videos cannot be published. Leave one video or create a separate post for "
 "each of them."
 msgstr ""
+"LinkedIn publica un único vídeo por publicación, polo que esta publicación "
+"que leva %(videos)s vídeos non se pode publicar. Deixe un vídeo ou cree unha "
+"publicación aparte para cada un deles."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn publishes at most %(limit)s characters per post, and this one has "
 "%(length)s. Shorten the message to publish it."
 msgstr ""
+"LinkedIn publica como máximo %(limit)s caracteres por publicación, e esta "
+"ten %(length)s. Acorte a mensaxe para publicala."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn publishes at most %(limit)s images per post, and this one carries "
 "%(images)s. Remove some of them or create a separate post."
 msgstr ""
+"LinkedIn publica como máximo %(limit)s imaxes por publicación, e esta leva %"
+"(images)s. Elimine algunhas delas ou cree unha publicación aparte."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn publishes images of at most %(limit)s, so %(names)s cannot be "
 "published. Reduce their size or remove them from the post."
 msgstr ""
+"LinkedIn publica imaxes de %(limit)s como máximo, polo que non se poden "
+"publicar %(names)s. Reduza o seu tamaño ou elimínaas da publicación."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post.py:0
+#, fuzzy
 msgid ""
 "LinkedIn publishes videos of at most %(limit)s, so %(names)s cannot be "
 "published. Reduce their size or remove them from the post."
 msgstr ""
+"LinkedIn publica vídeos de %(limit)s como máximo, polo que non se poden "
+"publicar %(names)s. Reduza o seu tamaño ou elimínelos da publicación."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/tests/test_account_statistics_linkedin.py:0
+#, fuzzy
 msgid "LinkedIn refused the statistics"
-msgstr ""
+msgstr "LinkedIn rexeitou as estatísticas"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "LinkedIn rejected the credentials of the App. Check the Client ID and the "
 "Client Secret of your LinkedIn App."
 msgstr ""
+"LinkedIn rexeitou as credenciais da App. Revise o Client ID e o Client "
+"Secret da súa App de LinkedIn."
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_account__linkedin_account_id
+#, fuzzy
 msgid "Linkedin Account"
-msgstr ""
+msgstr "Conta de LinkedIn"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,field_description:social_media_linkedin.field_social_media__media_type
+#, fuzzy
 msgid "Media Type"
-msgstr ""
+msgstr "Tipo de rede social"
 
 #. module: social_media_linkedin
 #: model:ir.model,name:social_media_linkedin.model_social_post_account
+#, fuzzy
 msgid "Publication of a Post on a Social Account"
-msgstr ""
+msgstr "Publicación dunha entrada nunha conta social"
 
 #. module: social_media_linkedin
 #: model_terms:ir.ui.view,arch_db:social_media_linkedin.social_account_view_form_inherit
+#, fuzzy
 msgid "Rebuild statistics history"
-msgstr ""
+msgstr "Reconstruír o histórico de estatísticas"
 
 #. module: social_media_linkedin
 #: model:ir.model.fields,help:social_media_linkedin.field_social_account__linkedin_granted_scopes
+#, fuzzy
 msgid ""
 "Scopes LinkedIn granted to the token of this account, comma separated. The "
 "next authorization asks for the scopes the installed modules need plus the "
@@ -287,137 +361,176 @@ msgid ""
 "granted. A scope that the products of the application do not grant makes "
 "LinkedIn refuse the whole authorization."
 msgstr ""
+"Permisos que LinkedIn concedeu ao token desta conta, separados por comas. A "
+"seguinte autorización pide os permisos que necesitan os módulos instalados "
+"máis os que se indiquen aquí, polo que un permiso dun produto habilitado na "
+"aplicación de LinkedIn despois de asociar a conta pódese engadir á man. O "
+"cambio só ten efecto cando a conta se volve autorizar con Actualizar conta e "
+"Actualizar claves, xa que renovar o token conserva os permisos que tiña "
+"concedidos o token actual. Un permiso que os produtos da aplicación non "
+"conceden fai que LinkedIn rexeite toda a autorización."
 
 #. module: social_media_linkedin
 #: model:ir.model,name:social_media_linkedin.model_social_media
+#, fuzzy
 msgid "Social Media Supported by the System"
-msgstr ""
+msgstr "Rede social admitida polo sistema"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The LinkedIn account %(account)s was not authorized for %(scopes)s. Enable "
 "the matching product on the LinkedIn application and associate the account "
 "again."
 msgstr ""
+"A conta de LinkedIn %(account)s non estaba autorizada para %(scopes)s. "
+"Active o produto correspondente na aplicación de LinkedIn e asocie a conta "
+"de novo."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The LinkedIn token could not be refreshed"
-msgstr ""
+msgstr "Non se puido renovar o token de LinkedIn"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The access token of LinkedIn was revoked. Update the account to authorize it"
 " again."
 msgstr ""
+"O token de acceso de LinkedIn foi revogado. Actualice a conta para "
+"autorizala de novo."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post_account.py:0
+#, fuzzy
 msgid ""
 "The account has no LinkedIn access token. Update the account to authorize it"
 " again."
 msgstr ""
+"A conta non ten token de acceso de LinkedIn. Actualice a conta para "
+"autorizala de novo."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/controllers/social_media_linkedin.py:0
+#, fuzzy
 msgid "The account was associated successfully"
-msgstr ""
+msgstr "A conta asociouse correctamente"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The authorization of LinkedIn is no longer valid. Please restart the account"
 " association process."
 msgstr ""
+"A autorización de LinkedIn xa non é válida. Reinicie o proceso de asociación "
+"da conta."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The image could not be uploaded to LinkedIn"
-msgstr ""
+msgstr "Non se puido subir a imaxe a LinkedIn"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The likes and the comments of the publications could not be read: %(error)s"
 msgstr ""
+"Non se puideron ler os gústame e os comentarios das publicacións: %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/tests/test_account_linkedin.py:0
+#, fuzzy
 msgid "The page role was lost"
-msgstr ""
+msgstr "Perdeuse o rol da páxina"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post_account.py:0
+#, fuzzy
 msgid "The post could not be deleted, please try again later."
-msgstr ""
+msgstr "Non se puido eliminar a publicación; inténteo de novo máis tarde."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The post could not be published on LinkedIn"
-msgstr ""
+msgstr "Non se puido publicar a publicación en LinkedIn"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The publications could not be read from LinkedIn: %(error)s"
-msgstr ""
+msgstr "Non se puideron ler as publicacións de LinkedIn: %(error)s"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The statistics of the publications could not be read"
-msgstr ""
+msgstr "Non se puideron ler as estatísticas das publicacións"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The statistics of the shared publications could not be read"
-msgstr ""
+msgstr "Non se puideron ler as estatísticas das publicacións compartidas"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The status of the video could not be read"
-msgstr ""
+msgstr "Non se puido ler o estado do vídeo"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The token is valid."
-msgstr ""
+msgstr "O token é válido."
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/wizards/wizard_social_account.py:0
+#, fuzzy
 msgid "The token was updated successfully"
-msgstr ""
+msgstr "O token actualizouse correctamente"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_account.py:0
+#, fuzzy
 msgid "The video could not be uploaded to LinkedIn"
-msgstr ""
+msgstr "Non se puido subir o vídeo a LinkedIn"
 
 #. module: social_media_linkedin
 #: model_terms:ir.ui.view,arch_db:social_media_linkedin.social_account_view_form_inherit
+#, fuzzy
 msgid "Validate token"
-msgstr ""
+msgstr "Validar token"
 
 #. module: social_media_linkedin
 #. odoo-python
 #: code:addons/social_media_linkedin/models/social_post_account.py:0
+#, fuzzy
 msgid "the account has no access token"
-msgstr ""
+msgstr "a conta non ten token de acceso"
