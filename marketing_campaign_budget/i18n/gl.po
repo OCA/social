@@ -6,50 +6,60 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: marketing_campaign_budget
 #: model:ir.model.fields,field_description:marketing_campaign_budget.field_utm_campaign__actual_cost
+#, fuzzy
 msgid "Actual Cost"
-msgstr ""
+msgstr "Custo real"
 
 #. module: marketing_campaign_budget
 #: model_terms:ir.ui.view,arch_db:marketing_campaign_budget.utm_campaign_view_form_inherit_budget
+#, fuzzy
 msgid "Budget"
-msgstr ""
+msgstr "Orzamento"
 
 #. module: marketing_campaign_budget
 #: model:ir.model.fields,field_description:marketing_campaign_budget.field_utm_campaign__campaign_budget_amount
+#, fuzzy
 msgid "Campaign Budget Amount"
-msgstr ""
+msgstr "Importe do orzamento da campaña"
 
 #. module: marketing_campaign_budget
 #: model:ir.model.fields,help:marketing_campaign_budget.field_utm_campaign__campaign_budget_amount
+#, fuzzy
 msgid "Planned budget for this campaign."
-msgstr ""
+msgstr "Orzamento previsto para esta campaña."
 
 #. module: marketing_campaign_budget
 #: model:ir.model.fields,help:marketing_campaign_budget.field_utm_campaign__actual_cost
+#, fuzzy
 msgid "Real cost spent on this campaign."
-msgstr ""
+msgstr "Custo real investido nesta campaña."
 
 #. module: marketing_campaign_budget
 #: model:ir.model.constraint,message:marketing_campaign_budget.constraint_utm_campaign_actual_cost_non_negative
+#, fuzzy
 msgid "The actual cost cannot be negative."
-msgstr ""
+msgstr "O custo real non pode ser negativo."
 
 #. module: marketing_campaign_budget
 #: model:ir.model.constraint,message:marketing_campaign_budget.constraint_utm_campaign_campaign_budget_amount_non_negative
+#, fuzzy
 msgid "The budget amount cannot be negative."
-msgstr ""
+msgstr "O importe do orzamento non pode ser negativo."
 
 #. module: marketing_campaign_budget
 #: model:ir.model,name:marketing_campaign_budget.model_utm_campaign
+#, fuzzy
 msgid "UTM Campaign"
-msgstr ""
+msgstr "Campaña UTM"
