@@ -6,216 +6,270 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: social_media_x
 #: model_terms:ir.ui.view,arch_db:social_media_x.social_account_view_form_inherit
+#, fuzzy
 msgid "<span class=\"text-muted\">read on</span>"
-msgstr ""
+msgstr "<span class=\"text-muted\">lido o</span>"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_api_key
 #: model:ir.model.fields,field_description:social_media_x.field_wizard_social_account__x_api_key
+#, fuzzy
 msgid "API Key"
-msgstr ""
+msgstr "Clave da API"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_api_secret
 #: model:ir.model.fields,field_description:social_media_x.field_wizard_social_account__x_api_secret
+#, fuzzy
 msgid "API Secret"
-msgstr ""
+msgstr "Segredo da API"
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_social_account
+#, fuzzy
 msgid "Account Linked to a Social Media"
-msgstr ""
+msgstr "Conta vinculada a unha rede social"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/wizards/wizard_social_account.py:0
+#, fuzzy
 msgid ""
 "Account access could not be authorized. Please check your settings or try "
 "again later."
 msgstr ""
+"Non se puido autorizar o acceso á conta. Revise a súa configuración ou "
+"ténteo de novo máis tarde."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/wizards/wizard_social_account.py:0
+#, fuzzy
 msgid "An account with that information already exists."
-msgstr ""
+msgstr "Xa existe unha conta con esa información."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_access_token_oauth2
+#, fuzzy
 msgid ""
 "App-only bearer token, obtained from the API Key and the API Secret. It "
 "authorizes what is asked in the name of the App and not of a user."
 msgstr ""
+"Token bearer de só aplicación, obtido a partir da API Key e do API Secret. "
+"Autoriza o que se solicita en nome da aplicación e non dun usuario."
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_wizard_social_account
+#, fuzzy
 msgid "Associate Social Media Account"
-msgstr ""
+msgstr "Asociar conta de rede social"
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_social_post
+#, fuzzy
 msgid "Content to Publish on Social Media"
-msgstr ""
+msgstr "Contido para publicar en redes sociais"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_credit_balance
+#, fuzzy
 msgid "Credit Balance (USD)"
-msgstr ""
+msgstr "Saldo de créditos (USD)"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_credit_balance_date
+#, fuzzy
 msgid "Credit Balance Read On"
-msgstr ""
+msgstr "Saldo de créditos lido o"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_credit_warning
+#, fuzzy
 msgid "Credit Warning (USD)"
-msgstr ""
+msgstr "Aviso de créditos (USD)"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post_account.py:0
+#, fuzzy
 msgid "DELETING POST ON X: %(error)s"
-msgstr ""
+msgstr "ELIMINANDO A PUBLICACIÓN EN X: %(error)s"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post_account.py:0
+#, fuzzy
 msgid "ERROR DELETE POST X: %(error)s"
-msgstr ""
+msgstr "ERRO AO ELIMINAR A PUBLICACIÓN EN X: %(error)s"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid "Error getting X access token: %(error)s"
-msgstr ""
+msgstr "Erro ao obter o token de acceso de X: %(error)s"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "Invalid X callback: the request token is missing. Please restart the account"
 " association process."
 msgstr ""
+"Resposta de X non válida: falta o token de solicitude. Reinicie o proceso de "
+"asociación da conta."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "Invalid X request token. Please restart the account association process."
 msgstr ""
+"Token de solicitude de X non válido. Reinicie o proceso de asociación da "
+"conta."
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_media__media_type
+#, fuzzy
 msgid "Media Type"
-msgstr ""
+msgstr "Tipo de rede social"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_wizard_social_account__oauth_token
+#, fuzzy
 msgid "Oauth Token"
-msgstr ""
+msgstr "Token de OAuth"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid "PUBLISHING ON X: %(error)s"
-msgstr ""
+msgstr "PUBLICANDO EN X: %(error)s"
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_access_token_oauth1
+#, fuzzy
 msgid "Post and delete"
-msgstr ""
+msgstr "Publicar e eliminar"
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_social_post_account
+#, fuzzy
 msgid "Publication of a Post on a Social Account"
-msgstr ""
+msgstr "Publicación dunha entrada nunha conta social"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__quote_count
 #: model:ir.model.fields,field_description:social_media_x.field_social_post_account__quote_count
 #: model:ir.model.fields,field_description:social_media_x.field_social_statistics_mixin__quote_count
+#, fuzzy
 msgid "Quote Count"
-msgstr ""
+msgstr "Número de citas"
 
 #. module: social_media_x
 #: model_terms:ir.ui.view,arch_db:social_media_x.social_post_account_view_form_statistics_inherit
+#, fuzzy
 msgid "Quotes"
-msgstr ""
+msgstr "Citas"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__rate_limit_endpoint
+#, fuzzy
 msgid "Rate Limit Endpoint"
-msgstr ""
+msgstr "Endpoint co límite alcanzado"
 
 #. module: social_media_x
 #: model_terms:ir.ui.view,arch_db:social_media_x.social_post_account_view_form_statistics_inherit
+#, fuzzy
 msgid "Reposts"
-msgstr ""
+msgstr "Reposts"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__retweet_count
 #: model:ir.model.fields,field_description:social_media_x.field_social_post_account__retweet_count
 #: model:ir.model.fields,field_description:social_media_x.field_social_statistics_mixin__retweet_count
+#, fuzzy
 msgid "Retweet Count"
-msgstr ""
+msgstr "Número de retweets"
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_social_statistics_mixin
+#, fuzzy
 msgid "Social Media Interaction Counters"
-msgstr ""
+msgstr "Contadores de interacción en redes sociais"
 
 #. module: social_media_x
 #: model:ir.model,name:social_media_x.model_social_media
+#, fuzzy
 msgid "Social Media Supported by the System"
-msgstr ""
+msgstr "Rede social admitida polo sistema"
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_api_secret
 #: model:ir.model.fields,help:social_media_x.field_wizard_social_account__x_api_secret
+#, fuzzy
 msgid ""
 "The API Key Secret of the developer App, shown by the X Developer Console "
 "only when the Consumer Key is generated. Regenerating it in the Console "
 "invalidates the one stored here."
 msgstr ""
+"O API Key Secret da App de desenvolvedor, que a X Developer Console só "
+"mostra ao xerar a Consumer Key. Rexeneralo na Console invalida o que se "
+"garda aquí."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_api_key
 #: model:ir.model.fields,help:social_media_x.field_wizard_social_account__x_api_key
+#, fuzzy
 msgid ""
 "The API Key of the developer App, which the X Developer Console lists under "
 "OAuth 1.0 Keys as the Consumer Key. Regenerating it in the Console "
 "invalidates the one stored here."
 msgstr ""
+"A API Key da App de desenvolvedor, que a X Developer Console mostra en OAuth "
+"1.0 Keys como Consumer Key. Rexenerala na Console invalida a que se garda "
+"aquí."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The X API credit balance of this App is down to USD %(balance)s, under the "
 "warning threshold of USD %(threshold)s."
 msgstr ""
+"O saldo de créditos da API de X desta App baixou a USD %(balance)s, por "
+"baixo do limiar de aviso de USD %(threshold)s."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The X API credit balance of this App is used up. X blocks every call until "
 "credits are bought in the Developer Console."
 msgstr ""
+"O saldo de créditos da API de X desta App esgotouse. X bloquea todas as "
+"chamadas ata que se compren créditos na Developer Console."
 
 #. module: social_media_x
 #: model_terms:ir.ui.view,arch_db:social_media_x.wizard_social_account_view_form_inherit
+#, fuzzy
 msgid ""
 "The X API has no free access tier. The developer App must\n"
 "                    be connected, under Project Access in the Developer\n"
@@ -223,95 +277,132 @@ msgid ""
 "                    on the Default project (Standard Basic) is refused by X.\n"
 "                    See the"
 msgstr ""
+"A API de X non ten un nivel de acceso gratuíto. A App de\n"
+"                    desenvolvedor debe estar conectada, en Acceso a "
+"proxectos de\n"
+"                    a Developer Console, a un proxecto Pay Per Use con "
+"saldo:\n"
+"                    X rexeita unha App que queda no Default project\n"
+"                    (Standard Basic). Consulte os"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid "The account was associated successfully"
-msgstr ""
+msgstr "A conta asociouse correctamente"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The account was not created: the OAuth2 access token could not be obtained."
-msgstr ""
+msgstr "A conta non se creou: non se puido obter o token de acceso OAuth2."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/wizards/wizard_social_account.py:0
+#, fuzzy
 msgid "The account was updated successfully"
-msgstr ""
+msgstr "A conta actualizouse correctamente"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post_account.py:0
+#, fuzzy
 msgid ""
 "The post could not be deleted on X. The account may have reached the limit "
 "of requests of its plan: check the account and try again later."
 msgstr ""
+"Non se puido eliminar a publicación en X. É posible que a conta alcanzase o "
+"límite de peticións do seu plan: revise a conta e ténteo de novo máis tarde."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_credit_warning
+#, fuzzy
 msgid ""
 "The responsible of the account is warned when the credit balance drops under"
 " this amount. At 0, only when it is used up."
 msgstr ""
+"Avísase o responsable da conta cando o saldo de créditos baixa deste "
+"importe. Con 0, só cando se esgota."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "There are X accounts with the same username (%(username)s), please check to "
 "avoid spam errors."
 msgstr ""
+"Hai varias contas de X co mesmo nome de usuario (%(username)s), revíseo para "
+"evitar erros por spam."
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_access_token_oauth2
+#, fuzzy
 msgid "Token for read"
-msgstr ""
+msgstr "Token de lectura"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_access_token_oauth1
+#, fuzzy
 msgid "Token for write"
-msgstr ""
+msgstr "Token de escritura"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid "Unexpected response from X: %(error)s"
-msgstr ""
+msgstr "Resposta inesperada de X: %(error)s"
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_credit_balance
+#, fuzzy
 msgid ""
 "What is left of the credits the developer App bought to pay for the calls to"
 " the X API. It is the balance of the App and not of this account, so the "
 "accounts holding the same API Key share it. It is read again every 2 hours "
 "and when the account is associated, updated or its statistics refreshed."
 msgstr ""
+"O que queda dos créditos que a aplicación de desenvolvedor comprou para "
+"pagar as chamadas á API de X. É o saldo da aplicación e non desta conta, así "
+"que as contas coa mesma API Key compárteno. Vólvese ler cada 2 horas e cando "
+"a conta se asocia, se actualiza ou se refrescan as súas estatísticas."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_credit_balance_date
+#, fuzzy
 msgid "When X last answered the credit balance."
-msgstr ""
+msgstr "Cando respondeu X o saldo de créditos por última vez."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_premium
+#, fuzzy
 msgid ""
 "Whether the X user of this account holds an X Premium subscription, which "
 "raises the message of a post from 280 to 25 000 characters. Read from X when"
 " the account is associated and on Update account, so a subscription bought "
 "or cancelled later is seen after pressing Update account."
 msgstr ""
+"Indica se o usuario de X desta conta ten unha subscrición a X Premium, que "
+"amplía a mensaxe dunha publicación de 280 a 25 000 caracteres. Lese de X ao "
+"asociar a conta e con Actualizar conta, así que unha subscrición contratada "
+"ou cancelada despois vese tras premer Actualizar conta."
 
 #. module: social_media_x
 #: model:ir.model.fields,help:social_media_x.field_social_account__x_credit_warned
+#, fuzzy
 msgid ""
 "Whether the responsible was already warned that the credit balance is under "
 "the warning threshold. Cleared when the balance is read again at or over it,"
 " so the warning is given once per drop."
 msgstr ""
+"Se xa se avisou o responsable de que o saldo de créditos está por baixo do "
+"limiar de aviso. Límpase cando o saldo se volve ler no limiar ou por riba, "
+"así que se avisa unha vez por cada baixada."
 
 #. module: social_media_x
 #: model:ir.model.fields.selection,name:social_media_x.selection__social_media__media_type__x
@@ -323,126 +414,172 @@ msgstr ""
 #: code:addons/social_media_x/models/social_account.py:0
 #: code:addons/social_media_x/wizards/wizard_social_account.py:0
 #: model_terms:ir.ui.view,arch_db:social_media_x.wizard_social_account_view_form_inherit
+#, fuzzy
 msgid "X API pricing"
-msgstr ""
+msgstr "prezos da API de X"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_access_secret_oauth1
+#, fuzzy
 msgid "X Access Secret Oauth1"
-msgstr ""
+msgstr "Secreto de acceso OAuth1 de X"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_credit_warned
+#, fuzzy
 msgid "X Credit Warned"
-msgstr ""
+msgstr "Aviso de créditos de X dado"
 
 #. module: social_media_x
 #: model:ir.model.fields,field_description:social_media_x.field_social_account__x_premium
+#, fuzzy
 msgid "X Premium"
-msgstr ""
+msgstr "X Premium"
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post_account.py:0
+#, fuzzy
 msgid ""
 "X did not accept the post. The account may have reached the limit of "
 "requests of its plan: check the account and try again later."
 msgstr ""
+"X non aceptou a publicación. É posible que a conta acadase o límite de "
+"peticións do seu plan: revise a conta e inténteo de novo máis tarde."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X only publishes JPG, PNG, WEBP and GIF images, so %(names)s cannot be "
 "published. Convert them or remove them from the post."
 msgstr ""
+"X só publica imaxes JPG, PNG, WEBP e GIF, polo que %(names)s non se poden "
+"publicar. Convérteas ou quítelas da publicación."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X only publishes MP4 videos, so %(names)s cannot be published. Convert them "
 "to MP4 or remove them from the post."
 msgstr ""
+"X só publica vídeos MP4, polo que %(names)s non se poden publicar. "
+"Convérteos a MP4 ou quítelos da publicación."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes a single video per post, so this post carrying %(videos)s videos"
 " cannot be published. Leave one video or create a separate post for each of "
 "them."
 msgstr ""
+"X publica un único vídeo por publicación, polo que esta publicación, que "
+"leva %(videos)s vídeos, non se pode publicar. Deixe un só vídeo ou cree unha "
+"publicación á parte para cada un deles."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes at most %(limit)s characters per post, and this one has "
 "%(length)s. Shorten the message to publish it."
 msgstr ""
+"X publica como máximo %(limit)s caracteres por publicación, e esta ten %"
+"(length)s. Acorte a mensaxe para poder publicar."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes at most %(limit)s images per post, and this one carries "
 "%(images)s. Remove some of them or create a separate post."
 msgstr ""
+"X publica como máximo %(limit)s imaxes por publicación, e esta leva %(images)"
+"s. Quite algunhas ou cree unha publicación á parte."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes either images or a video, not both in the same post. Leave one "
 "kind of media or create a separate post for each of them."
 msgstr ""
+"X publica imaxes ou un vídeo, pero non ambos na mesma publicación. Deixe un "
+"só tipo de ficheiro multimedia ou cree unha publicación á parte para cada un."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes images of at most %(limit)s, %(gif_limit)s for a GIF, so "
 "%(names)s cannot be published. Reduce their size or remove them from the "
 "post."
 msgstr ""
+"X publica imaxes de %(limit)s como máximo, %(gif_limit)s no caso dun GIF, "
+"polo que %(names)s non se poden publicar. Reduza o seu tamaño ou quítelas da "
+"publicación."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_post.py:0
+#, fuzzy
 msgid ""
 "X publishes videos of at most %(limit)s, so %(names)s cannot be published. "
 "Reduce their size or remove them from the post."
 msgstr ""
+"X publica vídeos de %(limit)s como máximo, polo que %(names)s non se poden "
+"publicar. Reduza o seu tamaño ou quítelos da publicación."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid "X refused the post of %(account)s: %(error)s."
-msgstr ""
+msgstr "X rexeitou a publicación de %(account)s: %(error)s."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "X refused the post of %(account)s: %(error)s. What an account may publish "
 "depends on its plan, and X reported X Premium for this account when it was "
 "last read. Press Update account to read the plan again before trying again."
 msgstr ""
+"X rexeitou a publicación de %(account)s: %(error)s. O que unha conta pode "
+"publicar depende do seu plan, e X indicou X Premium para esta conta a última "
+"vez que se leu. Prema Actualizar conta para volver ler o plan antes de "
+"intentalo de novo."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "X rejected the request because the developer App cannot spend against the "
 "API. Connect the App to a Pay Per Use project in Project Access > Manage, "
 "not the Default project on Standard Basic, make sure the account has credit "
 "in the Developer Console, see %(pricing_link)s, then try again."
 msgstr ""
+"X rexeitou a petición porque a aplicación de desenvolvedor non pode consumir "
+"a API. Conecte a aplicación a un proxecto Pay Per Use en Acceso a "
+"proxectos > Xestionar, non ao Default project en Standard Basic, comprobe "
+"que a conta ten saldo na Developer Console, consulte %(pricing_link)s, e "
+"volva a intentalo."
 
 #. module: social_media_x
 #. odoo-python
 #: code:addons/social_media_x/models/social_account.py:0
+#, fuzzy
 msgid ""
 "You have reached the limit of requests <b>%(endpoint)s</b> allowed according"
 " to your account plan.<br>• <b>Total limit:</b> %(limit)s request(s) per "
@@ -451,3 +588,9 @@ msgid ""
 "request).<br>For more information, see the <a href='%(rate_limit_url)s' "
 "target='_blank'>rate limits</a>."
 msgstr ""
+"Acadou o límite de peticións <b>%(endpoint)s</b> permitido segundo o plan da "
+"súa conta.<br>• <b>Límite total:</b> %(limit)s petición(s) por ventá ou "
+"período<br>• <b>Restantes:</b> %(remaining)s<br>• <b>Próxima petición:</b> %"
+"(next_request)s<br>Inténteo de novo despois desa hora (Próxima petición).<br>"
+"Para máis información, consulte os <a href='%(rate_limit_url)s' "
+"target='_blank'>límites de peticións</a>."
