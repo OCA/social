@@ -6,128 +6,164 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_conversation.py:0
+#, fuzzy
 msgid ""
 "%(attempts)s attempt(s) failed. Last error: %(error)s\n"
 "The messages are kept; retry once the cause is solved."
 msgstr ""
+"Fallaron %(attempts)s intento(s). Último erro: %(error)s\n"
+"As mensaxes consérvanse; volva tentar cando se resolva a causa."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
+#, fuzzy
 msgid ""
 ".\n"
 "                        Press <strong>Process now</strong> not to wait."
-msgstr ""
+msgstr ". Prema <strong>Procesar agora</strong> para non esperar."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "<span>Being processed</span>"
-msgstr ""
+msgstr "<span>En proceso</span>"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "<span>Incidents</span>"
-msgstr ""
+msgstr "<span>Incidencias</span>"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "<span>To review</span>"
-msgstr ""
+msgstr "<span>Por revisar</span>"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "<span>View</span>"
-msgstr ""
+msgstr "<span>Vista</span>"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "<span>With errors</span>"
-msgstr ""
+msgstr "<span>Con erros</span>"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
+#, fuzzy
 msgid ""
 "<strong>Nobody is allowed to send from this address yet.</strong>\n"
 "                            If you know who it is, assign the message to a sender: the\n"
 "                            address is allowed for the next messages and this one is\n"
 "                            processed."
 msgstr ""
+"<strong>Este enderezo aínda non está autorizado para enviar mensaxes.</"
+"strong> Se sabe quen é, asigne a mensaxe a un remitente: o enderezo queda "
+"autorizado para as seguintes mensaxes e esta procésase."
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_channel
+#, fuzzy
 msgid ""
 "A WhatsApp number, an email address...: where the senders send their\n"
 "                messages. Each channel is a module."
 msgstr ""
+"Un número de WhatsApp, un enderezo de correo...: onde os remitentes\n"
+"                envían as súas mensaxes. Cada canle é un módulo."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_conversation__process_requested
+#, fuzzy
 msgid "A person asked to process it without waiting for the inactivity."
-msgstr ""
+msgstr "Unha persoa pediu procesala sen esperar á inactividade."
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_sender
+#, fuzzy
 msgid ""
 "A sender sends messages from its authorized addresses, its phones or\n"
 "                its email addresses; usually it is the company itself or one of its\n"
 "                partners."
 msgstr ""
+"Un remitente envía mensaxes desde os seus enderezos autorizados, os seus\n"
+"                teléfonos ou os seus enderezos de correo; normalmente é a "
+"propia empresa\n"
+"                ou un dos seus contactos."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_needaction
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__active
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__active
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_channel
+#, fuzzy
 msgid "Add a receiving channel"
-msgstr ""
+msgstr "Engada unha canle receptora"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_panel
+#, fuzzy
 msgid ""
 "Add in Configuration &gt; Receiving channels the WhatsApp number or the\n"
 "                email address that receives the messages: each one gets its card\n"
 "                here, with what is left to review."
 msgstr ""
+"Engada en Configuración &gt; Canles receptoras o número de WhatsApp ou o\n"
+"                enderezo de correo que recibe as mensaxes: cada un terá aquí "
+"a súa\n"
+"                tarxeta, co que queda por revisar."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__address
@@ -135,130 +171,155 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__sender_address
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_search
+#, fuzzy
 msgid "Address"
-msgstr ""
+msgstr "Enderezo"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__address_count
+#, fuzzy
 msgid "Address Count"
-msgstr ""
+msgstr "Número de enderezos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__sender_address
+#, fuzzy
 msgid ""
 "Address that sent the message: the phone for WhatsApp, the email address for"
 " email..."
 msgstr ""
+"Enderezo que enviou a mensaxe: o teléfono en WhatsApp, o enderezo de correo "
+"no correo..."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "Allowed"
-msgstr ""
+msgstr "Permitido"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_assign_sender_view_form
+#, fuzzy
 msgid "Assign"
-msgstr ""
+msgstr "Asignar"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_assign_sender
+#, fuzzy
 msgid "Assign Received Messages to a Sender"
-msgstr ""
+msgstr "Asignar mensaxes recibidas a un remitente"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_assign_sender_view_form
+#, fuzzy
 msgid "Assign the messages of"
-msgstr ""
+msgstr "Asignar as mensaxes de"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_message.py:0
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_list
+#, fuzzy
 msgid "Assign to a sender"
-msgstr ""
+msgstr "Asignar a un remitente"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_attachment_count
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__attempt_count
+#, fuzzy
 msgid "Attempt Count"
-msgstr ""
+msgstr "Número de intentos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_config__max_attempts
+#, fuzzy
 msgid "Attempts to process a conversation before it is left in error."
-msgstr ""
+msgstr "Intentos de procesar unha conversación antes de deixala en erro."
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__audio
+#, fuzzy
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_assign_sender__authorize_address
+#, fuzzy
 msgid "Authorize the address"
-msgstr ""
+msgstr "Autorizar o enderezo"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_address
+#, fuzzy
 msgid "Authorized Address"
-msgstr ""
+msgstr "Enderezo autorizado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__authorized_date
+#, fuzzy
 msgid "Authorized Date"
-msgstr ""
+msgstr "Data de autorización"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__authorized_address_id
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__authorized_address_id
+#, fuzzy
 msgid "Authorized address"
-msgstr ""
+msgstr "Enderezo autorizado"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_address
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__address_ids
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_address
+#, fuzzy
 msgid "Authorized addresses"
-msgstr ""
+msgstr "Enderezos autorizados"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
+#, fuzzy
 msgid "Being processed"
-msgstr ""
+msgstr "En proceso"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__can_retry
+#, fuzzy
 msgid "Can Retry"
-msgstr ""
+msgstr "Pódese reintentar"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_assign_sender_view_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_conversation__state__cancelled
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__category
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__channel_type
@@ -267,21 +328,26 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_address_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Channel"
-msgstr ""
+msgstr "Canle"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_channel.py:0
+#, fuzzy
 msgid ""
 "Choose how the messages arrive. Each channel (email, WhatsApp...) is a "
 "module."
 msgstr ""
+"Escolla como chegan as mensaxes. Cada canle (correo, WhatsApp...) é un "
+"módulo."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
+#, fuzzy
 msgid "Closed"
-msgstr ""
+msgstr "Pechado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__company_id
@@ -292,40 +358,47 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__company_id
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__company_id
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_address__company_id
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__company_id
+#, fuzzy
 msgid "Company that receives the messages of the sender."
-msgstr ""
+msgstr "Empresa que recibe as mensaxes do remitente."
 
 #. module: mail_message_import
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_config
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_channel__state__connected
+#, fuzzy
 msgid "Connected"
-msgstr ""
+msgstr "Conectado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__partner_id
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__partner_id
+#, fuzzy
 msgid "Contact of the sender in Odoo."
-msgstr ""
+msgstr "Contacto do remitente en Odoo."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
+#, fuzzy
 msgid "Content"
-msgstr ""
+msgstr "Contido"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_conversation
@@ -333,19 +406,22 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__conversation_id
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
+#, fuzzy
 msgid "Conversation"
-msgstr ""
+msgstr "Conversación"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_conversation.py:0
+#, fuzzy
 msgid "Conversation %(conversation)s could not be processed"
-msgstr ""
+msgstr "Non se puido procesar a conversación %(conversation)s"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__conversation_count
+#, fuzzy
 msgid "Conversation Count"
-msgstr ""
+msgstr "Número de conversacións"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_conversation
@@ -354,8 +430,9 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_config_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "Conversations"
-msgstr ""
+msgstr "Conversas"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__create_uid
@@ -366,8 +443,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__create_uid
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__create_uid
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__create_date
@@ -378,41 +456,48 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__create_date
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__create_date
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__dashboard_graph
+#, fuzzy
 msgid "Dashboard Graph"
-msgstr ""
+msgstr "Gráfico do panel"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_list
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__description
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_channel__state__disabled
+#, fuzzy
 msgid "Disabled"
-msgstr ""
+msgstr "Desactivado"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Dismiss"
-msgstr ""
+msgstr "Descartar"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__state__dismissed
+#, fuzzy
 msgid "Dismissed"
-msgstr ""
+msgstr "Descartada"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__display_name
@@ -423,29 +508,34 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__display_name
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__display_name
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__document
+#, fuzzy
 msgid "Document"
-msgstr ""
+msgstr "Documento"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_conversation__state__error
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
+#, fuzzy
 msgid "Error"
-msgstr ""
+msgstr "Erro"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__error_count
+#, fuzzy
 msgid "Error Count"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_message_unknown
+#, fuzzy
 msgid "Every sender is identified"
-msgstr ""
+msgstr "Todos os remitentes están identificados"
 
 #. module: mail_message_import
 #. odoo-python
@@ -454,64 +544,75 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_list
+#, fuzzy
 msgid "Files"
-msgstr ""
+msgstr "Ficheiros"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__media_pending
+#, fuzzy
 msgid "Files to download"
-msgstr ""
+msgstr "Ficheiros por descargar"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__first_message_date
+#, fuzzy
 msgid "First Message Date"
-msgstr ""
+msgstr "Data da primeira mensaxe"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_follower_ids
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_partner_ids
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__has_message
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "How it was solved..."
-msgstr ""
+msgstr "Como se resolveu..."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_channel__channel_type
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__channel_type
+#, fuzzy
 msgid "How the messages arrive. Each channel is a module."
-msgstr ""
+msgstr "Como chegan as mensaxes. Cada canle é un módulo."
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__category__review
+#, fuzzy
 msgid "Human assessment"
-msgstr ""
+msgstr "Valoración humana"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__id
@@ -522,60 +623,71 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__id
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__id
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_conversation__processing_ref
+#, fuzzy
 msgid "Identifier of the last attempt."
-msgstr ""
+msgstr "Identificador do último intento."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__message_uid
+#, fuzzy
 msgid "Identifier of the message in its channel."
-msgstr ""
+msgstr "Identificador da mensaxe na súa canle."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__reply_to_uid
+#, fuzzy
 msgid "Identifier of the message it replies to, in its channel."
-msgstr ""
+msgstr "Identificador da mensaxe á que responde, na súa canle."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__message_needaction
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__message_has_error
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__state__ignored
+#, fuzzy
 msgid "Ignored"
-msgstr ""
+msgstr "Ignorado"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__image
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "Imaxe"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_config__inactivity_minutes
+#, fuzzy
 msgid "Inactivity Minutes"
-msgstr ""
+msgstr "Minutos de inactividade"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_incident
@@ -585,40 +697,48 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "Incidents"
-msgstr ""
+msgstr "Incidencias"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__category__incomplete
+#, fuzzy
 msgid "Incomplete data"
-msgstr ""
+msgstr "Datos incompletos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_is_follower
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__media_pending
+#, fuzzy
 msgid "Its files stay in its channel until the conversation is processed."
 msgstr ""
+"Os seus ficheiros quedan na súa canle ata que se procesa a conversación."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__name
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__last_error
+#, fuzzy
 msgid "Last Error"
-msgstr ""
+msgstr "Último erro"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__last_message_date
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__last_message_date
+#, fuzzy
 msgid "Last Message Date"
-msgstr ""
+msgstr "Data da última mensaxe"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__write_uid
@@ -629,8 +749,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__write_uid
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__write_uid
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__write_date
@@ -641,74 +762,89 @@ msgstr ""
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__write_date
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__write_date
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_assign_sender__authorize_address
+#, fuzzy
 msgid ""
 "Later messages of the address (the phone, the email address...) will be "
 "assigned to the sender directly."
 msgstr ""
+"As mensaxes seguintes do enderezo (o teléfono, o correo...) asignaranse "
+"directamente ao remitente."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Mark as resolved"
-msgstr ""
+msgstr "Marcar como resolta"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_config__max_attempts
+#, fuzzy
 msgid "Maximum attempts"
-msgstr ""
+msgstr "Intentos máximos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_id
+#, fuzzy
 msgid "Message"
-msgstr ""
+msgstr "Mensaxe"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__message_count
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__message_count
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_count
+#, fuzzy
 msgid "Message Count"
-msgstr ""
+msgstr "Número de mensaxes"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_has_error
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__message_uid
+#, fuzzy
 msgid "Message ID"
-msgstr ""
+msgstr "ID da mensaxe"
 
 #. module: mail_message_import
 #: model:ir.module.category,name:mail_message_import.module_category_mail_message_import
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_root
+#, fuzzy
 msgid "Message Import"
-msgstr ""
+msgstr "Importación de mensaxes"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_incident
+#, fuzzy
 msgid "Message Import Incident"
-msgstr ""
+msgstr "Incidencia de importación de mensaxes"
 
 #. module: mail_message_import
 #: model:res.groups,name:mail_message_import.group_mail_message_import_manager
+#, fuzzy
 msgid "Message Import Manager"
-msgstr ""
+msgstr "Responsable de importación de mensaxes"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_config
+#, fuzzy
 msgid "Message Import Settings"
-msgstr ""
+msgstr "Axustes de importación de mensaxes"
 
 #. module: mail_message_import
 #: model:ir.actions.server,name:mail_message_import.ir_cron_process_conversations_ir_actions_server
+#, fuzzy
 msgid "Message Import: process conversations"
-msgstr ""
+msgstr "Importación de mensaxes: procesar conversacións"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_assign_sender__message_ids
@@ -722,291 +858,350 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_graph
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_list
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_channel.py:0
+#, fuzzy
 msgid "Messages received"
-msgstr ""
+msgstr "Mensaxes recibidas"
 
 #. module: mail_message_import
 #: model:ir.module.category,description:mail_message_import.module_category_mail_message_import
+#, fuzzy
 msgid ""
 "Messages received by several channels (email, WhatsApp...), grouped by "
 "sender."
 msgstr ""
+"Mensaxes recibidas por varios canais (correo electrónico, WhatsApp...), "
+"agrupadas por remitente."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_config__inactivity_minutes
+#, fuzzy
 msgid ""
 "Minutes without new messages of a sender before its messages are processed "
 "together."
 msgstr ""
+"Minutos sen mensaxes novas dun remitente antes de procesar xuntas as súas "
+"mensaxes."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__name
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__name
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__name
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__next_attempt_date
+#, fuzzy
 msgid "Next Attempt Date"
-msgstr ""
+msgstr "Data do próximo intento"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_address
+#, fuzzy
 msgid "No authorized address yet"
-msgstr ""
+msgstr "Aínda non hai enderezos autorizados"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_conversation
+#, fuzzy
 msgid "No conversation yet"
-msgstr ""
+msgstr "Aínda non hai conversacións"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_incident
+#, fuzzy
 msgid "No incident to review"
-msgstr ""
+msgstr "Non hai incidencias que revisar"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_message
+#, fuzzy
 msgid "No message received yet"
-msgstr ""
+msgstr "Aínda non se recibiu ningunha mensaxe"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_panel
+#, fuzzy
 msgid "No receiving channel yet"
-msgstr ""
+msgstr "Aínda non hai ningún canal receptor"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_address__address_normalized
+#, fuzzy
 msgid "Normalized address"
-msgstr ""
+msgstr "Enderezo normalizado"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_channel__state__not_configured
+#, fuzzy
 msgid "Not configured"
-msgstr ""
+msgstr "Sen configurar"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__note
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__note
+#, fuzzy
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "Notes"
-msgstr ""
+msgstr "Notas"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_needaction_counter
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__message_has_error_counter
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__attachment_count
+#, fuzzy
 msgid "Number of files"
-msgstr ""
+msgstr "Número de ficheiros"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__message_needaction_counter
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__message_has_error_counter
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__state__open
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
+#, fuzzy
 msgid "Open"
-msgstr ""
+msgstr "Aberto"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__open_incident_count
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__open_incident_count
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__open_incident_count
+#, fuzzy
 msgid "Open Incident Count"
-msgstr ""
+msgstr "Número de incidencias abertas"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_list
+#, fuzzy
 msgid "Open incidents"
-msgstr ""
+msgstr "Incidencias abertas"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__raw_payload
+#, fuzzy
 msgid "Original data"
-msgstr ""
+msgstr "Datos orixinais"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__other
+#, fuzzy
 msgid "Other"
-msgstr ""
+msgstr "Outro"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_panel
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_panel
+#, fuzzy
 msgid "Panel"
-msgstr ""
+msgstr "Panel"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_channel__state__pending
+#, fuzzy
 msgid "Pending verification"
-msgstr ""
+msgstr "Pendente de verificación"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_address__address
+#, fuzzy
 msgid ""
 "Phone in international format for WhatsApp (+34 600 000 000), email address "
 "for email..."
 msgstr ""
+"Teléfono en formato internacional para WhatsApp (+34 600 000 000), enderezo "
+"de correo electrónico para o correo..."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "Phones and email addresses"
-msgstr ""
+msgstr "Teléfonos e correos"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_list
+#, fuzzy
 msgid "Phones and emails"
-msgstr ""
+msgstr "Teléfonos e correos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__mail_message_id
+#, fuzzy
 msgid "Posted message"
-msgstr ""
+msgstr "Mensaxe publicada"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__process_after
+#, fuzzy
 msgid "Process After"
-msgstr ""
+msgstr "Procesar a partir de"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
+#, fuzzy
 msgid "Process now"
-msgstr ""
+msgstr "Procesar agora"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Process the conversation again once the cause is corrected."
-msgstr ""
+msgstr "Procese de novo a conversación unha vez corrixida a causa."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_assign_sender__process_messages
+#, fuzzy
 msgid "Process the messages"
-msgstr ""
+msgstr "Procesar as mensaxes"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_assign_sender__process_messages
+#, fuzzy
 msgid ""
 "Process the messages as a conversation of the sender; otherwise they are "
 "ignored."
 msgstr ""
+"Procesar as mensaxes como unha conversación do remitente; se non, ignóranse."
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_conversation__state__done
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__state__processed
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Processed"
-msgstr ""
+msgstr "Procesado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__processed_date
+#, fuzzy
 msgid "Processed Date"
-msgstr ""
+msgstr "Data de procesamento"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__processing_ref
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_conversation__state__processing
+#, fuzzy
 msgid "Processing"
-msgstr ""
+msgstr "Procesando"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__processing_start
+#, fuzzy
 msgid "Processing Start"
-msgstr ""
+msgstr "Inicio do procesamento"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__incident_type__processing_error
+#, fuzzy
 msgid "Processing error"
-msgstr ""
+msgstr "Erro de procesamento"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__process_requested
+#, fuzzy
 msgid "Processing requested"
-msgstr ""
+msgstr "Procesamento solicitado"
 
 #. module: mail_message_import
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_received
+#, fuzzy
 msgid "Received"
-msgstr ""
+msgstr "Recibido"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_message
+#, fuzzy
 msgid "Received Message"
-msgstr ""
+msgstr "Mensaxe recibida"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__origin_display
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__origin_display
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__origin_display
+#, fuzzy
 msgid "Received by"
-msgstr ""
+msgstr "Recibido por"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_message
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_message
+#, fuzzy
 msgid "Received messages"
-msgstr ""
+msgstr "Mensaxes recibidas"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__received_date
+#, fuzzy
 msgid "Received on"
-msgstr ""
+msgstr "Recibido o"
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_channel
+#, fuzzy
 msgid "Receiving Channel"
-msgstr ""
+msgstr "Canal receptor"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__channel_id
@@ -1015,88 +1210,104 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Receiving channel"
-msgstr ""
+msgstr "Canal receptor"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_channel
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_channel
+#, fuzzy
 msgid "Receiving channels"
-msgstr ""
+msgstr "Canais receptores"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
+#, fuzzy
 msgid "Reception"
-msgstr ""
+msgstr "Recepción"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_sender
+#, fuzzy
 msgid "Register a sender"
-msgstr ""
+msgstr "Rexistre un remitente"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Reopen"
-msgstr ""
+msgstr "Reabrir"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__reply_to_uid
+#, fuzzy
 msgid "Reply to"
-msgstr ""
+msgstr "Resposta a"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Resolution"
-msgstr ""
+msgstr "Resolución"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__resolution_note
+#, fuzzy
 msgid "Resolution Note"
-msgstr ""
+msgstr "Nota de resolución"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__state__resolved
+#, fuzzy
 msgid "Resolved"
-msgstr ""
+msgstr "Resolta"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__resolved_by_id
+#, fuzzy
 msgid "Resolved By"
-msgstr ""
+msgstr "Resolvida por"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__resolved_date
+#, fuzzy
 msgid "Resolved Date"
-msgstr ""
+msgstr "Data de resolución"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_conversation.py:0
+#, fuzzy
 msgid "Retried"
-msgstr ""
+msgstr "Reintentada"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_form
+#, fuzzy
 msgid "Retry"
-msgstr ""
+msgstr "Tentar de novo"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_address_view_search
+#, fuzzy
 msgid "Revoked"
-msgstr ""
+msgstr "Revogado"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/wizards/mail_message_import_assign_sender.py:0
+#, fuzzy
 msgid "Select messages of unidentified senders."
-msgstr ""
+msgstr "Seleccione mensaxes de remitentes sen identificar."
 
 #. module: mail_message_import
 #: model:ir.model,name:mail_message_import.model_mail_message_import_sender
@@ -1110,42 +1321,49 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Sender"
-msgstr ""
+msgstr "Remitente"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_assign_sender__sender_count
+#, fuzzy
 msgid "Sender Count"
-msgstr ""
+msgstr "Número de remitentes"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__sender_name
+#, fuzzy
 msgid "Sender name"
-msgstr ""
+msgstr "Nome do remitente"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_sender
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_sender
+#, fuzzy
 msgid "Senders"
-msgstr ""
+msgstr "Remitentes"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__authorized_address_id
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Sent from"
-msgstr ""
+msgstr "Enviado desde"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__message_date
+#, fuzzy
 msgid "Sent on"
-msgstr ""
+msgstr "Enviado o"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: mail_message_import
 #. odoo-python
@@ -1153,287 +1371,359 @@ msgstr ""
 #: model:ir.actions.server,name:mail_message_import.action_mail_message_import_config
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_settings
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_config_view_form
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "Axustes"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__state
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_conversation__state
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__state
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__state_message
+#, fuzzy
 msgid "State Message"
-msgstr ""
+msgstr "Mensaxe de estado"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__name
+#, fuzzy
 msgid "Summary"
-msgstr ""
+msgstr "Resumo"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_form
+#, fuzzy
 msgid "Technical"
-msgstr ""
+msgstr "Técnico"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_incident__category__technical
+#, fuzzy
 msgid "Technical error"
-msgstr ""
+msgstr "Erro técnico"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
+#, fuzzy
 msgid "Technical errors"
-msgstr ""
+msgstr "Erros técnicos"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__body
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__text
+#, fuzzy
 msgid "Text"
-msgstr ""
+msgstr "Texto"
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_address.py:0
+#, fuzzy
 msgid ""
 "The address %(address)s is already authorized for another sender of the "
 "company. An address must identify a single sender."
 msgstr ""
+"O enderezo %(address)s xa está autorizado para outro remitente da empresa. "
+"Un enderezo debe identificar un único remitente."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_address.py:0
+#, fuzzy
 msgid "The address %(address)s is not valid."
-msgstr ""
+msgstr "O enderezo %(address)s non é válido."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_address__address_normalized
+#, fuzzy
 msgid "The address as the channel identifies the senders."
-msgstr ""
+msgstr "O enderezo tal e como o canal identifica os remitentes."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_message.py:0
+#, fuzzy
 msgid "The address is authorized for several senders: %(senders)s."
-msgstr ""
+msgstr "O enderezo está autorizado para varios remitentes: %(senders)s."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_conversation__origin_display
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__origin_display
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__origin_display
+#, fuzzy
 msgid "The channel and the phone or email address it came from."
-msgstr ""
+msgstr "A canle e o teléfono ou correo desde o que chegou."
 
 #. module: mail_message_import
 #: model:ir.model.constraint,message:mail_message_import.constraint_mail_message_import_config_company_uniq
+#, fuzzy
 msgid "The company already has settings."
-msgstr ""
+msgstr "A empresa xa ten axustes."
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_conversation
+#, fuzzy
 msgid ""
 "The consecutive messages of a sender are grouped and processed\n"
 "                together after some minutes without new messages."
 msgstr ""
+"As mensaxes consecutivas dun remitente agrúpanse e procésanse\n"
+"                xuntas tras uns minutos sen mensaxes novas."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_message.py:0
+#, fuzzy
 msgid ""
 "The files of the message %(message)s cannot be downloaded: its channel is "
 "not installed."
 msgstr ""
+"Non se poden descargar os ficheiros da mensaxe %(message)s: a súa canle non "
+"está instalada."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_config.py:0
+#, fuzzy
 msgid "The inactivity must last between 1 and 1440 minutes."
-msgstr ""
+msgstr "A inactividade debe durar entre 1 e 1440 minutos."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_incident.py:0
+#, fuzzy
 msgid "The incident %(name)s cannot be retried."
-msgstr ""
+msgstr "A incidencia %(name)s non se pode reintentar."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_config.py:0
+#, fuzzy
 msgid "The limits must be positive."
-msgstr ""
+msgstr "Os límites deben ser positivos."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_message__raw_payload
+#, fuzzy
 msgid "The message as its channel delivered it."
-msgstr ""
+msgstr "A mensaxe tal e como a entregou a súa canle."
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_message_unknown
+#, fuzzy
 msgid ""
 "The messages of phones or email addresses that are not allowed yet\n"
 "                wait here. Select them and press <strong>Assign to a sender</strong>:\n"
 "                the address is allowed and the messages are processed."
 msgstr ""
+"Aquí esperan as mensaxes de teléfonos ou correos que aínda non están "
+"autorizados. Seleccióneos e prema <strong>Asignar a un remitente</strong>: o "
+"enderezo queda autorizado e as mensaxes procésanse."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid ""
 "The messages sent from the phones and email addresses of the\n"
 "                        list are assigned to this sender. A message of any other\n"
 "                        address waits in <strong>To review &gt; Unknown senders</strong>."
 msgstr ""
+"As mensaxes enviadas desde os teléfonos e enderezos de correo da\n"
+"                        lista asígnanse a este remitente. Unha mensaxe de "
+"calquera outro\n"
+"                        enderezo espera en <strong>Por revisar &gt; "
+"Remitentes descoñecidos</strong>."
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_address
+#, fuzzy
 msgid ""
 "The phones and email addresses allowed to send messages on behalf of\n"
 "                each sender."
 msgstr ""
+"Os teléfonos e enderezos de correo autorizados para enviar mensaxes\n"
+"                en nome de cada remitente."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/models/mail_message_import_conversation.py:0
+#, fuzzy
 msgid "The processing was interrupted."
-msgstr ""
+msgstr "O procesamento interrompeuse."
 
 #. module: mail_message_import
 #. odoo-python
 #: code:addons/mail_message_import/wizards/mail_message_import_assign_sender.py:0
+#, fuzzy
 msgid "The sender %(sender)s may not send messages to %(channel)s."
-msgstr ""
+msgstr "O remitente %(sender)s non pode enviar mensaxes a %(channel)s."
 
 #. module: mail_message_import
 #: model:ir.model.constraint,message:mail_message_import.constraint_mail_message_import_address_sender_address_uniq
+#, fuzzy
 msgid "This address is already authorized for the sender."
-msgstr ""
+msgstr "Este enderezo xa está autorizado para o remitente."
 
 #. module: mail_message_import
 #: model:ir.model.constraint,message:mail_message_import.constraint_mail_message_import_message_message_uid_uniq
+#, fuzzy
 msgid "This message was already received."
-msgstr ""
+msgstr "Esta mensaxe xa se recibira."
 
 #. module: mail_message_import
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_to_review
+#, fuzzy
 msgid "To review"
-msgstr ""
+msgstr "Por revisar"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__incident_type
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_message__message_type
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_incident_view_search
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__unidentified_count
+#, fuzzy
 msgid "Unidentified Count"
-msgstr ""
+msgstr "Número sen identificar"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__state__unidentified
+#, fuzzy
 msgid "Unidentified sender"
-msgstr ""
+msgstr "Remitente sen identificar"
 
 #. module: mail_message_import
 #: model:ir.actions.act_window,name:mail_message_import.action_mail_message_import_message_unknown
 #: model:ir.ui.menu,name:mail_message_import.menu_mail_message_import_unknown
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Unknown senders"
-msgstr ""
+msgstr "Remitentes descoñecidos"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__message_type__video
+#, fuzzy
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_message__state__queued
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "Waiting"
-msgstr ""
+msgstr "En espera"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_channel__waiting_count
+#, fuzzy
 msgid "Waiting Count"
-msgstr ""
+msgstr "Número en proceso"
 
 #. module: mail_message_import
 #: model:ir.model.fields.selection,name:mail_message_import.selection__mail_message_import_conversation__state__open
+#, fuzzy
 msgid "Waiting for messages"
-msgstr ""
+msgstr "Esperando mensaxes"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_conversation_view_form
+#, fuzzy
 msgid ""
 "Waiting for more messages of the sender: the whole conversation is\n"
 "                        processed at"
 msgstr ""
+"Agardando máis mensaxes do remitente: a conversa completa\n"
+"                        procésase ás"
 
 #. module: mail_message_import
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_incident__website_message_ids
 #: model:ir.model.fields,field_description:mail_message_import.field_mail_message_import_sender__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_incident__website_message_ids
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_sender__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: mail_message_import
 #: model_terms:ir.actions.act_window,help:mail_message_import.action_mail_message_import_incident
+#, fuzzy
 msgid ""
 "What could not be done or decided safely waits here for a person:\n"
 "                for example a conversation that could not be processed."
 msgstr ""
+"O que non se puido facer ou decidir con seguridade espera aquí a unha\n"
+"                persoa: por exemplo, unha conversa que non se puido procesar."
 
 #. module: mail_message_import
 #: model:ir.model.fields,help:mail_message_import.field_mail_message_import_address__name
+#, fuzzy
 msgid "Who uses the address, e.g. 'Ana, buyer'."
-msgstr ""
+msgstr "Quen usa o enderezo, p. ex. 'Ana, compras'."
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_message_view_search
+#, fuzzy
 msgid "With files"
-msgstr ""
+msgstr "Con ficheiros"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_sender_view_form
+#, fuzzy
 msgid "e.g. My company"
-msgstr ""
+msgstr "p. ex. A miña empresa"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_channel_view_form
+#, fuzzy
 msgid "e.g. Orders by WhatsApp"
-msgstr ""
+msgstr "p. ex. Pedidos por WhatsApp"
 
 #. module: mail_message_import
 #: model_terms:ir.ui.view,arch_db:mail_message_import.mail_message_import_assign_sender_view_form
+#, fuzzy
 msgid "unknown address(es) to a sender."
-msgstr ""
+msgstr "enderezos descoñecidos a un remitente."
