@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Domatix <https://www.domatix.cloud>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="social_media_facebook" model="social.media">
+        <field name="name">Facebook</field>
+        <field name="media_type">facebook</field>
+        <field name="description">Manage your Facebook pages and schedule posts</field>
+        <field
+            name="image"
+            type="base64"
+            file="social_media_facebook/static/description/icon.png"
+        />
+    </record>
+</odoo>
