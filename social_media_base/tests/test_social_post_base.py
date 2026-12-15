@@ -615,7 +615,9 @@ class TestSocialPostBase(TestSocialMediaBaseCommon):
                 self.SocialPostAccount,
                 post_id=self.social_post_id,
             )
-            self.assertEqual(self.social_post_id.state, "publishing")
+            # Without a connector answering its lines, the post cannot stay in
+            # ``publishing``: it goes back to draft so it can be retried.
+            self.assertEqual(self.social_post_id.state, "draft")
             self.assertEqual(len(self.social_post_id.post_account_ids), 2)
 
     def test_compute_display_name(self):
@@ -2170,6 +2172,7 @@ class TestSocialPostBase(TestSocialMediaBaseCommon):
             [
                 ("media_type", "in", ["linkedin"]),
                 ("post_id", "=", self.social_post_id.id),
+                ("account_id", "in", self.social_post_id.account_ids.ids),
                 ("state", "in", ("ready", "failed")),
             ],
         )
@@ -2305,6 +2308,107 @@ class TestSocialPostBase(TestSocialMediaBaseCommon):
 
     def test_gc_lost_media_attachments_does_nothing_on_the_abstract_mixin(self):
         self.env["social.post.mixin"]._gc_lost_media_attachments()
+
+    def test_publishing_an_already_publishing_post_is_skipped(self):
+        post = self.SocialPost.create(
+            {
+                "message": "Publishing",
+                "account_ids": [Command.set(self.social_account_id.ids)],
+                "state": "publishing",
+            }
+        )
+        with patch.object(
+            type(post), "try_lock_for_update", autospec=True, return_value=post
+        ):
+            post.action_create_post_account()
+        self.assertFalse(post.post_account_ids)
+
+    def test_publishing_an_archived_post_raises(self):
+        post = self.SocialPost.create(
+            {
+                "message": "Archived",
+                "account_ids": [Command.set(self.social_account_id.ids)],
+            }
+        )
+        post.active = False
+        with (
+            patch.object(
+                type(post), "try_lock_for_update", autospec=True, return_value=post
+            ),
+            self.assertRaises(UserError),
+        ):
+            post.action_create_post_account()
+
+    def test_media_refs_must_be_attachment_ids(self):
+        post = self.SocialPost.create(
+            {
+                "message": "Media refs",
+                "account_ids": [Command.set(self.social_account_id.ids)],
+            }
+        )
+        with self.assertRaises(ValidationError):
+            self.SocialPostAccount.create(
+                {
+                    "post_id": post.id,
+                    "account_id": self.social_account_id.id,
+                    "message": "Media refs",
+                    "media_refs": {"not-an-id": "ref"},
+                }
+            )
+
+    def test_comments_are_not_supported_by_the_base(self):
+        self.assertFalse(self.social_post_account_id._supports_comments())
+        self.assertFalse(self.social_post_account_id.comments_supported)
+
+    def test_get_comments_raises_when_the_media_does_not_support_them(self):
+        with self.assertRaises(UserError):
+            self.social_post_account_id.get_comments()
+
+    def test_create_comment_raises_when_the_media_does_not_support_them(self):
+        with self.assertRaises(UserError):
+            self.social_post_account_id.create_comment({"body": "hello"})
+
+    def test_delete_comment_raises_when_the_media_does_not_support_them(self):
+        with self.assertRaises(UserError):
+            self.social_post_account_id.delete_comment("comment-1")
+
+    def test_unlink_of_an_online_publication_raises(self):
+        line = self.SocialPostAccount.create(
+            {
+                "post_id": self.social_post_id.id,
+                "account_id": self.social_account_id.id,
+                "message": "Online",
+                "remote_ref": "urn:li:share:2",
+                "state": "posted",
+            }
+        )
+        with self.assertRaises(UserError):
+            line.unlink()
+
+    def test_delete_of_a_deleted_publication_skips_the_remote_call(self):
+        line = self.SocialPostAccount.create(
+            {
+                "post_id": self.social_post_id.id,
+                "account_id": self.social_account_id.id,
+                "message": "Deleted",
+                "state": "deleted",
+            }
+        )
+        with patch.object(
+            type(line), "_delete_post_account", autospec=True
+        ) as mock_delete:
+            line.action_delete_post_account()
+        mock_delete.assert_not_called()
+
+    def test_delete_comment_delegates_to_the_connector(self):
+        with patch.object(
+            type(self.social_post_account_id),
+            "delete_False_comment",
+            create=True,
+            return_value={"success": True},
+        ):
+            result = self.social_post_account_id.delete_comment("comment-1")
+        self.assertEqual(result, {"success": True})
 
 
 @tagged("post_install", "-at_install")

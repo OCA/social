@@ -255,6 +255,13 @@ class SocialPost(models.Model):
 
         :param vals: the values about to be written.
         """
+        if self.env.context.get("social_purge_account") and set(vals) == {
+            "account_ids"
+        }:
+            # Purging an account removes its publications from a post that
+            # keeps being published on the others: that is not editing the
+            # content of something online.
+            return
         if not any(field in vals for field in self._get_locked_content_fields()):
             return
         locked = self.filtered("content_locked")
@@ -542,6 +549,7 @@ class SocialPost(models.Model):
         return [
             ("media_type", "in", media_types),
             ("post_id", "=", self.id),
+            ("account_id", "in", self.account_ids.ids),
             ("state", "in", ("ready", "failed")),
         ]
 
@@ -768,9 +776,29 @@ class SocialPost(models.Model):
         pending._shorten_message_links()
 
     def _action_create_post_account(self):
-        """Send the posts to the social media and update their state."""
+        """Send the posts to the social media and update their state.
+
+        Publishing is an irreversible external effect and two actors can
+        meet here: the scheduled job and the button the user presses. The
+        post is locked before anything is prepared, and one that is already
+        being sent — or already sent while this transaction was looking at
+        it — is skipped instead of sending it twice.
+        """
         SocialPostAccount = self.env["social.post.account"]
-        for post in self:
+        for post in self.try_lock_for_update():
+            # A free row can mean the other transaction already committed,
+            # and a skipped one is being sent right now: only a state read
+            # under the lock tells the two apart.
+            post.invalidate_recordset()
+            if post.state in ("publishing", "published"):
+                continue
+            if not post.active:
+                raise UserError(
+                    self.env._(
+                        "%(post)s is archived: restore it before publishing it.",
+                        post=post.display_name,
+                    )
+                )
             if not post.account_ids:
                 raise UserError(
                     self.env._(
@@ -803,12 +831,10 @@ class SocialPost(models.Model):
         self.ensure_one()
         lines = self.post_account_ids
         if lines and all(line.state == "posted" for line in lines):
-            self.write(
-                {
-                    "state": "published",
-                    "published_date": fields.Datetime.now(),
-                }
-            )
+            values = {"state": "published"}
+            if not self.published_date:
+                values["published_date"] = fields.Datetime.now()
+            self.write(values)
         elif any(line.state == "posted" for line in lines):
             values = {"state": "partially_published"}
             if not self.published_date:
@@ -819,6 +845,17 @@ class SocialPost(models.Model):
             )
         elif lines and all(line.state == "failed" for line in lines):
             self.write({"state": "draft"})
+        else:
+            # Lines left in ``ready`` mean no connector answered for them: the
+            # post cannot stay in ``publishing``, where the cron skips it and
+            # the buttons are hidden.
+            self.write({"state": "draft"})
+            self.message_post(
+                body=self.env._(
+                    "The post was not sent: no connector answered for its "
+                    "accounts. It is back in draft so it can be sent again."
+                ),
+            )
 
     def _notify_partial_publication(self, failed_lines):
         """Tell the users in charge of the accounts that did not publish.

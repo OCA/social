@@ -588,6 +588,42 @@ class TestSocialAccountBase(TestSocialMediaBaseCommon):
             )
         self.assertNotIn("accounts", mock_sendone.call_args[0][3])
 
+    def test_media_public_url_signs_the_attachment(self):
+        post = self.SocialPost.create({"message": "Media"})
+        media = self.env["ir.attachment"].create(
+            {
+                "name": "photo.png",
+                "datas": "dGVzdA==",
+                "res_model": "social.post",
+                "res_id": post.id,
+            }
+        )
+        url = self.social_account_id._media_public_url(
+            "/social_facebook/get_image", media
+        )
+        base = self.social_account_id.get_base_url().rstrip("/")
+        self.assertTrue(
+            url.startswith(f"{base}/social_facebook/get_image/{media.id}?token=")
+        )
+
+    def test_trigger_initial_sync_triggers_the_cron(self):
+        cron = self.env.ref("social_media_base.refresh_post_statistics_job")
+        with patch.object(type(cron), "_trigger", autospec=True) as mock_trigger:
+            self.social_account_id._trigger_initial_sync()
+        mock_trigger.assert_called_once()
+
+    def test_flagging_the_credentials_twice_keeps_one_notice(self):
+        with patch.object(
+            type(self.social_account_id), "_need_update", autospec=True
+        ) as mock_need:
+            self.social_account_id._flag_credentials_expired("revoked")
+            self.social_account_id._flag_credentials_expired("revoked again")
+        mock_need.assert_called_once()
+
+    def test_trigger_initial_sync_without_the_cron_does_nothing(self):
+        self.env.ref("social_media_base.refresh_post_statistics_job").unlink()
+        self.social_account_id._trigger_initial_sync()
+
 
 @tagged("post_install", "-at_install")
 class TestSocialAccountBaseCredentials(TestSocialMediaBaseCommon):
