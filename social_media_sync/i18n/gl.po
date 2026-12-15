@@ -6,424 +6,518 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: social_media_sync
 #: model:ir.model,name:social_media_sync.model_social_account
+#, fuzzy
 msgid "Account Linked to a Social Media"
-msgstr ""
+msgstr "Conta vinculada a unha rede social"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "All Images"
-msgstr ""
+msgstr "Todas as imaxes"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/services/social_service.esm.js:0
+#, fuzzy
 msgid "An error occurred while liking the comment"
-msgstr ""
+msgstr "Produciuse un erro ao darlle me gusta ao comentario"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Are you sure you want to delete this comment?"
-msgstr ""
+msgstr "Está seguro de que desexa eliminar este comentario?"
 
 #. module: social_media_sync
 #: model:ir.model.fields,field_description:social_media_sync.field_social_post_account__actor_urn
+#, fuzzy
 msgid "Author Reference"
-msgstr ""
+msgstr "Referencia do autor"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_view_kanban_inherit
+#, fuzzy
 msgid "Clicks:"
-msgstr ""
+msgstr "Clics:"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/xml/app/common_templates.xml:0
+#, fuzzy
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "Comment as %(account)s…"
-msgstr ""
+msgstr "Comentar como %(account)s…"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "Comment created"
-msgstr ""
+msgstr "Comentario creado"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Comment deleted"
-msgstr ""
+msgstr "Comentario eliminado"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_record.esm.js:0
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Comments"
-msgstr ""
+msgstr "Comentarios"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Delete comment"
-msgstr ""
+msgstr "Eliminar comentario"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Engagement"
-msgstr ""
+msgstr "Interacción"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_view_kanban_inherit
+#, fuzzy
 msgid "Engagement:"
-msgstr ""
+msgstr "Interacción:"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "Error retrieving comments"
-msgstr ""
+msgstr "Erro ao obter os comentarios"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Error retrieving replies"
-msgstr ""
+msgstr "Erro ao obter as respostas"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid "Hide replies ("
-msgstr ""
+msgstr "Ocultar respostas ("
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Impressions"
-msgstr ""
+msgstr "Impresións"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Interactions"
-msgstr ""
+msgstr "Interaccións"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_view_kanban_inherit
+#, fuzzy
 msgid "Interactions:"
-msgstr ""
+msgstr "Interaccións:"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Likes"
-msgstr ""
+msgstr "Gústame"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_model.esm.js:0
+#, fuzzy
 msgid "Likes are not available for this social media."
-msgstr ""
+msgstr "Os me gusta non están dispoñibles para esta rede social."
 
 #. module: social_media_sync
 #: model:ir.model.fields,field_description:social_media_sync.field_social_account__pending_initial_sync
+#, fuzzy
 msgid "Pending Initial Sync"
-msgstr ""
+msgstr "Sincronización inicial pendente"
 
 #. module: social_media_sync
 #: model:ir.model.fields,field_description:social_media_sync.field_social_account__posts_need_import
+#, fuzzy
 msgid "Posts Need Import"
-msgstr ""
+msgstr "Publicacións pendentes de importar"
 
 #. module: social_media_sync
 #: model:ir.model,name:social_media_sync.model_social_post_account
+#, fuzzy
 msgid "Publication of a Post on a Social Account"
-msgstr ""
+msgstr "Publicación dunha entrada nunha conta social"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
 #: code:addons/social_media_sync/static/src/xml/app/common_templates.xml:0
+#, fuzzy
 msgid "Recommend"
-msgstr ""
+msgstr "Recomendar"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid ""
 "Recommend this comment on the social media, as the account that owns the "
 "publication. Pressing it again withdraws the reaction."
 msgstr ""
+"Recomenda este comentario na rede social, como a conta propietaria da "
+"publicación. Ao premer outra vez, retírase a reacción."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
 #: code:addons/social_media_sync/static/src/xml/app/common_templates.xml:0
 #: model:ir.model.fields,field_description:social_media_sync.field_social_post_account__liked_by_account
+#, fuzzy
 msgid "Recommended"
-msgstr ""
+msgstr "Recomendado"
 
 #. module: social_media_sync
 #: model:ir.model.fields,help:social_media_sync.field_social_post_account__actor_urn
+#, fuzzy
 msgid ""
 "Reference of the author of the publication on the social media, as the "
 "import read it. It is what the social media answers about whoever published,"
 " which is not always the account that imported it: a page publishes as the "
 "page and a person as the person."
 msgstr ""
+"Referencia do autor da publicación na rede social, tal como a leu a "
+"importación. É o que a rede social responde sobre quen publicou, que non "
+"sempre é a conta que a importou: unha páxina publica como a páxina e unha "
+"persoa como a persoa."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid "Reply"
-msgstr ""
+msgstr "Responder"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid "Replying"
-msgstr ""
+msgstr "Respondendo"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Shares"
-msgstr ""
+msgstr "Recursos compartidos"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid ""
 "Show or hide the replies to this comment, asking the social media for them "
 "the first time."
 msgstr ""
+"Amosa ou oculta as respostas a este comentario, pedíndollas á rede social a "
+"primeira vez."
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_form_inherit
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_tree_inherit
+#, fuzzy
 msgid "Social Media Clicks"
-msgstr ""
+msgstr "Clics en redes sociais"
 
 #. module: social_media_sync
 #: model:ir.actions.server,name:social_media_sync.full_resync_account_job_ir_actions_server
+#, fuzzy
 msgid "Social: Full resync of the accounts"
-msgstr ""
+msgstr "Social: resincronización completa das contas"
 
 #. module: social_media_sync
 #: model:ir.actions.server,name:social_media_sync.initial_sync_account_job_ir_actions_server
+#, fuzzy
 msgid "Social: Initial sync of the new accounts"
-msgstr ""
+msgstr "Social: sincronización inicial das contas novas"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "The account"
-msgstr ""
+msgstr "A conta"
 
 #. module: social_media_sync
 #: model:ir.model.fields,help:social_media_sync.field_social_account__pending_initial_sync
+#, fuzzy
 msgid ""
 "The account was just associated and its posts still have to be imported by "
 "the initial sync cron."
 msgstr ""
+"A conta acábase de asociar e as súas publicacións aínda as ten que importar "
+"o cron da sincronización inicial."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "The accounts"
-msgstr ""
+msgstr "As contas"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "The comment could not be published."
-msgstr ""
+msgstr "Non se puido publicar o comentario."
 
 #. module: social_media_sync
 #. odoo-python
 #: code:addons/social_media_sync/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The daily statistics history of the account could not be filled: %(error)s."
 msgstr ""
+"Non se puido completar o historial diario de estatísticas da conta: %(error)"
+"s."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_controller.esm.js:0
+#, fuzzy
 msgid "The data was updated. New publications were imported."
-msgstr ""
+msgstr "Actualizáronse os datos. Importáronse publicacións novas."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_controller.esm.js:0
+#, fuzzy
 msgid "The data was updated. No new publications."
-msgstr ""
+msgstr "Actualizáronse os datos. Non hai publicacións novas."
 
 #. module: social_media_sync
 #: model:ir.model.fields,help:social_media_sync.field_social_account__posts_need_import
+#, fuzzy
 msgid ""
 "The periodic check found publications on the social media that Odoo has not "
 "imported yet."
 msgstr ""
+"A comprobación periódica atopou na rede social publicacións que Odoo aínda "
+"non importou."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid ""
 "The posts of the account are being imported in the\n"
 "                    background, they will show up here as soon as they are\n"
 "                    ready."
 msgstr ""
+"As publicacións da conta estanse a importar en\n"
+"                    segundo plano; aparecerán aquí en canto estean\n"
+"                    listas."
 
 #. module: social_media_sync
 #. odoo-python
 #: code:addons/social_media_sync/models/social_account.py:0
+#, fuzzy
 msgid ""
 "The posts of the account could not be imported: %(error)s. Press the Update "
 "button of the dashboard to import them again."
 msgstr ""
+"Non se puideron importar as publicacións da conta: %(error)s. Prema o botón "
+"Actualizar do taboleiro para importalas de novo."
 
 #. module: social_media_sync
 #. odoo-python
 #: code:addons/social_media_sync/models/social_account.py:0
+#, fuzzy
 msgid "The posts of the account were updated."
-msgstr ""
+msgstr "Actualizáronse as publicacións da conta."
 
 #. module: social_media_sync
 #. odoo-python
 #: code:addons/social_media_sync/tests/test_social_account_sync.py:0
+#, fuzzy
 msgid "The social media refused the feed"
-msgstr ""
+msgstr "A rede social rexeitou o feed"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.xml:0
+#, fuzzy
 msgid "There are no comments yet."
-msgstr ""
+msgstr "Aínda non hai comentarios."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "Unknown author"
-msgstr ""
+msgstr "Autor descoñecido"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid "View replies"
-msgstr ""
+msgstr "Ver as respostas"
 
 #. module: social_media_sync
 #: model:ir.model.fields,help:social_media_sync.field_social_post_account__liked_by_account
+#, fuzzy
 msgid ""
 "Whether the account has a reaction of its own on this publication. It is "
 "what the Recommend entry of the dashboard toggles, and every import "
 "refreshes it from the social media."
 msgstr ""
+"Indica se a conta ten unha reacción propia nesta publicación. É o que activa "
+"e desactiva a opción Recomendar do taboleiro, e cada importación actualízao "
+"desde a rede social."
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_search_inherit
+#, fuzzy
 msgid "With Clicks"
-msgstr ""
+msgstr "Con clics"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_search_inherit
+#, fuzzy
 msgid "With Comments"
-msgstr ""
+msgstr "Con comentarios"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_search_inherit
+#, fuzzy
 msgid "With Impressions"
-msgstr ""
+msgstr "Con impresións"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_search_inherit
+#, fuzzy
 msgid "With Likes"
-msgstr ""
+msgstr "Con me gusta"
 
 #. module: social_media_sync
 #: model_terms:ir.ui.view,arch_db:social_media_sync.social_post_account_view_search_inherit
+#, fuzzy
 msgid "With Shares"
-msgstr ""
+msgstr "Con comparticións"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.xml:0
+#, fuzzy
 msgid ""
 "Write a reply to this comment. It is published on the social media as the "
 "account that owns the publication."
 msgstr ""
+"Escriba unha resposta a este comentario. Publícase na rede social como a "
+"conta propietaria da publicación."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
 #: code:addons/social_media_sync/static/src/components/social_comment_dialog/social_comment_dialog.esm.js:0
+#, fuzzy
 msgid "Write your reply…"
-msgstr ""
+msgstr "Escriba a súa resposta…"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
+#, fuzzy
 msgid "You have liked the comment."
-msgstr ""
+msgstr "Deu un gústame ao comentario."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_record.esm.js:0
+#, fuzzy
 msgid "You have liked the post."
-msgstr ""
+msgstr "Deu un gústame á publicación."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_comment/social_comment.esm.js:0
 #: code:addons/social_media_sync/static/src/js/views/kanban/social_kanban_record.esm.js:0
+#, fuzzy
 msgid "You have withdrawn your recommendation."
-msgstr ""
+msgstr "Retirou a súa recomendación."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/xml/app/common_templates.xml:0
+#, fuzzy
 msgid "comment"
-msgstr ""
+msgstr "comentario"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/xml/app/common_templates.xml:0
+#, fuzzy
 msgid "comments"
-msgstr ""
+msgstr "comentarios"
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "has new publications. Press Update to import them."
-msgstr ""
+msgstr "ten publicacións novas. Prema Actualizar para importalas."
 
 #. module: social_media_sync
 #. odoo-javascript
 #: code:addons/social_media_sync/static/src/components/social_account/social_account.xml:0
+#, fuzzy
 msgid "have new publications. Press Update to import them."
-msgstr ""
+msgstr "teñen publicacións novas. Prema Actualizar para importalas."
