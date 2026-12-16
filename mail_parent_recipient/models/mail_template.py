@@ -26,22 +26,9 @@ class MailTemplate(models.Model):
             find_or_create_partners=find_or_create_partners,
             render_results=render_results,
         )
-        use_parent_address = (
-            self.env["ir.config_parameter"].sudo().get_param("mail.use_parent_address")
-        )
-        disabled = self.env.context.get("no_parent_mail_recipient")
-        if use_parent_address and not disabled:
-            for res_id, values in results.items():
-                partner_ids = values.get("partner_ids", [])
-                partners_with_emails = []
-                partners = self.env["res.partner"].sudo().browse(partner_ids)
-                for partner in partners:
-                    if partner.email:
-                        partners_with_emails.append(partner.id)
-                    elif partner.commercial_partner_id.email:
-                        if partner.commercial_partner_id.id not in partners.ids:
-                            partners_with_emails.append(
-                                partner.commercial_partner_id.id
-                            )
-                results[res_id]["partner_ids"] = partners_with_emails
+        for values in results.values():
+            partners = (
+                self.env["res.partner"].sudo().browse(values.get("partner_ids", []))
+            )
+            values["partner_ids"] = partners._mail_parent_recipients().ids
         return results

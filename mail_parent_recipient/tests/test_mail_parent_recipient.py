@@ -76,6 +76,11 @@ class TestMailTemplate(MailCommon):
         )
         self.assertEqual(recipients, self.company_test.ids)
 
+    def test_mail_send_to_partner_and_parent_no_mail(self):
+        self.company_test.email = False
+        recipients = self._get_email_recipient_for(self.partner_no_mail.ids)
+        self.assertEqual(recipients, [])
+
     def test_parent_recipient_disabled(self):
         self.env["ir.config_parameter"].set_param("mail.use_parent_address", False)
         recipients = self._get_email_recipient_for(self.partner_no_mail.ids)
