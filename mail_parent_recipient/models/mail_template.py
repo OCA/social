@@ -7,13 +7,22 @@ class MailTemplate(models.Model):
 
     _inherit = "mail.template"
 
-    def generate_recipients(self, results, res_ids):
+    def _generate_template_recipients(
+        self, res_ids, render_fields, allow_suggested=False,
+        find_or_create_partners=False, render_results=None
+    ):
         """Use partner's parent email as recipient.
 
         Walk up the hierarchy of recipient partners via `parent_id`
         and pick the 1st one having an email.
         """
-        results = super().generate_recipients(results, res_ids)
+        results = super()._generate_template_recipients(
+            res_ids,
+            render_fields,
+            allow_suggested=allow_suggested,
+            find_or_create_partners=find_or_create_partners,
+            render_results=render_results,
+        )
         use_parent_address = (
             self.env["ir.config_parameter"].sudo().get_param("mail.use_parent_address")
         )

@@ -5,7 +5,7 @@
     "summary": "Send email to parent partner if partner's email is empty",
     "category": "Mail",
     "license": "AGPL-3",
-    "version": "16.0.1.0.0",
+    "version": "19.0.1.0.0",
     "website": "https://github.com/OCA/social",
     "author": "Camptocamp, Odoo Community Association (OCA)",
     "application": False,
