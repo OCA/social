@@ -7,8 +7,10 @@
         <field name="arch" type="xml">
             <!-- Keep the opt-in parent-recipient option with email settings. -->
             <xpath expr="//block[@id='emails']" position="inside">
-                <setting id="mail_parent_recipient_setting"
-                         help="Use the parent's email when the recipient has no email address.">
+                <setting
+                    id="mail_parent_recipient_setting"
+                    help="Use the parent's email when the recipient has no email address."
+                >
                     <field name="use_parent_mail_address" />
                 </setting>
             </xpath>

@@ -4,12 +4,15 @@ from odoo import models
 
 
 class MailTemplate(models.Model):
-
     _inherit = "mail.template"
 
     def _generate_template_recipients(
-        self, res_ids, render_fields, allow_suggested=False,
-        find_or_create_partners=False, render_results=None
+        self,
+        res_ids,
+        render_fields,
+        allow_suggested=False,
+        find_or_create_partners=False,
+        render_results=None,
     ):
         """Use partner's parent email as recipient.
 

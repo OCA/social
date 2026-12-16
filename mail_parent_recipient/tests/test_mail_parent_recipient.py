@@ -49,9 +49,9 @@ class TestMailTemplate(MailCommon):
         self.email_template.partner_to = ",".join(
             [str(partner_id) for partner_id in partner_to_send_ids]
         )
-        values = self.email_template._generate_template(self.record.ids, ["partner_to"])[
-            self.record.id
-        ]
+        values = self.email_template._generate_template(
+            self.record.ids, ["partner_to"]
+        )[self.record.id]
         return values["partner_ids"]
 
     def test_mail_send_to_partner_no_mail(self):
@@ -82,6 +82,8 @@ class TestMailTemplate(MailCommon):
         self.assertEqual(recipients, self.partner_no_mail.ids)
 
     def test_parent_recipient_context_opt_out(self):
-        self.email_template = self.email_template.with_context(no_parent_mail_recipient=True)
+        self.email_template = self.email_template.with_context(
+            no_parent_mail_recipient=True
+        )
         recipients = self._get_email_recipient_for(self.partner_no_mail.ids)
         self.assertEqual(recipients, self.partner_no_mail.ids)
