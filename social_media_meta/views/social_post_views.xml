@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="social_post_view_form_inherit_meta" model="ir.ui.view">
+        <field name="name">social.post.view.form.inherit.meta</field>
+        <field name="model">social.post</field>
+        <field name="inherit_id" ref="social_media_base.social_post_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='account_ids']" position="after">
+                <field
+                    name="meta_post_type"
+                    widget="radio"
+                    options="{'horizontal': true}"
+                    readonly="state != 'draft' or content_locked"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
