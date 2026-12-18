@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="wizard_social_account_view_form_inherit_meta" model="ir.ui.view">
+        <field name="name">wizard.social.account.view.form.inherit.meta</field>
+        <field name="model">wizard.social.account</field>
+        <field name="inherit_id" ref="social_media_base.wizard_social_account_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='social_account_data']" position="inside">
+                <field
+                    name="meta_page_id"
+                    placeholder="e.g. 123456789012345"
+                    required="media_type in ('facebook', 'instagram')"
+                    invisible="media_type not in ('facebook', 'instagram')"
+                />
+                <field
+                    name="meta_access_token"
+                    password="True"
+                    placeholder="Paste Meta Page / System User Access Token"
+                    required="media_type in ('facebook', 'instagram')"
+                    invisible="media_type not in ('facebook', 'instagram')"
+                />
+                <field
+                    name="meta_account_name"
+                    placeholder="Auto-fetched from Meta if left blank"
+                    invisible="media_type not in ('facebook', 'instagram')"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

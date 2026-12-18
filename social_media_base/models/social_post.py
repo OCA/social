@@ -801,6 +801,13 @@ class SocialPost(models.Model):
                     "published_date": fields.Datetime.now(),
                 }
             )
+            has_async_pull = any(
+                line.account_id.media_type == "tiktok" for line in lines
+            )
+            if has_async_pull:
+                self._attach_video_covers_to_images()
+            else:
+                self._purge_published_videos()
         elif any(line.state == "posted" for line in lines):
             values = {"state": "partially_published"}
             if not self.published_date:
@@ -954,3 +961,57 @@ class SocialPost(models.Model):
                     "Error sending the scheduled post %s", post.display_name
                 )
                 post._register_cron_failure(error)
+        self._cleanup_published_videos()
+
+    def _attach_video_covers_to_images(self):
+        """Attach extracted video cover photos to image_ids if no images exist."""
+        for post in self:
+            covers = post.video_ids.mapped("social_cover_attachment_id").filtered(
+                lambda c: c.exists()
+            )
+            if covers and not post.image_ids:
+                cover_cmds = [Command.link(c.id) for c in covers]
+                post.write({"image_ids": cover_cmds})
+                for line in post.post_account_ids:
+                    if not line.image_ids:
+                        line.write({"image_ids": cover_cmds})
+
+    def _purge_published_videos(self):
+        """Keep only the cover photo after publishing, removing full video files."""
+        self._attach_video_covers_to_images()
+        for post in self:
+            if post.state != "published" or not post.video_ids:
+                continue
+            videos = post.video_ids
+            video_id_strs = {str(v.id) for v in videos}
+            for line in post.post_account_ids:
+                line_vals = {"video_ids": [Command.clear()]}
+                if line.media_refs:
+                    cleaned_refs = {
+                        k: v
+                        for k, v in line.media_refs.items()
+                        if k not in video_id_strs
+                    }
+                    if cleaned_refs != line.media_refs:
+                        line_vals["media_refs"] = cleaned_refs
+                line.write(line_vals)
+            post.write({"video_ids": [Command.clear()]})
+            videos.sudo().unlink()
+
+    @api.model
+    def _cleanup_published_videos(self):
+        """Deferred cleanup for async PULL_FROM_URL providers like TikTok."""
+        cutoff = fields.Datetime.subtract(fields.Datetime.now(), minutes=10)
+        posts = (
+            self.env["social.post"]
+            .sudo()
+            .search(
+                [
+                    ("state", "=", "published"),
+                    ("published_date", "<=", cutoff),
+                    ("video_ids", "!=", False),
+                ]
+            )
+        )
+        if posts:
+            posts._purge_published_videos()

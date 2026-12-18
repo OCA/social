@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="wizard_social_account_view_form_inherit_tiktok" model="ir.ui.view">
+        <field name="name">wizard.social.account.view.form.inherit.tiktok</field>
+        <field name="model">wizard.social.account</field>
+        <field name="inherit_id" ref="social_media_base.wizard_social_account_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='social_account_data']" position="inside">
+                <field
+                    name="tiktok_access_token"
+                    password="True"
+                    placeholder="Paste TikTok OAuth2 Access Token"
+                    required="media_type == 'tiktok'"
+                    invisible="media_type != 'tiktok'"
+                />
+                <field
+                    name="tiktok_open_id"
+                    placeholder="Auto-fetched from TikTok if left blank"
+                    invisible="media_type != 'tiktok'"
+                />
+                <field
+                    name="tiktok_account_name"
+                    placeholder="Auto-fetched from TikTok if left blank"
+                    invisible="media_type != 'tiktok'"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
