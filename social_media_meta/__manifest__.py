@@ -3,7 +3,7 @@
     "summary": "Publish scheduled posts and sync engagement on Facebook Pages and Instagram Business via Meta Graph API",
     "version": "18.0.1.0.0",
     "category": "Social Network",
-    "license": "LGPL-3",
+    "license": "AGPL-3",
     "author": "Mahara School",
     "depends": [
         "social_media_base",
