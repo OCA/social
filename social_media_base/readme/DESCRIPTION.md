@@ -29,6 +29,8 @@ Main features:
 
 - Integration of multiple user accounts.
 - Basic methods that can be extended and adapted to suit the social media.
+- A module per social media builds on this one to publish the posts, read the
+  figures back and, when the social media allows it, manage the comments.
 - Basic business structure.
 - Dashboard of published posts with video and deletion indicators.
 - A *Campaigns* menu inside the application, so the Odoo marketing campaigns

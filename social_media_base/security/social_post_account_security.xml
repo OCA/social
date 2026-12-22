@@ -14,6 +14,22 @@
         />
     </record>
 
+    <record id="social_post_account_rule_post_author" model="ir.rule">
+        <field
+            name="name"
+        >Social media post accounts: the ones of the posts the user wrote, read only</field>
+        <field ref="model_social_post_account" name="model_id" />
+        <field name="domain_force">[('post_id.user_id', '=', user.id)]</field>
+        <field name="perm_read" eval="True" />
+        <field name="perm_write" eval="False" />
+        <field name="perm_create" eval="False" />
+        <field name="perm_unlink" eval="False" />
+        <field
+            name="groups"
+            eval="[(4, ref('social_media_base.group_social_media_user'))]"
+        />
+    </record>
+
     <record id="social_post_account_rule_manager" model="ir.rule">
         <field name="name">Social media post accounts: all</field>
         <field ref="model_social_post_account" name="model_id" />
