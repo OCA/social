@@ -3,7 +3,9 @@
 
 import json
 
-from odoo.tests import HttpCase, tagged
+from freezegun import freeze_time
+
+from odoo.tests import HttpCase, new_test_user, tagged
 
 from .common import CLIENT_ADDRESS, UNKNOWN_ADDRESS, MailMessageImportCase
 
@@ -64,6 +66,23 @@ class TestDashboard(MailMessageImportCase):
         graph = json.loads(self._card().dashboard_graph)[0]
         self.assertFalse(graph["is_sample_data"])
         self.assertEqual(graph["values"][-1]["value"], 1)
+
+    @freeze_time("2026-01-15 23:30:00")
+    def test_graph_follows_the_time_zone_of_the_user(self):
+        """At 23:30 UTC it is already the next day in Brussels."""
+        user = new_test_user(
+            self.env,
+            "import_manager",
+            groups="mail_message_import.group_mail_message_import_manager",
+            tz="Europe/Brussels",
+        )
+        self._receive("Hola")
+        # Half past midnight of January 10 in Brussels, the first day shown.
+        self._receive("Hola").received_date = "2026-01-09 23:30:00"
+        graph = json.loads(self._card().with_user(user).dashboard_graph)[0]
+        self.assertEqual(
+            [value["value"] for value in graph["values"]], [1, 0, 0, 0, 0, 0, 1]
+        )
 
     def test_origin_tells_the_channel_and_the_address(self):
         message = self._receive("Te paso el pedido")
