@@ -1,10 +1,24 @@
 <?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 NuoBiT Solutions SL - Eric Antones <eantones@nuobit.com>
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
 <odoo>
     <template id="assets_backend" name="mail assets" inherit_id="web.assets_backend">
         <xpath expr="." position="inside">
             <script
                 type="text/javascript"
                 src="/mail_activity_team/static/src/js/systray.js"
+            />
+        </xpath>
+    </template>
+    <template
+        id="qunit_suite"
+        name="mail_activity_team tests"
+        inherit_id="web.qunit_suite_tests"
+    >
+        <xpath expr="." position="inside">
+            <script
+                type="text/javascript"
+                src="/mail_activity_team/static/tests/systray_tests.js"
             />
         </xpath>
     </template>
