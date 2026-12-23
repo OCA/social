@@ -113,6 +113,11 @@ msgstr ""
 "destinataires calculés."
 
 #. module: mail_composer_cc_bcc
+#: model_terms:ir.ui.view,arch_db:mail_composer_cc_bcc.view_res_config_settings_form
+msgid "Mail Composer Configuration"
+msgstr "Configuration de l'assistant de composition d'e-mail"
+
+#. module: mail_composer_cc_bcc
 #: model:ir.model,name:mail_composer_cc_bcc.model_mail_message
 msgid "Message"
 msgstr "Message"
@@ -126,3 +131,17 @@ msgstr "E-mails sortants"
 #: model_terms:ir.ui.view,arch_db:mail_composer_cc_bcc.view_mail_form_inherit
 msgid "Partners"
 msgstr "Partenaires"
+
+#. module: mail_composer_cc_bcc
+#: model_terms:ir.ui.view,arch_db:mail_composer_cc_bcc.view_res_config_settings_form
+msgid ""
+"There partners will be added by default in the BCC field, when composing a "
+"new email."
+msgstr "Ces partenaires seront ajoutés automatiquement dans le champs 'Copie Cachée Invisible' (BCC) lors de la rédaction d'un nouvel e-mail."
+
+#. module: mail_composer_cc_bcc
+#: model_terms:ir.ui.view,arch_db:mail_composer_cc_bcc.view_res_config_settings_form
+msgid ""
+"There partners will be added by default in the CC field, when composing a "
+"new email."
+msgstr "Ces partenaires seront ajoutés automatiquement dans le champs 'Copie' (CC) lors de la rédaction d'un nouvel e-mail."
