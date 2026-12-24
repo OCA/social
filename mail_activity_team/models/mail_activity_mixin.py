@@ -80,19 +80,3 @@ class MailActivityMixin(models.AbstractModel):
             note=note,
             **act_values
         )
-
-    @api.depends(
-        "activity_ids.date_deadline", "activity_ids.user_id", "activity_ids.team_id"
-    )
-    @api.depends_context("uid")
-    def _compute_my_activity_date_deadline(self):
-        for record in self:
-            record.my_activity_date_deadline = next(
-                (
-                    activity.date_deadline
-                    for activity in record.activity_ids
-                    if activity.user_id.id == record.env.uid
-                    or activity.team_id in record.env.user.activity_team_ids
-                ),
-                False,
-            )

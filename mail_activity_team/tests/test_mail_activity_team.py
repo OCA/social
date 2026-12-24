@@ -335,4 +335,3 @@ class TestMailActivityTeam(SavepointCase):
             .search([("my_activity_date_deadline", "=", today)])
         )
         self.assertEqual(partner, self.partner_client)
-        self.assertEqual(partner.my_activity_date_deadline, today)
