@@ -13,11 +13,6 @@ odoo.define("mail_activity_team.systray.ActivityMenu", function (require) {
             this.$filter_buttons = this.$(".o_filter_button");
             this.$my_activities = this.$filter_buttons.first();
             this.filter = "my";
-            this._update_team_activities_context();
-        },
-
-        _update_team_activities_context: function () {
-            session.user_context.team_activities = this.filter === "team";
         },
 
         _updateCounter: function () {
@@ -30,7 +25,6 @@ odoo.define("mail_activity_team.systray.ActivityMenu", function (require) {
             var $target = $(event.currentTarget);
             $target.addClass("active");
             this.filter = $target.data("filter");
-            this._update_team_activities_context();
             this._updateActivityPreview();
         },
         _onActivityFilterClick: function (event) {
@@ -44,6 +38,7 @@ odoo.define("mail_activity_team.systray.ActivityMenu", function (require) {
                     $(event.target).data()
                 );
                 var context = {};
+                context.team_activities = 1;
                 if (data.filter === "my") {
                     context.search_default_activities_overdue = 1;
                     context.search_default_activities_today = 1;
@@ -75,16 +70,17 @@ odoo.define("mail_activity_team.systray.ActivityMenu", function (require) {
                 return this._super.apply(this, arguments);
             }
             var self = this;
-            return self._super.apply(self, arguments).then(function () {
-                self._rpc({
+            var context = _.extend({}, session.user_context, {team_activities: true});
+            return self
+                ._rpc({
                     model: "res.users",
                     method: "systray_get_activities",
                     args: [],
-                    kwargs: {
-                        context: session.user_context,
-                    },
-                }).then(function (data) {
-                    self.activityCounter += _.reduce(
+                    kwargs: {context: context},
+                })
+                .then(function (data) {
+                    self._activities = data;
+                    self.activityCounter = _.reduce(
                         data,
                         function (total_count, p_data) {
                             return total_count + p_data.total_count || 0;
@@ -93,14 +89,10 @@ odoo.define("mail_activity_team.systray.ActivityMenu", function (require) {
                     );
                     self.$(".o_notification_counter").text(self.activityCounter);
                     self.$el.toggleClass("o_no_notification", !self.activityCounter);
-                    // Unset context after we gather the info to avoid side effects
-                    session.user_context.team_activities = false;
                 });
-            });
         },
         _onActivityMenuHide: function () {
             this.filter = "my";
-            this._update_team_activities_context();
             this._getActivityData();
             this.$filter_buttons.removeClass("active");
             var $target = $(".my_activities");

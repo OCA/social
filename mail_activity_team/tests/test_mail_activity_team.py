@@ -1,5 +1,8 @@
 # Copyright 2018 ForgeFlow, S.L.
+# Copyright 2026 NuoBiT Solutions SL - Eric Antones <eantones@nuobit.com>
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
+
+from datetime import date
 
 from odoo.exceptions import ValidationError
 from odoo.tests.common import Form, SavepointCase
@@ -313,3 +316,82 @@ class TestMailActivityTeam(SavepointCase):
         self.assertTrue(next_activities)
         self.assertEqual(next_activities.team_id, self.team2)
         self.assertEqual(next_activities.user_id, self.employee2)
+
+    def test_my_activity_date_deadline(self):
+        """This test case checks
+        - if the team activities are properly filtered
+        """
+        today = date.today()
+        self.act2.write(
+            {
+                "user_id": False,
+                "team_id": self.team1.id,
+                "date_deadline": today,
+            }
+        )
+        partner = (
+            self.env["res.partner"]
+            .with_context(team_activities=True)
+            .with_user(self.employee.id)
+            .search([("my_activity_date_deadline", "=", today)])
+        )
+        self.assertEqual(partner, self.partner_client)
+
+    def test_my_activity_date_deadline_no_user(self):
+        self.act1.unlink()
+        self.act2.write(
+            {
+                "user_id": False,
+                "team_id": self.team1.id,
+                "date_deadline": "2020-01-01",
+            }
+        )
+        partner = (
+            self.env["res.partner"]
+            .with_context(team_activities=True)
+            .with_user(self.employee.id)
+            .search([("my_activity_date_deadline", "=", "2020-01-01")])
+        )
+        self.assertEqual(partner, self.partner_client)
+
+    def test_my_activity_date_deadline_colleague(self):
+        self.act2.write(
+            {
+                "user_id": self.employee2.id,
+                "team_id": self.team2.id,
+                "date_deadline": "2020-01-01",
+            }
+        )
+        partner_model = self.env["res.partner"].with_user(self.employee.id)
+        domain = [("my_activity_date_deadline", "<", "2020-01-02")]
+        self.assertFalse(partner_model.search(domain))
+        partner_model = partner_model.with_context(team_activities=True)
+        self.assertEqual(partner_model.search(domain), self.partner_client)
+        domain = [("my_activity_date_deadline", "<", "2020-01-01")]
+        self.assertFalse(partner_model.search(domain))
+
+    def test_my_activity_date_deadline_own_without_team(self):
+        self.act2.unlink()
+        self.assertFalse(self.act1.team_id)
+        self.act1.date_deadline = "2020-01-01"
+        partner_model = self.env["res.partner"].with_user(self.employee.id)
+        domain = [("my_activity_date_deadline", "=", "2020-01-01")]
+        self.assertEqual(partner_model.search(domain), self.partner_client)
+        partner_model = partner_model.with_context(team_activities=True)
+        self.assertEqual(partner_model.search(domain), self.partner_client)
+
+    def test_my_activity_date_deadline_other_team(self):
+        self.act2.write(
+            {
+                "user_id": False,
+                "team_id": self.team1.id,
+                "date_deadline": "2020-01-01",
+            }
+        )
+        partner = (
+            self.env["res.partner"]
+            .with_context(team_activities=True)
+            .with_user(self.employee2.id)
+            .search([("my_activity_date_deadline", "=", "2020-01-01")])
+        )
+        self.assertFalse(partner)
