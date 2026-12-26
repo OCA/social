@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="social_media_tiktok" model="social.media">
+        <field name="name">TikTok</field>
+        <field name="media_type">tiktok</field>
+        <field name="description">Manage your TikTok Business/Creator account and schedule posts via TikTok Open API v2</field>
+    </record>
+</odoo>
