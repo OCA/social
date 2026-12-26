@@ -6,64 +6,68 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: it\n"
+"PO-Revision-Date: 2026-12-26 16:21+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "A WhatsApp number needs its gateway and the phone number ID of Meta."
 msgstr ""
+"Un numero WhatsApp necessita del proprio gateway e dell'ID numero di "
+"telefono di Meta."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model,name:mail_message_import_whatsapp.model_mail_message_import_address
 msgid "Authorized Address"
-msgstr ""
+msgstr "Indirizzo autorizzato"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__button
 msgid "Button"
-msgstr ""
+msgstr "Pulsante"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__channel_type
 msgid "Channel"
-msgstr ""
+msgstr "Canale"
 
 #. module: mail_message_import_whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_message_import_whatsapp.mail_message_import_channel_view_form
 msgid "Configure the gateway"
-msgstr ""
+msgstr "Configura il gateway"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__contacts
 msgid "Contacts"
-msgstr ""
+msgstr "Contatti"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_message__discuss_channel_id
 msgid "Discuss chat"
-msgstr ""
+msgstr "Chat di Discussione"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__gateway_id
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.ui.menu,name:mail_message_import_whatsapp.menu_mail_message_import_gateway
 msgid "Gateways"
-msgstr ""
+msgstr "Gateway"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,help:mail_message_import_whatsapp.field_mail_message_import_channel__channel_type
 msgid "How the messages arrive. Each channel is a module."
-msgstr ""
+msgstr "Come arrivano i messaggi. Ogni canale è un modulo."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,help:mail_message_import_whatsapp.field_mail_message_import_channel__phone_number_id
@@ -71,64 +75,68 @@ msgid ""
 "Identifier of the number in Meta (WhatsApp Manager > API setup). Meta sends "
 "it with every message as metadata.phone_number_id."
 msgstr ""
+"Identificativo del numero in Meta (WhatsApp Manager > Configurazione API). "
+"Meta lo invia con ogni messaggio come metadata.phone_number_id."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__interactive
 msgid "Interactive"
-msgstr ""
+msgstr "Interattivo"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__location
 msgid "Location"
-msgstr ""
+msgstr "Posizione"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__phone_number_id
 msgid "Meta Phone Number ID"
-msgstr ""
+msgstr "ID numero di telefono Meta"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "Missing: %(fields)s."
-msgstr ""
+msgstr "Mancanti: %(fields)s."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,help:mail_message_import_whatsapp.field_mail_message_import_channel__display_phone_number
 msgid ""
 "Number the senders write or forward their messages to, e.g. +34 600 000 000."
 msgstr ""
+"Numero a cui i mittenti scrivono o inoltrano i propri messaggi, es. +34 600 "
+"000 000."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__display_phone_number
 msgid "Phone Number"
-msgstr ""
+msgstr "Numero di telefono"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__reaction
 msgid "Reaction"
-msgstr ""
+msgstr "Reazione"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model,name:mail_message_import_whatsapp.model_mail_message_import_message
 msgid "Received Message"
-msgstr ""
+msgstr "Messaggio ricevuto"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model,name:mail_message_import_whatsapp.model_mail_message_import_channel
 msgid "Receiving Channel"
-msgstr ""
+msgstr "Canale di ricezione"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "Set the webhook of the gateway and verify it from Meta."
-msgstr ""
+msgstr "Imposta il webhook del gateway e verificalo da Meta."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_message__message_type__sticker
 msgid "Sticker"
-msgstr ""
+msgstr "Adesivo"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
@@ -137,70 +145,72 @@ msgid ""
 "The phone %(phone)s is not valid: write it in international format, e.g. +34"
 " 600 000 000."
 msgstr ""
+"Il numero di telefono %(phone)s non è valido: scrivilo in formato "
+"internazionale, es. +34 600 000 000."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.constraint,message:mail_message_import_whatsapp.constraint_mail_message_import_channel_phone_number_uniq
 msgid "This Meta number is already configured for this gateway."
-msgstr ""
+msgstr "Questo numero Meta è già configurato per questo gateway."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_message__message_type
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__webhook_url
 msgid "Webhook Url"
-msgstr ""
+msgstr "URL webhook"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields.selection,name:mail_message_import_whatsapp.selection__mail_message_import_channel__channel_type__whatsapp
 #: model_terms:ir.ui.view,arch_db:mail_message_import_whatsapp.mail_message_import_channel_view_search
 #: model_terms:ir.ui.view,arch_db:mail_message_import_whatsapp.mail_message_import_message_view_search
 msgid "WhatsApp"
-msgstr ""
+msgstr "WhatsApp"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,field_description:mail_message_import_whatsapp.field_mail_message_import_channel__whatsapp_account_id
 msgid "WhatsApp Business Account ID"
-msgstr ""
+msgstr "ID account WhatsApp Business"
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model.fields,help:mail_message_import_whatsapp.field_mail_message_import_channel__gateway_id
 msgid "WhatsApp gateway that receives the webhooks of Meta."
-msgstr ""
+msgstr "Gateway WhatsApp che riceve i webhook di Meta."
 
 #. module: mail_message_import_whatsapp
 #: model:ir.model,name:mail_message_import_whatsapp.model_mail_gateway_whatsapp
 msgid "Whatsapp Gateway services"
-msgstr ""
+msgstr "Servizi gateway WhatsApp"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "access token"
-msgstr ""
+msgstr "token di accesso"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "app secret (webhook secret)"
-msgstr ""
+msgstr "segreto app (segreto webhook)"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "phone number ID"
-msgstr ""
+msgstr "ID numero di telefono"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "verify token"
-msgstr ""
+msgstr "token di verifica"
 
 #. module: mail_message_import_whatsapp
 #. odoo-python
 #: code:addons/mail_message_import_whatsapp/models/mail_message_import_channel.py:0
 msgid "webhook key"
-msgstr ""
+msgstr "chiave webhook"
